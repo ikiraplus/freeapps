@@ -5336,30 +5336,6 @@
       "_rowKey": 196
     },
     {
-      "id": "APP-7478539311",
-      "name": "assassins creed mirage",
-      "bundleIdentifier": "com.ikiraplus.apps.assassins-creed-mirage.e2eeb8d7f2",
-      "iconURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuglgQdhvhkUNZWn5m3EBvDxfutkRhNEDOhw&s",
-      "localizedDescription": "مميزات اللعبة:\n- فتح اللعبة الكاملة بدون شراء النسخة الكاملة من داخل التطبيق.",
-      "category": "ألعاب",
-      "versions": [
-        {
-          "version": "1.1.5",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/assassins-creedmirage-1.1.5-dev",
-          "date": "2026-06-01",
-          "size": 3867358003
-        }
-      ],
-      "version": "1.1.5",
-      "versionDate": "2026-09-21",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/assassins-creedmirage-1.1.5-dev",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/assassins-creedmirage-1.1.5-dev",
-      "size": 3867358003,
-      "addedAt": "2026-08-22",
-      "updatedAt": "2026-09-21",
-      "_rowKey": 197
-    },
-    {
       "id": "APP-8799197801",
       "name": "World War 2 legion",
       "bundleIdentifier": "com.AlfaBravo.WorldWarLegion",
