@@ -179,6 +179,7 @@ jobs:
           python - <<'PY'
           import json
           import re
+          from sync_apps import split_emulator_credit
 
           arabic_script = re.compile(
               r'[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]'
@@ -200,8 +201,10 @@ jobs:
           for index, (ar_app, en_app) in enumerate(zip(ar_apps, en_apps)):
               if ar_app.get('id') != en_app.get('id'):
                   metadata_mismatches.append(f"#{index}: app ID mismatch")
-              english_description = str(en_app.get('localizedDescription') or '').strip()
-              arabic_description = str(ar_app.get('localizedDescription') or '').strip()
+              english_description, en_credit = split_emulator_credit(en_app.get('localizedDescription'))
+              arabic_description, ar_credit = split_emulator_credit(ar_app.get('localizedDescription'))
+              if en_credit != ar_credit:
+                  metadata_mismatches.append(f"{en_app.get('id')}: emulator credit mismatch")
               if arabic_script.search(english_description):
                   untranslated.append(f"{en_app.get('id')}: Arabic characters still present")
               if arabic_description and not english_description:

@@ -24,6 +24,7 @@ except Exception:
 START_APP_NAME = "ريكرام"
 BUNDLE_PREFIX = "com.ikiraplus.apps"
 LOCAL_TIMEZONE = "Asia/Baghdad"
+EMULATOR_CREDIT = "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus"
 
 
 def _unpack(value):
@@ -191,6 +192,25 @@ def normalize_arabic(value):
     return text.casefold()
 
 
+def is_emulator_game_category(value):
+    return normalize_arabic(value) == "العاب محاكيات"
+
+
+def split_emulator_credit(value):
+    """Separate the exact credit line from a description (including repeats)."""
+    body = "" if value is None else str(value).rstrip()
+    credited = False
+    while body == EMULATOR_CREDIT or body.endswith("\n" + EMULATOR_CREDIT):
+        body = body[:-len(EMULATOR_CREDIT)].rstrip()
+        credited = True
+    return body, credited
+
+
+def append_emulator_credit(value):
+    body, _ = split_emulator_credit(None if is_empty(value) else value)
+    return f"{body}\n\n{EMULATOR_CREDIT}" if body else EMULATOR_CREDIT
+
+
 def normalize_export_category(value):
     """Keep emulator games in the existing Games category of public IPA catalogs.
 
@@ -198,7 +218,7 @@ def normalize_export_category(value):
     normalize_arabic handles both ألعاب محاكيات and العاب محاكيات.
     """
     category = clean_text(value)
-    if normalize_arabic(category) == "العاب محاكيات":
+    if is_emulator_game_category(category):
         return "ألعاب"
     return category
 
@@ -439,6 +459,8 @@ def make_unique_id(app, used_ids):
 
 def normalize_app(app, used_bundles, fallback_bundle=None, used_ids=None):
     fixed = copy.deepcopy(app)
+    # Check JOM's original category before it is mapped to the public Games category.
+    is_emulator_game = is_emulator_game_category(fixed.get("category"))
 
     if "name" in fixed:
         fixed["name"] = clean_text(fixed.get("name"))
@@ -467,6 +489,8 @@ def normalize_app(app, used_bundles, fallback_bundle=None, used_ids=None):
         fixed["icon"] = fixed.get("iconURL")
     if is_empty(fixed.get("localizedDescription")) and not is_empty(fixed.get("note")):
         fixed["localizedDescription"] = fixed.get("note")
+    if is_emulator_game:
+        fixed["localizedDescription"] = append_emulator_credit(fixed.get("localizedDescription"))
 
     fixed["versions"] = build_versions(fixed)
     fixed.pop("previousVersions", None)
@@ -1557,7 +1581,8 @@ def build_english_source(ar_source, old_ar_source=None, old_en_source=None):
     translated = 0
     reused = 0
     empty = 0
-    pending = []  
+    pending = []
+    credited_apps = []
 
     for app in output.get("apps", []):
         if not isinstance(app, dict):
@@ -1567,9 +1592,16 @@ def build_english_source(ar_source, old_ar_source=None, old_en_source=None):
         old_ar = old_ar_by_key.get(key) if key else None
         old_en = old_en_by_key.get(key) if key else None
 
-        arabic_description = clean_text_keep_lines(app.get("localizedDescription"))
-        old_ar_description = clean_text_keep_lines(old_ar.get("localizedDescription")) if old_ar else ""
-        existing_english = normalize_english_description(old_en.get("localizedDescription")) if old_en else ""
+        # Translate and compare only the description body. The explicit credit
+        # is copied verbatim afterwards, so adding it never triggers retranslation.
+        arabic_body, has_credit = split_emulator_credit(app.get("localizedDescription"))
+        old_ar_body, _ = split_emulator_credit(old_ar.get("localizedDescription") if old_ar else None)
+        old_en_body, _ = split_emulator_credit(old_en.get("localizedDescription") if old_en else None)
+        arabic_description = clean_text_keep_lines(arabic_body)
+        old_ar_description = clean_text_keep_lines(old_ar_body)
+        existing_english = normalize_english_description(old_en_body)
+        if has_credit:
+            credited_apps.append(app)
 
         if not arabic_description:
             app["localizedDescription"] = ""
@@ -1639,12 +1671,16 @@ def build_english_source(ar_source, old_ar_source=None, old_en_source=None):
                 (item for item in get_apps(ar_source)
                  if item.get("id") == app.get("id")), None
             )
-            if source_app and clean_text_keep_lines(source_app.get("localizedDescription")):
+            if source_app and clean_text_keep_lines(split_emulator_credit(source_app.get("localizedDescription"))[0]):
                 invalid_descriptions.append(f"{app.get('id')}: English translation is missing")
     if invalid_descriptions:
         raise ValueError(
             "IPA-EN validation failed: " + "; ".join(invalid_descriptions[:15])
         )
+
+    # Only the exact branded footer is exempt from the English-language check.
+    for app in credited_apps:
+        app["localizedDescription"] = append_emulator_credit(app.get("localizedDescription"))
 
     translate_categories(output, old_ar_source=old_ar_source, old_en_source=old_en_source)
     translate_news_captions(output, old_ar_source=old_ar_source, old_en_source=old_en_source)
