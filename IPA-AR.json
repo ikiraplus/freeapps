@@ -94,27 +94,27 @@
       "localizedDescription": "سجل الدخول في التطبيق كجهاز مرتبط فقط\nيتضمن التطبيق عدة إضافات مثل تغيير الموقع الجغرافي وتغيير الخط\n\nمميزات التطبيق:\n- التخفي عند مشاهدة الحالات.\n- مشاهدة الحالات محلياً.\n- وضع الشبح للرسائل.\n- استلام الرسائل بشكل مخفي.\n- عرض الرسائل المعدّلة.\n- حفظ الحالات المحذوفة.\n- الاحتفاظ بالرسائل المحذوفة.\n- تنزيل الحالات.\n- تنزيل الوسائط المؤقتة.\n- وضع الشبح للوسائط المؤقتة.\n- رفع المقاطع الصوتية من الاستوديو.\n- دعم تعدد الحسابات.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "4.0",
+      "toolVersion": "4.3",
       "versions": [
+        {
+          "version": "26.46.74",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wgold_26.46.74",
+          "date": "2026-12-01",
+          "size": 186856243
+        },
         {
           "version": "26.43.75",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wgold_26.43.75",
-          "date": "2026-11-04",
-          "size": 179201638
-        },
-        {
-          "version": "26.42.77",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whatsapp_26.42.77_wgoldplus3.7",
-          "date": "2026-11-02"
+          "date": "2026-11-04"
         }
       ],
-      "version": "26.43.75",
-      "versionDate": "2026-11-04",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wgold_26.43.75",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/wgold_26.43.75",
-      "size": 179201638,
+      "version": "26.46.74",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wgold_26.46.74",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/wgold_26.46.74",
+      "size": 186856243,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-01",
       "_rowKey": 5
     },
     {
@@ -186,26 +186,27 @@
       "localizedDescription": "مميزات التطبيق:\n- دعم ميزه اخفاء الاشخاص الذين تتابعهم.\n- دعم ميزه اخفاء الاشخاص الذين يتابعوك.\n- وضع الشبح للرسائل والقصص والملاحظات.\n- الاحتفاظ بالرسائل المحذوفة.\n- تنزيل المحتوى مباشرة من Instagram.\n- رفع المقاطع الصوتية من الملفات أو مقاطع الفيديو.\n- نسخ اسم المستخدم والتعليق والنبذة والاسم.\n- تنزيل الوسائط المعروضة لمرة واحدة.\n- تنزيل الرسائل الصوتية.\n- إظهار الإشارات المخفية.\n- عرض وحفظ الوسائط المعروضة لمرة واحدة من دون قيود.\n- إزالة إعلانات Instagram.\n- دعم التعليق من خلال روابط GIF.\n- دعم ميزة فرز التعليقات وامكانيه البحث بداخلها وتصديرها كملف.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "3.9.1",
+      "toolVersion": "4.2.2",
       "versions": [
+        {
+          "version": "457.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/beegram_457.0.0",
+          "date": "2026-12-01",
+          "size": 431174451
+        },
         {
           "version": "454.0.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/beegram-454.0.0",
-          "date": "2026-11-12",
-          "size": 415445811
-        },
-        {
-          "version": "453.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/beegram-453.0.0"
+          "date": "2026-11-12"
         }
       ],
-      "version": "454.0.0",
-      "versionDate": "2026-11-12",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/beegram-454.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/beegram-454.0.0",
-      "size": 415445811,
+      "version": "457.0.0",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/beegram_457.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/beegram_457.0.0",
+      "size": 431174451,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-11-12"
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "APP-5013744483",
@@ -59056,7 +59057,7 @@
       "bundleIdentifier": "org.nxnative.01000d7024c08000",
       "bundleId": "org.nxnative.01000d7024c08000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795444115354.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59081,7 +59082,7 @@
       "bundleIdentifier": "org.nxnative.0100fc301fb3e000",
       "bundleId": "org.nxnative.0100fc301fb3e000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795444318289.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59106,7 +59107,7 @@
       "bundleIdentifier": "org.nxnative.0100b99019412000",
       "bundleId": "org.nxnative.0100b99019412000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795444400923.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59131,7 +59132,7 @@
       "bundleIdentifier": "org.nxnative.01002e7016c46000",
       "bundleId": "org.nxnative.01002e7016c46000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795444480558.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59156,7 +59157,7 @@
       "bundleIdentifier": "org.nxnative.010028600ebda000",
       "bundleId": "org.nxnative.010028600ebda000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795444511593.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59181,7 +59182,7 @@
       "bundleIdentifier": "org.nxnative.0100aaf02813c000",
       "bundleId": "org.nxnative.0100aaf02813c000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795444599657.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59206,7 +59207,7 @@
       "bundleIdentifier": "org.nxnative.0100d1e019c72000",
       "bundleId": "org.nxnative.0100d1e019c72000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795447520395.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59231,7 +59232,7 @@
       "bundleIdentifier": "org.nxnative.0100B8E016F76000",
       "bundleId": "org.nxnative.0100B8E016F76000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795447609884.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59256,7 +59257,7 @@
       "bundleIdentifier": "org.nxnative.010009e0263ca000",
       "bundleId": "org.nxnative.010009e0263ca000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795447677814.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59281,7 +59282,7 @@
       "bundleIdentifier": "org.nxnative.010035F022078000",
       "bundleId": "org.nxnative.010035F022078000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795447750659.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59306,7 +59307,7 @@
       "bundleIdentifier": "org.nxnative.0100356009860000",
       "bundleId": "org.nxnative.0100356009860000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795448045371.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59331,7 +59332,7 @@
       "bundleIdentifier": "org.nxnative.0100ec70226f0000",
       "bundleId": "org.nxnative.0100ec70226f0000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795448137073.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59356,7 +59357,7 @@
       "bundleIdentifier": "org.nxnative.010078c021280000",
       "bundleId": "org.nxnative.010078c021280000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795448188934.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59381,7 +59382,7 @@
       "bundleIdentifier": "org.nxnative.010040801a4c8000",
       "bundleId": "org.nxnative.010040801a4c8000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795448245915.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59406,7 +59407,7 @@
       "bundleIdentifier": "org.nxnative.010013c00e930000",
       "bundleId": "org.nxnative.010013c00e930000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795448305161.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59431,7 +59432,7 @@
       "bundleIdentifier": "org.nxnative.0100f4601cba6000",
       "bundleId": "org.nxnative.0100f4601cba6000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795448359278.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59456,7 +59457,7 @@
       "bundleIdentifier": "org.nxnative.0100293027dea000",
       "bundleId": "org.nxnative.0100293027dea000",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1795448410719.png",
-      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
@@ -59474,6 +59475,206 @@
       "size": 1841823744,
       "addedAt": "2026-11-23",
       "updatedAt": "2026-11-23"
+    },
+    {
+      "id": "app-1796149996468",
+      "name": "The Legend of Zelda: Link's Awakening",
+      "bundleIdentifier": "org.nxnative.01006BB00C6F0000S6.0",
+      "bundleId": "org.nxnative.01006BB00C6F0000S6.0",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1796149996468.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/links.awakening.1.0",
+          "date": "2026-12-01",
+          "size": 869164646
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/links.awakening.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/links.awakening.1.0",
+      "size": 869164646,
+      "addedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "app-1796150077620",
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "bundleIdentifier": "org.nxnative.01007EF00011E000",
+      "bundleId": "org.nxnative.01007EF00011E000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1796150077620.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/breath.of.the.wild-1.0",
+          "date": "2026-12-01",
+          "size": 1619525632
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/breath.of.the.wild-1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/breath.of.the.wild-1.0",
+      "size": 1619525632,
+      "addedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "app-1796150172772",
+      "name": "Into The Dead 2",
+      "bundleIdentifier": "org.nxnative.01000f700dece000",
+      "bundleId": "org.nxnative.01000f700dece000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1796150172772.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/into.the.dead.2-v1.0.1",
+          "date": "2026-12-01",
+          "size": 1890267955
+        }
+      ],
+      "version": "1.0.1",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/into.the.dead.2-v1.0.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/into.the.dead.2-v1.0.1",
+      "size": 1890267955,
+      "addedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "app-1796150219671",
+      "name": "Whacking Hell",
+      "bundleIdentifier": "org.nxnative.010041301f1a8000",
+      "bundleId": "org.nxnative.010041301f1a8000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1796150219671.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whacking.hell-1.0",
+          "date": "2026-12-01",
+          "size": 1929799270
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whacking.hell-1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/whacking.hell-1.0",
+      "size": 1929799270,
+      "addedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "app-1796150320335",
+      "name": "Fury Unleashed",
+      "bundleIdentifier": "org.nxnative.0100ece00c0c4000",
+      "bundleId": "org.nxnative.0100ece00c0c4000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1796150320335.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.8.9",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/fury.unleashed-1.8.9",
+          "date": "2026-12-01",
+          "size": 1194118348
+        }
+      ],
+      "version": "1.8.9",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/fury.unleashed-1.8.9",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/fury.unleashed-1.8.9",
+      "size": 1194118348,
+      "addedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "app-1796150425194",
+      "name": "Tiny Crown",
+      "bundleIdentifier": "org.nxnative.010078902841e000",
+      "bundleId": "org.nxnative.010078902841e000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1796150425194.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiny.crown.1.0",
+          "date": "2026-12-01",
+          "size": 330720870
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiny.crown.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tiny.crown.1.0",
+      "size": 330720870,
+      "addedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "app-1796150472318",
+      "name": "Hot Rider Racing Simulator",
+      "bundleIdentifier": "org.nxnative.010022801dea4000",
+      "bundleId": "org.nxnative.010022801dea4000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1796150472318.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/hot.rider.racing.simulator.1.0.0",
+          "date": "2026-12-01",
+          "size": 1944689049
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/hot.rider.racing.simulator.1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/hot.rider.racing.simulator.1.0.0",
+      "size": 1944689049,
+      "addedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
+    },
+    {
+      "id": "app-1796150522397",
+      "name": "The Legend of Zelda: Echoes of Wisdom",
+      "bundleIdentifier": "org.nxnative.01008CF01BAAC000",
+      "bundleId": "org.nxnative.01008CF01BAAC000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1796150522397.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/echoes.of.wisdom.1.0",
+          "date": "2026-12-01",
+          "size": 1109183692
+        }
+      ],
+      "version": "1.0",
+      "versionDate": "2026-12-01",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/echoes.of.wisdom.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/echoes.of.wisdom.1.0",
+      "size": 1109183692,
+      "addedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
     }
   ]
 }
