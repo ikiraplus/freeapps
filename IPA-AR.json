@@ -59700,6 +59700,31 @@
       "size": 1840984883,
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "app-1796205163564",
+      "name": "Gta Saudi",
+      "bundleIdentifier": "GTA.sadev",
+      "bundleId": "GTA.sadev",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1796205163564.png",
+      "localizedDescription": "لعبة GTA San Andreas نسخة سعودية.\n- سيارات وشخصيات سعودية.\n- تحسين الجرافيكس.\n- بعض المودات مفعلة مثلاً الأسلحة والدم والقفز الخارق.",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "2.02.11",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gta-saudi-2.02.11-ikiraplus",
+          "date": "2026-12-02",
+          "size": 2449997824
+        }
+      ],
+      "version": "2.02.11",
+      "versionDate": "2026-12-02",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gta-saudi-2.02.11-ikiraplus",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/gta-saudi-2.02.11-ikiraplus",
+      "size": 2449997824,
+      "addedAt": "2026-12-02",
+      "updatedAt": "2026-12-02"
     }
   ]
 }
