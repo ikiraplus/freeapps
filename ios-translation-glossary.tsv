@@ -1,0 +1,163 @@
+# Domain phrases protected before translation. Longer phrases win; whole words only.
+تثبيت التطبيقات خارج المتجر	sideloading apps
+تثبيت التطبيقات خارج App Store	sideloading apps outside the App Store
+التطبيقات المثبتة خارج المتجر	sideloaded apps
+نسخ مثبتة خارج المتجر	sideloaded builds
+تطبيقات الطرف الثالث	third-party apps
+متجر خارجي	third-party app store
+متجر التطبيقات	App Store
+الابستور	App Store
+AppStore	App Store
+شهادة التوقيع	signing certificate
+شهادات التوقيع	signing certificates
+شهادة تثبيت	signing certificate
+شهادة المطور	developer certificate
+ملف التعريف	configuration profile
+ملف التوفير	provisioning profile
+ملفات التوفير	provisioning profiles
+الصلاحيات المطلوبة	required entitlements
+معرف الباندل	Bundle ID
+معرف الحزمة	Bundle ID
+الباندل	Bundle ID
+تغيير الباندل	Change Bundle ID
+تكرار التطبيق	duplicate the app
+نسخ مكررة	duplicate app instances
+نسخة مكررة	separate app instance
+إعادة توقيع التطبيق	re-sign the app
+إعادة توقيع	re-signing
+اعادة توقيع	re-signing
+توقيع التطبيق	app signing
+توقيع ملفات IPA	IPA signing
+فك تشفير التطبيق	app decryption
+فك التشفير	decryption
+حقن التويكات	tweak injection
+حقن التويك	tweak injection
+حقن الدايلب	dylib injection
+حقن الديلب	dylib injection
+حقن المكتبات	library injection
+الدايلب	dylib
+الديلب	dylib
+التويكات	tweaks
+التويك	tweak
+أداة التعديل	tweak
+أدوات التعديل	mod tools
+قائمة التعديلات	Mod Menu
+قائمة التعديل	Mod Menu
+إعدادات الأداة	tweak settings
+الجيلبريك	jailbreak
+الجلبريك	jailbreak
+كشف الجيلبريك	jailbreak detection
+اكتشاف الجيلبريك	jailbreak detection
+كشف الجلبريك	jailbreak detection
+تجاوز كشف الجيلبريك	jailbreak detection bypass
+تجاوز اكتشاف الجيلبريك	jailbreak detection bypass
+أجهزة مكسورة الحماية	jailbroken devices
+دون الحاجة إلى جيلبريك	no jailbreak required
+بدون جيلبريك	no jailbreak required
+دون جيلبريك	no jailbreak required
+الجزيرة التفاعلية	Dynamic Island
+الأنشطة المباشرة	Live Activities
+شاشة القفل	Lock Screen
+الإشعارات الفورية	push notifications
+إشعارات الدفع	push notifications
+دعم الإشعارات	push notification support
+إشعارات لقطات الشاشة	screenshot notifications
+مركز الإشعارات	Notification Center
+بصمة الوجه	Face ID
+بصمة الإصبع	Touch ID
+رمز المرور	passcode
+صورة داخل صورة	Picture-in-Picture
+نافذة عائمة	floating window
+وضع صورة داخل صورة	Picture-in-Picture mode
+في الخلفية	in the background
+التنزيل في الخلفية	background downloads
+تحميل في الخلفية	background downloads
+تطبيق الملفات	Files app
+استكمال التحميل	resumable downloads
+استكمال التنزيل	resumable downloads
+استئناف التحميل	resume downloads
+مسح الكاش	clear cache
+ملفات الكاش	cache files
+المجلدات المشتركة	shared containers
+مجموعات التطبيقات	App Groups
+بيانات التطبيقات	app data
+تزييف الموقع	location spoofing
+الموقع الوهمي	fake location
+كاميرا وهمية	fake camera
+الكاميرا المزيفة	fake camera
+رسالة صوتية	voice message
+رسائل صوتية	voice messages
+رسالة صوتية وهمية	fake voice message
+الفيديو الدائري	video message
+مقاطع الفيديو الدائرية	video messages
+مؤشر الكتابة	typing indicator
+حالة الكتابة	typing indicator
+حالة الاتصال	online status
+آخر ظهور	Last Seen
+إيصالات القراءة	read receipts
+إيصالات قراءة الرسائل	message read receipts
+حالة قراءة الرسائل	read receipts
+وضع الشبح	Ghost Mode
+مشاهدة القصص بشكل مخفي	view stories anonymously
+عرض لمرة واحدة	view-once
+وسائط العرض لمرة واحدة	view-once media
+الوسائط ذات العرض لمرة واحدة	view-once media
+الوسائط المعروضة لمرة واحدة	view-once media
+الوسائط المؤقتة	view-once media
+الرسائل المعدلة	edited messages
+الرسائل المحذوفة	deleted messages
+سجل التعديلات	edit history
+سجل تعديل الرسائل	message edit history
+الرسائل ذاتية الحذف	self-destructing messages
+الحذف التلقائي	auto-delete
+الخصوصية المحسنة	enhanced privacy
+الريلز	Reels
+الستوري	Stories
+الهايلايت	Highlights
+الملف الشخصي	profile
+الملفات الشخصية	profiles
+الصور الشخصية	profile photos
+الصورة الشخصية	profile photo
+قائمة المتابعين	follower list
+قائمة المتابعة	following list
+الحسابات المقترحة	suggested accounts
+البث المباشر	live stream
+علامة مائية	watermark
+العلامة المائية	watermark
+المقاطع الدعائية	sponsored segments
+الاشتراك المميز	Premium subscription
+المشتريات داخل اللعبة	in-game purchases
+شراء داخل اللعبة	in-game purchases
+المشتريات داخل التطبيق	in-app purchases
+الشراء داخل التطبيق	in-app purchases
+الشراء الوهمي	Fake IAP
+شراء وهمي	Fake IAP
+قائمة المود	Mod Menu
+مود منيو	Mod Menu
+مضاعف الضرر	damage multiplier
+مضاعفة الضرر	damage multiplier
+مضاعف الدفاع	defense multiplier
+مضاعفة الدفاع	defense multiplier
+مضاعف الهجوم	attack multiplier
+مضاعفة الهجوم	attack multiplier
+مضاعفة سرعة الحركة	movement speed multiplier
+مضاعفة سرعة الهجوم	attack speed multiplier
+وضع عدم الموت	God Mode
+وقت انتظار المهارات	skill cooldown
+فترة انتظار المهارات	skill cooldown
+معدل إطلاق النار	fire rate
+إعادة تعبئة الذخيرة	reload
+ارتداد السلاح	weapon recoil
+تشتت الرصاص	bullet spread
+نقاط الخبرة	XP
+نقاط الصحة	HP
+نقاط الحياة	HP
+نينتندو سويتش	Nintendo Switch
+محاكي ألعاب	game emulator
+ملفات البيوس	BIOS files
+معدل تحديث	refresh rate
+معدل الإطارات	frame rate
+تحميل داخلي	in-app download
+اللغة الإنكليزية	English
+اللغة الإنجليزية	English
+كيرا بلس	iKiraPlus

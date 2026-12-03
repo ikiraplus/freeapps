@@ -16,6 +16,8 @@ from collections import Counter, deque
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 
+import domain_translation as domain
+
 try:
     from zoneinfo import ZoneInfo
 except Exception:
@@ -1252,7 +1254,8 @@ GLOSSARY = {
     "رمز الدخول": "Access code:",
 }
 
-_GLOSSARY_SORTED = sorted(GLOSSARY.items(), key=lambda kv: len(kv[0]), reverse=True)
+_DOMAIN_TERMINOLOGY = domain.compile_terminology(GLOSSARY)
+_GLOSSARY_SORTED = sorted({**GLOSSARY, **domain.PHRASES}.items(), key=lambda kv: len(kv[0]), reverse=True)
 
 # Enforce genuinely English descriptions. Translators sometimes preserve a
 # short Arabic phrase embedded in an otherwise English sentence.
@@ -1289,21 +1292,17 @@ def normalize_english_description(value):
 
 
 def _protect_glossary_terms(text):
-
-    tokens = {}
-    protected = text
-    for index, (arabic_term, english_term) in enumerate(_GLOSSARY_SORTED):
-        if arabic_term and arabic_term in protected:
-            placeholder = f"QQTERM{index}QQ"
-            protected = protected.replace(arabic_term, f" {placeholder} ")
-            tokens[placeholder] = english_term
-    return protected, tokens
+    return domain.protect(text, _DOMAIN_TERMINOLOGY)
 
 
 def _restore_glossary_terms(text, tokens):
     for placeholder, english_term in tokens.items():
         loose_pattern = r"\s*".join(re.escape(ch) for ch in placeholder)
-        text = re.sub(loose_pattern, f" {english_term} ", text, flags=re.IGNORECASE)
+        text, count = re.subn(loose_pattern, lambda _: english_term, text, flags=re.IGNORECASE)
+        if count != 1:
+            raise ValueError(f"Translator lost or duplicated terminology token {placeholder}")
+    if re.search(r"QQKIRATERM[0-9]+QQ", text, re.IGNORECASE):
+        raise ValueError("Unresolved terminology token")
     return re.sub(r" {2,}", " ", text).strip()
 
 
@@ -1435,96 +1434,88 @@ def _translate_via_google(protected_text):
     raise last_error or RuntimeError("Google Translate failed")
 
 
+def _translate_with_provider(text, provider):
+    protected_text, glossary_tokens = _protect_glossary_terms(_protect_line_breaks(text))
+    raw_translation = provider(protected_text)
+    expected_breaks = text.count("\n")
+    result = _restore_line_breaks(_restore_glossary_terms(raw_translation, glossary_tokens))
+    result = normalize_english_description(result)
+    if not result or contains_arabic_script(result):
+        raise ValueError("translation still contains Arabic characters or is empty")
+    if result.count("\n") != expected_breaks:
+        raise ValueError("translator changed the source line structure")
+    return result
+
+
+def _translate_mymemory_safe(text):
+    """Only the fallback needs the small request budget; preserve word boundaries."""
+    protected, _ = _protect_glossary_terms(_protect_line_breaks(text))
+    if len(protected.encode("utf-8")) <= 450:
+        return _translate_with_provider(text, _translate_via_mymemory)
+
+    midpoint = len(text) // 2
+    cuts = list(re.finditer(r"\s+", text))
+    if not cuts:
+        raise ValueError("MyMemory request too large and has no safe split point")
+    cut = min(cuts, key=lambda m: abs(m.start() - midpoint))
+    left, right = text[:cut.start()].strip(), text[cut.end():].strip()
+    if not left or not right:
+        raise ValueError("MyMemory request could not be safely split")
+    separator = "\n" * cut.group().count("\n") or " "
+    return _translate_mymemory_safe(left) + separator + _translate_mymemory_safe(right)
+
+
 def _translate_line_to_english(text):
     text = clean_text_keep_lines(text)
     if not text:
         return ""
-
-    protected_text, glossary_tokens = _protect_glossary_terms(_protect_line_breaks(text))
-
-    # MyMemory rejects q strings longer than 500 characters (HTTP 403).
-    # Measure AFTER glossary and line-break protection, which can expand text
-    # beyond the original chunk limit. Split further without dropping features.
-    if len(protected_text) > 380:
-        pieces = _split_translation_chunks(text, limit=max(100, len(text) // 2))
-        if len(pieces) < 2:
-            middle = len(text) // 2
-            pieces = [text[:middle], text[middle:]]
-        return "\n".join(_translate_line_to_english(piece) for piece in pieces if piece).strip()
-
-    google_error = None
-    for provider in (_translate_via_google, _translate_via_mymemory):
+    if not contains_arabic_script(text):
+        return text
+    try:
+        return _translate_with_provider(text, _translate_via_google)
+    except Exception as google_error:
         try:
-            raw_translation = provider(protected_text)
-            result = _restore_line_breaks(_restore_glossary_terms(raw_translation, glossary_tokens))
-            result = normalize_english_description(result)
-            if not result or contains_arabic_script(result):
-                raise ValueError("translation still contains Arabic characters")
-            return result
-        except Exception as error:
-            if provider is _translate_via_google:
-                google_error = error
-            else:
-                raise RuntimeError(
-                    f"All translation providers failed — Google: {google_error} | MyMemory: {error}"
-                ) from error
-
-    raise RuntimeError("Unable to produce an English-only translation")
+            return _translate_mymemory_safe(text)
+        except Exception as fallback_error:
+            raise RuntimeError(
+                f"All translation providers failed — Google: {google_error} | MyMemory: {fallback_error}"
+            ) from fallback_error
 
 
-# Leave headroom for glossary placeholders so fallback provider queries fit.
-TRANSLATION_CHUNK_CHARS = max(100, min(260, int(os.getenv("TRANSLATION_CHUNK_CHARS", "260"))))
+# Google can retain substantially more context than the old 260-character
+# chunks. MyMemory is split to its own byte limit only if Google fails.
+TRANSLATION_CHUNK_CHARS = max(260, min(1800, int(os.getenv("DOMAIN_TRANSLATION_CHUNK_CHARS", "1000"))))
 
 
 def _split_translation_chunks(text, limit=None):
-    """Split long descriptions into a few safe URL-sized chunks, never one request per bullet line."""
+    """Pack full adjacent lines; never slice a sentence in the middle of a word."""
     text = clean_text_keep_lines(text)
     if not text:
         return []
-
     limit = max(100, int(limit or TRANSLATION_CHUNK_CHARS))
-    if len(text) <= limit:
-        return [text]
-
-    chunks = []
-    current = []
-    current_len = 0
-
-    # Keep line boundaries so feature lists remain readable, but pack many lines into one request.
+    chunks, current = [], []
     for line in text.split("\n"):
-        piece_len = len(line) + (1 if current else 0)
-        if current and current_len + piece_len > limit:
-            chunks.append("\n".join(current).strip())
-            current = [line]
-            current_len = len(line)
-        elif len(line) > limit:
-            if current:
-                chunks.append("\n".join(current).strip())
-                current = []
-                current_len = 0
-            start = 0
-            while start < len(line):
-                chunks.append(line[start:start + limit])
-                start += limit
-        else:
-            current.append(line)
-            current_len += piece_len
-
+        if current and len("\n".join(current + [line])) > limit:
+            chunks.append("\n".join(current))
+            current = []
+        current.append(line)
     if current:
-        chunks.append("\n".join(current).strip())
+        chunks.append("\n".join(current))
+    return [chunk for chunk in chunks if chunk.strip()]
 
-    return [chunk for chunk in chunks if chunk]
+
+def _translate_unknown_lines(text):
+    # A long single line is kept intact for Google; the fallback splits on
+    # whitespace only when necessary. Preserve paragraph breaks between blocks.
+    chunks = _split_translation_chunks(text)
+    return "\n".join(_translate_line_to_english(chunk) for chunk in chunks)
 
 
 def translate_to_english(text):
-
     text = clean_text_keep_lines(text)
     if not text:
         return ""
-
-    chunks = _split_translation_chunks(text)
-    translated_chunks = [_translate_line_to_english(chunk) for chunk in chunks]
-    return "\n".join(chunk for chunk in translated_chunks if chunk).strip()
+    return domain.memory_translate(text, _translate_unknown_lines)
 
 
 def app_identity_for_translation(app):
@@ -1543,6 +1534,7 @@ EN_SOURCE_URL = "https://ikiraplus.pages.dev/IPA-EN.json"
 
 
 TRANSLATION_FORMAT_VERSION = 5
+DOMAIN_TRANSLATION_VERSION = 1
 
 
 def build_english_source(ar_source, old_ar_source=None, old_en_source=None):
@@ -1556,6 +1548,7 @@ def build_english_source(ar_source, old_ar_source=None, old_en_source=None):
         if not isinstance(curated_descriptions, dict):
             raise ValueError("translation-overrides.json: descriptions must be a dictionary")
     curated_count = 0
+    upgraded_count = 0
 
     if not isinstance(old_en_source, dict) or old_en_source.get("translationFormatVersion") != TRANSLATION_FORMAT_VERSION:
         if isinstance(old_en_source, dict) and old_en_source.get("apps"):
@@ -1608,12 +1601,7 @@ def build_english_source(ar_source, old_ar_source=None, old_en_source=None):
             empty += 1
             continue
 
-        if (existing_english and not contains_arabic_script(existing_english)
-                and old_ar_description == arabic_description):
-            app["localizedDescription"] = existing_english
-            reused += 1
-            continue
-
+        # Explicit human-reviewed overrides must win over cached MT.
         override = curated_descriptions.get(str(app.get("id") or ""))
         if isinstance(override, dict) and (
             clean_text_keep_lines(override.get("arabic")) == arabic_description
@@ -1623,6 +1611,16 @@ def build_english_source(ar_source, old_ar_source=None, old_en_source=None):
                 app["localizedDescription"] = reviewed_english
                 curated_count += 1
                 continue
+
+        if (existing_english and not contains_arabic_script(existing_english)
+                and old_ar_description == arabic_description):
+            upgraded = domain.upgrade_cached(arabic_description, existing_english)
+            app["localizedDescription"] = upgraded
+            if upgraded != existing_english:
+                upgraded_count += 1
+            else:
+                reused += 1
+            continue
 
         pending.append((app, arabic_description, existing_english))
 
@@ -1652,6 +1650,7 @@ def build_english_source(ar_source, old_ar_source=None, old_en_source=None):
 
     print(f"🌐 English descriptions translated: {translated}")
     print(f"♻️ English descriptions reused: {reused}")
+    print(f"🧠 Cached descriptions upgraded with reviewed terminology: {upgraded_count}")
     print(f"✅ Exact-match reviewed English descriptions: {curated_count}")
     if failed:
         print(f"⚠️ English descriptions that failed to translate this run: {failed}")
@@ -1686,6 +1685,7 @@ def build_english_source(ar_source, old_ar_source=None, old_en_source=None):
     translate_news_captions(output, old_ar_source=old_ar_source, old_en_source=old_en_source)
 
     output["translationFormatVersion"] = TRANSLATION_FORMAT_VERSION
+    output["domainTranslationVersion"] = DOMAIN_TRANSLATION_VERSION
 
     return output
 
