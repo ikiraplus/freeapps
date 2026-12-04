@@ -148,36 +148,6 @@
       "_rowKey": 6
     },
     {
-      "id": "APP-9996946286",
-      "name": "instagram DL",
-      "bundleIdentifier": "com.burbn.instagram",
-      "bundleId": "com.burbn.instagram",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/0e/9d/f10e9d3f-f0f1-ed93-5b07-ea71bcfb95a3/Prod-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "localizedDescription": "App features:\n- Download photos and videos from the home page and stories.\n- Download several stories at once with the ability to combine them into one video.\n- View stories anonymously.\n- Keep deleted messages.\n- Hide read receipts and write status.\n- Ads removed from Instagram and Reels.\n- Copy comments, description and synopsis.\n- Show the numbers of views and likes.\n- Open links in Safari.\n- Lock the app with Face ID or Touch ID.\n\nTo enable the features:\n- Long press the Home button.",
-      "category": "communication",
-      "recommended": false,
-      "toolVersion": "2.5",
-      "versions": [
-        {
-          "version": "441.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/instagram-dl_441.0.0-new",
-          "date": "2026-09-02",
-          "size": 319920537
-        },
-        {
-          "version": "432.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/instagram-dl-432.0"
-        }
-      ],
-      "version": "441.0.0",
-      "versionDate": "2026-09-19",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/instagram-dl_441.0.0-new",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/instagram-dl_441.0.0-new",
-      "size": 319920537,
-      "addedAt": "2026-08-29",
-      "updatedAt": "2026-09-19"
-    },
-    {
       "id": "APP-4229526127",
       "name": "بيكرام",
       "bundleIdentifier": "com.burbn.instagram",
@@ -4446,36 +4416,6 @@
       "updatedAt": "2026-09-21"
     },
     {
-      "id": "APP-9466764803",
-      "name": "Youtube DL",
-      "bundleIdentifier": "com.google.ios.youtube",
-      "bundleId": "com.google.ios.youtube",
-      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1777315159741.png",
-      "localizedDescription": "App features:\n- Download YouTube videos.\n- Download Shorts.\n- Select video quality and view file size.\n- Background audio playback.\n- High-quality video playback.\n- Ads removed.\n- Remove ads from Shorts.\n- High-speed media downloads.\n- Copy text from Shorts.\n- Hide the Create button.",
-      "category": "communication",
-      "recommended": false,
-      "toolVersion": "2.16.3",
-      "versions": [
-        {
-          "version": "21.31.3",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-dl_21.31.3",
-          "date": "2026-08-24",
-          "size": 146800640
-        },
-        {
-          "version": "21.22.05",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-dl-21.22.05"
-        }
-      ],
-      "version": "21.31.3",
-      "versionDate": "2026-09-19",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-dl_21.31.3",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/youtube-dl_21.31.3",
-      "size": 146800640,
-      "addedAt": "2026-08-29",
-      "updatedAt": "2026-09-19"
-    },
-    {
       "id": "APP-9671115866",
       "name": "سينمانا X لكل الشبكات",
       "bundleIdentifier": "com.kira.cinemanaa.x",
@@ -5314,31 +5254,6 @@
       "updatedAt": "2026-11-06"
     },
     {
-      "id": "APP-3666755311",
-      "name": "resident evil village",
-      "bundleIdentifier": "jp.co.capcom.VillageUSios",
-      "bundleId": "jp.co.capcom.VillageUSios",
-      "iconURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTohRbqU3SydVBRlYoyJZFgSheLsccBRewxg&s",
-      "localizedDescription": "Game features:\n- Full base game unlocked without an in-app purchase.",
-      "category": "Games",
-      "versions": [
-        {
-          "version": "last version",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-village",
-          "date": "2026-08-24",
-          "size": 1180486860
-        }
-      ],
-      "version": "last version",
-      "versionDate": "2026-09-21",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-village",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/resident-evil-village",
-      "size": 1180486860,
-      "addedAt": "2026-08-22",
-      "updatedAt": "2026-09-21",
-      "_rowKey": 196
-    },
-    {
       "id": "APP-8799197801",
       "name": "World War 2 legion",
       "bundleIdentifier": "com.AlfaBravo.WorldWarLegion",
@@ -5548,136 +5463,6 @@
       "addedAt": "2026-08-22",
       "updatedAt": "2026-09-19",
       "_rowKey": 205
-    },
-    {
-      "id": "APP-9561229224",
-      "name": "X DL",
-      "bundleIdentifier": "com.atebits.Tweetie2",
-      "bundleId": "com.atebits.Tweetie2",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/c5/9e/5fc59ee6-26bd-f9e2-66f4-67fda4f4c91a/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
-      "localizedDescription": "App features:\n- Download media from publications.\n- Lock the app with Face ID or Touch ID.\n- Browse the accounts that blocked you.\n- Added DL settings within the X application.\n- Additional options to control the application.",
-      "category": "communication",
-      "recommended": false,
-      "toolVersion": "2.1.6",
-      "versions": [
-        {
-          "version": "12.15",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-dl_12.15-new",
-          "date": "2026-09-02",
-          "size": 245261926
-        },
-        {
-          "version": "11.96",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-(twitter)-dl-11.96"
-        }
-      ],
-      "version": "12.15",
-      "versionDate": "2026-09-19",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-dl_12.15-new",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/x-dl_12.15-new",
-      "size": 245261926,
-      "addedAt": "2026-08-29",
-      "updatedAt": "2026-09-19"
-    },
-    {
-      "id": "APP-9741649777",
-      "name": "Resident evil 2",
-      "bundleIdentifier": "jp.co.capcom.RE2US",
-      "bundleId": "jp.co.capcom.RE2US",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/f2/bb/1bf2bb23-29e4-24c7-f953-4c3e88fd6bc4/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-      "localizedDescription": "Game features:\n- Full base game unlocked without an in-app purchase.",
-      "category": "Games",
-      "versions": [
-        {
-          "version": "last version",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-2",
-          "date": "2026-08-24",
-          "size": 597688320
-        }
-      ],
-      "version": "last version",
-      "versionDate": "2026-09-21",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-2",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/resident-evil-2",
-      "size": 597688320,
-      "addedAt": "2026-08-22",
-      "updatedAt": "2026-09-21",
-      "_rowKey": 207
-    },
-    {
-      "id": "APP-9370792903",
-      "name": "Resident evil 3",
-      "bundleIdentifier": "jp.co.capcom.RE3US",
-      "bundleId": "jp.co.capcom.RE3US",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/df/3b/ffdf3b1a-1d74-da1b-ccb1-e66633bce150/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
-      "localizedDescription": "Game features:\n- Full base game unlocked without an in-app purchase.",
-      "category": "Games",
-      "versions": [
-        {
-          "version": "last version",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-3",
-          "date": "2026-08-24",
-          "size": 545259520
-        }
-      ],
-      "version": "last version",
-      "versionDate": "2026-09-21",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-3",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/resident-evil-3",
-      "size": 545259520,
-      "addedAt": "2026-08-22",
-      "updatedAt": "2026-09-21",
-      "_rowKey": 208
-    },
-    {
-      "id": "APP-4467219331",
-      "name": "Resident evil 4",
-      "bundleIdentifier": "jp.co.capcom.RE4US",
-      "bundleId": "jp.co.capcom.RE4US",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/c8/c9/24c8c984-811f-2806-f307-1535d0fe84c8/AppIcon-1x_U007epad-0-11-0-85-220-0.png/512x512bb.jpg",
-      "localizedDescription": "Game features:\n- Full base game unlocked without an in-app purchase.",
-      "category": "Games",
-      "versions": [
-        {
-          "version": "last version",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-4",
-          "date": "2026-08-24",
-          "size": 482344960
-        }
-      ],
-      "version": "last version",
-      "versionDate": "2026-09-21",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-4",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/resident-evil-4",
-      "size": 482344960,
-      "addedAt": "2026-08-22",
-      "updatedAt": "2026-09-21",
-      "_rowKey": 209
-    },
-    {
-      "id": "APP-2133282875",
-      "name": "Resident evil 7 Biohazard",
-      "bundleIdentifier": "jp.co.capcom.RE7US",
-      "bundleId": "jp.co.capcom.RE7US",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/7e/ef/be7eef57-7e97-baeb-5861-8afb59c31588/AppIcon-0-0-1x_U007epad-0-10-0-85-220.png/512x512bb.jpg",
-      "localizedDescription": "Game features:\n- Full base game unlocked without an in-app purchase.",
-      "category": "Games",
-      "versions": [
-        {
-          "version": "last version",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-7-biohazard",
-          "date": "2026-08-24",
-          "size": 1063256064
-        }
-      ],
-      "version": "last version",
-      "versionDate": "2026-09-21",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-7-biohazard",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/resident-evil-7-biohazard",
-      "size": 1063256064,
-      "addedAt": "2026-08-22",
-      "updatedAt": "2026-09-21",
-      "_rowKey": 210
     },
     {
       "id": "APP-8100023479",
@@ -20452,31 +20237,6 @@
       "downloadURL": "https://dl.ikiraplus.workers.dev/dl/lortv-pro_1.5-1",
       "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/lortv-pro_1.5-1",
       "size": 34812723,
-      "addedAt": "2026-09-02",
-      "updatedAt": "2026-09-19"
-    },
-    {
-      "id": "APP-2549763655",
-      "name": "TikTok DL",
-      "bundleIdentifier": "com.zhiliaoapp.musically",
-      "bundleId": "com.zhiliaoapp.musically",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/f9/7a/86f97a45-d6d6-efd9-c24a-d7c614482369/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "localizedDescription": "App features:\n- Download videos and photos without watermark.\n- Download stories.\n- Ads removed.\n- Change country and region.\n- Show video progress bar.\n- Automatically play the next video and prevent video repetition.\n- Save the profile picture and copy the username and description.\n- Display disabled comments and increase the number of comment characters.\n- Hide the UI and open links in Safari.\n- Lock the app with Face ID or Touch ID.",
-      "category": "communication",
-      "recommended": false,
-      "versions": [
-        {
-          "version": "46.3.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-dl_46.3.1",
-          "date": "2026-09-02",
-          "size": 469657190
-        }
-      ],
-      "version": "46.3.1",
-      "versionDate": "2026-09-19",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-dl_46.3.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tiktok-dl_46.3.1",
-      "size": 469657190,
       "addedAt": "2026-09-02",
       "updatedAt": "2026-09-19"
     },
@@ -40670,36 +40430,6 @@
       "size": 473641779,
       "addedAt": "2026-10-15",
       "updatedAt": "2026-11-02"
-    },
-    {
-      "id": "app-1792086681439",
-      "name": "8Ball Pool Hack NoCodes",
-      "bundleIdentifier": "com.miniclip.8ballpoolmult",
-      "bundleId": "com.miniclip.8ballpoolmult",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/85/9c/92/859c9268-1e05-0d6e-601e-f1d723fececb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "localizedDescription": "Here is your hack without codes or subscription .\n\nIts most prominent features:\n- Auto Aim mode to help automatically choose the appropriate shooting angle with several control modes.\n- Auto Play mode to execute strikes automatically with different playing modes and the ability to turn it on or off quickly.\n- Display prediction lines of the ball's path before the shot is taken to help determine the angle of impact and direction of movement.\n- Shows the expected path of the opponent's shots to make it easier to read the table position.\n- Defines table boundaries to help account for ball bounces off the edges.\n- Show pocket indicators to make it easier to determine the path of the ball towards the appropriate pocket.\n- Display the end points of the projected path to see the approximate position the ball will reach.\n- Track moving balls and show their path during play.\n- Alert when there is a possibility of the white ball entering one of the pockets.\n- Alert when a strike is directed at an illegal ball.\n- Display the breakage percentage to help evaluate the opening stroke.\n- Add a visual trace behind the balls as they move, with the ability to customize it.\n- Broadcast and recording protection to hide aids while sharing or recording gameplay.\n- Support for several languages, most notably Arabic and English.",
-      "category": "Games",
-      "recommended": false,
-      "toolVersion": "2.4",
-      "versions": [
-        {
-          "version": "56.31.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/play-8ball-pool-crack_56.31.1",
-          "date": "2026-10-18",
-          "size": 91855257
-        },
-        {
-          "version": "56.31.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/play-8ball-pool-cracked_56.31.0"
-        }
-      ],
-      "version": "56.31.1",
-      "versionDate": "2026-10-18",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/play-8ball-pool-crack_56.31.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/play-8ball-pool-crack_56.31.1",
-      "size": 91855257,
-      "addedAt": "2026-10-15",
-      "updatedAt": "2026-10-18"
     },
     {
       "id": "app-1792090962443",

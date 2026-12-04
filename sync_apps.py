@@ -746,10 +746,16 @@ def prepare_source_records(jom_source, target_apps):
     seen_source_keys = set()
     source_records = []
     skipped_certificates = []
+    skipped_hidden = []
     skipped_source_duplicates = []
     target_match_collisions = []
 
     for source_index, raw_app in enumerate(jom_apps[start_index:], start=start_index):
+        # Hidden source apps must never be exported; unmatched old entries are removed below.
+        if raw_app.get("hidden") is True:
+            skipped_hidden.append(clean_text(raw_app.get("name") or raw_app.get("id")))
+            continue
+
         if is_certificate_app(raw_app):
             skipped_certificates.append(clean_text(raw_app.get("name") or raw_app.get("id")))
             continue
@@ -801,6 +807,7 @@ def prepare_source_records(jom_source, target_apps):
     report = {
         "ignored_before_start": ignored_before_start,
         "skipped_certificates": skipped_certificates,
+        "skipped_hidden": skipped_hidden,
         "skipped_source_duplicates": skipped_source_duplicates,
         "duplicate_target_keys": duplicate_target_keys,
         "target_match_collisions": target_match_collisions,
@@ -1017,7 +1024,7 @@ def print_report(path, report, apps_count):
     for name in report["new_apps"][:30]:
         print(f"   - new: {name}")
 
-    print(f"✅ removed apps not in source / duplicates / certificates: {len(report['removed_apps'])}")
+    print(f"✅ removed apps not in source / duplicates / certificates / hidden: {len(report['removed_apps'])}")
     for name in report["removed_apps"][:30]:
         print(f"   - removed: {name}")
 
@@ -1025,6 +1032,10 @@ def print_report(path, report, apps_count):
     print(f"✅ skipped certificate apps after ريكرام: {len(report['skipped_certificates'])}")
     for name in report["skipped_certificates"][:20]:
         print(f"   - skipped certificate: {name}")
+
+    print(f"✅ skipped hidden apps: {len(report['skipped_hidden'])}")
+    for name in report["skipped_hidden"][:20]:
+        print(f"   - skipped hidden: {name}")
 
     print(f"✅ skipped duplicate source apps: {len(report['skipped_source_duplicates'])}")
     for name in report["skipped_source_duplicates"][:20]:
