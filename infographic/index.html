@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e5f1ff">
+<title>كيرا بلس | التطبيقات المجانية — نموذج إنفوغرافيك</title>
+<link rel="preconnect" href="https://i.ibb.co">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:STC;src:local('STC Bold'),local('STC-Bold');font-weight:700}
+:root{color-scheme:light;--bg:#edf5ff;--panel:#fff;--surface:#f6faff;--ink:#142f54;--muted:#54718d;--line:#dce9f6;--blue:#1969c9;--blue-dark:#123f96;--shadow:0 8px 25px #2d6fa30b}
+body.dark{color-scheme:dark;--bg:#0c1a2b;--panel:#15263b;--surface:#1b3048;--ink:#e8f3ff;--muted:#a6c3de;--line:#2b425b;--blue:#72b8ff;--blue-dark:#b1d9ff;--shadow:0 8px 25px #0002}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding:16px}
+body{margin:0;background:radial-gradient(ellipse at 10% 0%,#9ecdfb40,transparent 48%),var(--bg);font-family:STC,Cairo,system-ui,sans-serif;color:var(--ink);font-weight:700;line-height:1.5;min-height:100dvh}
+button,input{font:inherit}
+button,a,input{-webkit-tap-highlight-color:transparent}
+button,a{touch-action:manipulation}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #4c9bef;outline-offset:3px}
+a{color:inherit;text-decoration:none}
+svg{width:22px;height:22px;display:block;flex:none}
+.wrap{max-width:1050px;margin:auto;padding:18px 18px 28px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-mark{height:45px;width:45px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(145deg,#59baff,#1253c1);color:white;box-shadow:0 5px 14px #1767c52b}
+.brand-mark svg{width:29px;height:29px;stroke-width:3}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text strong{font-size:21px;font-weight:900;letter-spacing:-.8px;direction:ltr;text-align:right}
+.brand-text span{font-size:11px;color:var(--muted);margin-top:5px}
+.top-actions{display:flex;align-items:center;gap:7px}
+.theme-toggle,.channel-link{border:1px solid var(--line);background:var(--panel);border-radius:13px;height:42px;display:flex;align-items:center;justify-content:center;color:var(--blue);box-shadow:var(--shadow)}
+.theme-toggle{width:42px;padding:0}
+.channel-link{padding:0 12px;gap:7px;font-size:12px}
+.channel-link svg{width:17px;height:17px}
+.hero{isolation:isolate;position:relative;overflow:hidden;min-height:244px;border-radius:28px;padding:27px 28px 24px;background:linear-gradient(117deg,#0d3598 0%,#1667c7 46%,#369ce9 100%);box-shadow:0 16px 35px #1b60af27;color:white;display:flex;flex-direction:column;justify-content:center}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 22% 25%,#c9ebff22,transparent 58%),repeating-linear-gradient(125deg,#fff0 0 25px,#ffffff0d 26px,#fff0 27px);pointer-events:none}
+.hero-lines{position:absolute;left:-15%;bottom:-36%;width:77%;height:110%;border:19px solid #b5e3ff1e;border-radius:50%;transform:rotate(-16deg);z-index:-1}
+.hero-lines:after,.hero-lines:before{content:"";position:absolute;inset:20px;border:2px solid #bce9ff43;border-radius:50%}
+.hero-lines:after{inset:-42px;border:2px solid #bce9ff2a}
+.hero-content{width:67%;position:relative;z-index:2}
+.hero-kicker{display:inline-flex;gap:6px;align-items:center;font-size:12px;font-weight:800;letter-spacing:.25px;color:#e4f6ff;background:#ffffff17;border:1px solid #ffffff33;padding:4px 10px;border-radius:99px;margin-bottom:13px}
+.hero-kicker svg{width:15px;height:15px}
+.hero h1{margin:0;font-weight:900;font-size:clamp(29px,5vw,48px);line-height:1.19;letter-spacing:-1.1px}
+.hero h1 span{display:block;color:#bde9ff}
+.hero p{margin:10px 0 0;max-width:330px;font-weight:600;font-size:14px;color:#e2f4ff;line-height:1.7}
+.hero-art{position:absolute;left:3%;top:50%;width:35%;height:205px;transform:translateY(-50%);z-index:1;pointer-events:none;direction:ltr}
+.orbit{position:absolute;inset:2% 3%;border:1px dashed #e4f6ff6b;border-radius:50%;transform:rotate(-15deg)}
+.orbit::before,.orbit::after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:#d4f4ff;box-shadow:0 0 0 5px #bbebff2a;left:9%;top:28%}
+.orbit::after{left:auto;right:6%;top:auto;bottom:29%}
+.floating-app{position:absolute;border-radius:21%;width:clamp(52px,8vw,86px);aspect-ratio:1;padding:3px;background:#ffffffba;box-shadow:0 12px 24px #09285c55;overflow:hidden;transform:rotate(var(--angle))}
+.floating-app img{width:100%;height:100%;object-fit:cover;border-radius:19%;display:block}
+.float-1{top:8%;left:12%;--angle:-13deg}.float-2{top:0;left:53%;--angle:12deg}.float-3{bottom:5%;left:17%;--angle:8deg}.float-4{bottom:15%;left:57%;--angle:-9deg}
+.hero-plus{position:absolute;font-size:84px;font-weight:900;color:#fff1;left:37%;top:13%}
+.stats{display:grid;grid-template-columns:1fr 1fr 1.25fr;border:1px solid var(--line);background:var(--panel);border-radius:19px;margin:12px 0 19px;padding:12px 6px;box-shadow:var(--shadow)}
+.stat{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:1px solid var(--line);gap:1px;text-align:center}
+.stat:last-child{border-left:0}
+.stat strong{font-size:27px;line-height:1.15;font-weight:900;color:var(--blue)}
+.stat span{font-size:11px;color:var(--muted);font-weight:700}
+.stat-status{gap:5px}
+.stat-status strong{display:flex;align-items:center;gap:6px;font-size:15px}
+.stat-status svg{width:18px;height:18px}
+.catalog-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:4px 1px 10px}
+.catalog-top h2{font-size:20px;font-weight:900;margin:0;white-space:nowrap}
+.search-wrap{display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:10px 12px;width:min(100%,300px);color:var(--muted)}
+.search-wrap svg{width:18px;height:18px}
+.search-wrap input{width:100%;min-width:0;outline:none;border:0;background:transparent;color:var(--ink);font-size:13px;font-weight:600}
+.search-wrap:focus-within{outline:2px solid #69adf4}
+.filters{display:flex;gap:7px;margin:0 0 15px;overflow:auto;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filter{display:flex;align-items:center;justify-content:center;gap:5px;border:1px solid var(--line);border-radius:12px;color:var(--muted);background:var(--panel);padding:8px 11px;font-size:12px;white-space:nowrap;flex-shrink:0;font-weight:800;transition:background .15s}
+.filter svg{width:15px;height:15px}
+.filter.active{color:white;border-color:#1e6acb;background:#1e6acb}
+.category{--cat:#246cba;--cat-rgb:36,108,186;margin-bottom:15px;border:1px solid var(--line);background:var(--panel);padding:13px;border-radius:23px;box-shadow:var(--shadow)}
+.category.watch{--cat:#187e91;--cat-rgb:24,126,145}
+.category.creative{--cat:#7c65be;--cat-rgb:124,101,190}
+body.dark .category.social{--cat:#78bbff;--cat-rgb:120,187,255}
+body.dark .category.watch{--cat:#67d6db;--cat-rgb:103,214,219}
+body.dark .category.creative{--cat:#cab2ff;--cat-rgb:202,178,255}
+.category-head{display:flex;align-items:center;gap:12px;position:relative;padding:4px 2px 12px;margin-bottom:0}
+.category-icon{display:grid;place-items:center;width:50px;height:50px;border-radius:16px;background:rgba(var(--cat-rgb),.1);color:var(--cat);border:1px solid rgba(var(--cat-rgb),.14)}
+.category-icon svg{width:25px;height:25px}
+.category-label{min-width:0;flex:1}
+.eyebrow{font-size:10px;color:var(--cat);font-weight:900;display:block;letter-spacing:.8px}
+.category-label h2{font-size:20px;line-height:1.25;font-weight:900;margin:1px 0}
+.category-label p{font-size:11px;color:var(--muted);margin:2px 0 0;font-weight:600}
+.count{display:flex;flex-direction:column;align-items:center;color:var(--cat);line-height:1.15;min-width:47px;border-right:1px solid var(--line);padding-right:12px}
+.count strong{font-size:29px;letter-spacing:-1px;font-weight:900;font-variant-numeric:tabular-nums}
+.count span{font-size:10px;margin-top:3px}
+.apps-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;align-items:start}
+.app-card{min-width:0;display:flex;flex-direction:column;gap:9px;padding:11px;border:1px solid var(--line);border-radius:17px;background:var(--surface);position:relative;overflow:hidden}
+.app-card::before{content:"";height:3px;position:absolute;top:0;right:12px;left:12px;border-radius:0 0 6px 6px;background:linear-gradient(90deg,transparent,rgba(var(--cat-rgb),.38),transparent)}
+.card-top{display:flex;align-items:center;gap:9px;min-height:66px;min-width:0}
+.app-icon{width:56px;height:56px;flex:none;border-radius:15px;overflow:hidden;background:rgba(var(--cat-rgb),.12);border:1px solid rgba(var(--cat-rgb),.12);box-shadow:0 4px 10px #0000000a}
+.app-icon img{display:block;width:100%;height:100%;object-fit:cover}
+.app-title{flex:1;min-width:0}
+.app-title h3{font-size:15px;line-height:1.45;margin:0;color:var(--ink);font-weight:900;overflow-wrap:anywhere;text-align:right}
+.app-label{display:block;color:var(--cat);font-size:10px;margin-top:3px;font-weight:700}
+.card-actions{display:flex;gap:6px;align-items:stretch}
+.install-btn{min-height:37px;border:0;border-radius:10px;flex:1;display:flex;align-items:center;justify-content:center;gap:6px;background:linear-gradient(115deg,#2979d5,#1958b5);color:white;font-weight:900;font-size:13px;transition:filter .15s,transform .15s}
+.install-btn svg{width:16px;height:16px}
+.install-btn:hover{filter:brightness(1.08)}
+.install-btn:active,.tip-btn:active{transform:scale(.97)}
+.install-btn:disabled{opacity:.75}
+.tip-btn{flex:none;width:38px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center;color:var(--cat);background:var(--panel)}
+.tip-btn[aria-expanded=true]{color:var(--panel);background:var(--cat);border-color:var(--cat)}
+.tip-btn svg{width:17px;height:17px}
+.app-warning{padding:9px 10px;border-radius:10px;background:rgba(var(--cat-rgb),.08);color:var(--ink);font-size:12px;line-height:1.85;font-weight:600;border:1px solid rgba(var(--cat-rgb),.15)}
+.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:18px;background:var(--panel)}
+.guide{border:1px solid var(--line);border-radius:22px;padding:15px;background:var(--panel);box-shadow:var(--shadow);margin:16px 0;position:relative;overflow:hidden}
+.guide-head{display:flex;align-items:center;gap:9px;color:var(--blue-dark);margin-bottom:8px}
+.guide-head svg{width:27px;height:27px;color:var(--blue)}
+.guide h2{font-size:18px;margin:0;font-weight:900}
+.guide p{font-size:12px;color:var(--muted);margin:0 0 12px;font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.step{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px;padding:9px 4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink);font-size:11px}
+.step strong{font-size:13px;color:var(--blue);font-weight:900;line-height:1}
+.footer{display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(125deg,#113c93,#176fc9);border-radius:18px;padding:14px 16px;color:white}
+.footer strong{display:block;font-weight:900;font-size:16px}
+.footer small{font-size:11px;color:#d9edff;font-weight:600}
+.support{display:flex;align-items:center;gap:8px;border:1px solid #ffffff55;background:#ffffff16;border-radius:12px;padding:10px 13px;white-space:nowrap;font-size:12px}
+.support svg{width:16px;height:16px}
+#toast{position:fixed;bottom:calc(16px + env(safe-area-inset-bottom));left:50%;transform:translate(-50%,15px);opacity:0;pointer-events:none;z-index:999;max-width:90%;width:max-content;background:#102e55;color:white;border-radius:14px;padding:10px 18px;transition:all .2s;font-size:13px;box-shadow:0 10px 33px #0e2c5530}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:700px){.wrap{padding:12px 12px 26px}.hero{min-height:212px;padding:21px 20px}.hero-content{width:65%}.hero-art{left:2%;width:35%;height:160px}.floating-app{width:clamp(45px,11vw,66px)}.hero p{font-size:12px}.hero-kicker{font-size:10px}.apps-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.category{padding:10px}.category-label h2{font-size:18px}.category-head{gap:10px;padding-bottom:11px}.category-icon{width:44px;height:44px}.app-card{padding:9px;gap:7px}.app-icon{width:48px;height:48px;border-radius:13px}.card-top{min-height:61px;gap:7px}.app-title h3{font-size:13.5px}.app-label{font-size:9px}.hero h1{font-size:clamp(26px,6.6vw,40px)}}
+@media(max-width:370px){.wrap{padding-inline:8px}.hero{padding-inline:15px;min-height:205px}.hero-art{left:0;width:36%}.hero-content{width:67%}.floating-app{width:44px}.app-icon{width:42px;height:42px}.app-card{padding:8px}.app-title h3{font-size:12px}.card-top{gap:5px}.category{padding:8px}.category-label p{font-size:10px}.count{padding-right:8px}.catalog-top h2{font-size:17px}.search-wrap{padding:9px}.channel-link{padding:0 9px}.guide h2{font-size:16px}}
+@media(min-width:900px){.apps-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.category.watch .apps-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.category.creative .apps-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:260px}.hero-art{height:220px;width:31%}.wrap{padding:25px 28px 35px}.category{padding:17px}.app-card{padding:13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="topbar">
+<div class="brand"><div class="brand-mark"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div><div class="brand-text"><strong>iKiraPlus</strong><span>كيرا بلس · التطبيقات المجانية</span></div></div>
+<div class="top-actions"><a class="channel-link" href="https://t.me/ikiraplus" target="_blank" rel="noopener noreferrer"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 3-7 19-4-9-9-4 20-6Z"/><path d="m11 13 11-10"/></svg> القناة</a><button type="button" id="themeToggle" class="theme-toggle" aria-label="تغيير الثيم" aria-pressed="false"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13.35a9 9 0 1 1-10.25-10.25 7 7 0 0 0 10.25 10.25Z"/></svg></button></div>
+</header>
+<main>
+<section class="hero"><div class="hero-lines"></div><div class="hero-art" aria-hidden="true"><div class="orbit"></div><span class="hero-plus">+</span><div class="floating-app float-1"><img src="https://i.ibb.co/8DNpKFv5/IMG-7068.png" alt="" width="80" height="80" decoding="async"></div><div class="floating-app float-2"><img src="https://i.ibb.co/WWTMJqS2/telegramplus.png" alt="" width="80" height="80" decoding="async"></div><div class="floating-app float-3"><img src="https://i.ibb.co/hxj3GJKB/EAFAC971-F96-B-4-A80-AF88-92-B50-CD73-D4-C.png" alt="" width="80" height="80" decoding="async"></div><div class="floating-app float-4"><img src="https://i.ibb.co/3mF6Mk2K/1a3d45cd57d75b0755d6c5cc59edc945.png" alt="" width="80" height="80" decoding="async"></div></div><div class="hero-content"><span class="hero-kicker"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg> شهادة مجانية مؤقتة</span><h1>تطبيقات بلس<span>مجاناً للآيفون</span></h1><p>تطبيقاتك المفضلة بمكان واحد، اختار التطبيق وثبّته مباشرة.</p></div></section>
+<div class="stats" aria-label="نظرة عامة على التطبيقات"><div class="stat"><strong>12</strong><span>تطبيق</span></div><div class="stat"><strong>3</strong><span>أقسام</span></div><div class="stat stat-status"><strong><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>مجانية</strong><span>شهادة مؤقتة</span></div></div>
+<div class="catalog-top"><h2>استكشف التطبيقات</h2><label class="search-wrap"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="ابحث عن تطبيق…" aria-label="ابحث عن تطبيق"></label></div>
+<nav class="filters" aria-label="تصفية الأقسام"><button class="filter active" type="button" data-filter="all" aria-pressed="true"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg> الكل</button><button class="filter" type="button" data-filter="social" aria-pressed="false"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.7-4.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 11.5h7"/></svg> تواصل اجتماعي</button><button class="filter" type="button" data-filter="watch" aria-pressed="false"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="m10 9 5 3-5 3z"/></svg> المشاهدة والترفيه</button><button class="filter" type="button" data-filter="creative" aria-pressed="false"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="m3 17 5-4 3 3 4-5 6 6"/></svg> تعديل الصور</button></nav>
+<section class="category social" id="social" data-group="social"><div class="category-head"><div class="category-icon"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.7-4.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 11.5h7"/></svg></div><div class="category-label"><span class="eyebrow">القسم 01</span><h2>تواصل اجتماعي</h2><p>تطبيقات التواصل بنسخ بلس</p></div><div class="count"><strong>04</strong><span>تطبيقات</span></div></div><div class="apps-grid"><article class="app-card" data-name="ريوكرام ( هونيستا )"><div class="card-top"><div class="app-icon"><img src="https://i.ibb.co/8DNpKFv5/IMG-7068.png" alt="" loading="eager" decoding="async" width="56" height="56"></div><div class="app-title"><h3 dir="auto">ريوكرام ( هونيستا )</h3><span class="app-label">تطبيق · ملاحظة</span></div></div><div class="card-actions"><button type="button" class="install-btn" data-idx="1" data-direct="false" aria-label="تثبيت ريوكرام ( هونيستا )"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg><span>تثبيت</span></button><button type="button" class="tip-btn" aria-expanded="false" aria-controls="note-1" aria-label="ملاحظة ريوكرام ( هونيستا )" title="ملاحظة"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg></button></div><div class="app-warning" id="note-1" hidden>لفتح مميزات النسخة اضغط ضغطة مطوله على زر الهوم بالاسفل ( زر البيت بجانب الريلزات )</div></article><article class="app-card" data-name="واتساب كولد"><div class="card-top"><div class="app-icon"><img src="https://i.ibb.co/3mF6Mk2K/1a3d45cd57d75b0755d6c5cc59edc945.png" alt="" loading="eager" decoding="async" width="56" height="56"></div><div class="app-title"><h3 dir="auto">واتساب كولد</h3><span class="app-label">تطبيق · ملاحظة</span></div></div><div class="card-actions"><button type="button" class="install-btn" data-idx="2" data-direct="false" aria-label="تثبيت واتساب كولد"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg><span>تثبيت</span></button><button type="button" class="tip-btn" aria-expanded="false" aria-controls="note-2" aria-label="ملاحظة واتساب كولد" title="ملاحظة"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg></button></div><div class="app-warning" id="note-2" hidden>اذا اردت استخدام النسخه بشكل ثانوي بجانب الاساسية قم بالتسجيل بها عن طريق خيار ( الربط كجهاز مصاحب )</div></article><article class="app-card" data-name="تيليكرام بلس"><div class="card-top"><div class="app-icon"><img src="https://i.ibb.co/WWTMJqS2/telegramplus.png" alt="" loading="eager" decoding="async" width="56" height="56"></div><div class="app-title"><h3 dir="auto">تيليكرام بلس</h3><span class="app-label">تطبيق · ملاحظة</span></div></div><div class="card-actions"><button type="button" class="install-btn" data-idx="3" data-direct="false" aria-label="تثبيت تيليكرام بلس"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg><span>تثبيت</span></button><button type="button" class="tip-btn" aria-expanded="false" aria-controls="note-3" aria-label="ملاحظة تيليكرام بلس" title="ملاحظة"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg></button></div><div class="app-warning" id="note-3" hidden>لتفعيل المميزات اذهب للاعدادات لقسم whitegram وهناك مميزات إضافية اذهب للاعدادات واضغط مطولاً على «اسأل سؤالاً»</div></article><article class="app-card" data-name="تيك توك بلس"><div class="card-top"><div class="app-icon"><img src="https://i.ibb.co/G3Cv9wJc/IMG-6856.jpg" alt="" loading="eager" decoding="async" width="56" height="56"></div><div class="app-title"><h3 dir="auto">تيك توك بلس</h3><span class="app-label">تطبيق iOS</span></div></div><div class="card-actions"><button type="button" class="install-btn" data-idx="4" data-direct="false" aria-label="تثبيت تيك توك بلس"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg><span>تثبيت</span></button></div></article></div></section><section class="category watch" id="watch" data-group="watch"><div class="category-head"><div class="category-icon"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="4"/><path d="m10 9 5 3-5 3z"/></svg></div><div class="category-label"><span class="eyebrow">القسم 02</span><h2>المشاهدة والترفيه</h2><p>أفلام ومسلسلات ومحتوى متنوع</p></div><div class="count"><strong>06</strong><span>تطبيقات</span></div></div><div class="apps-grid"><article class="app-card" data-name="سينمانا كيرا"><div class="card-top"><div class="app-icon"><img src="https://i.ibb.co/HD1fgH8y/F376872-B-4-E29-47-F4-ABC9-6-DA5-AA356364.png" alt="" loading="eager" decoding="async" width="56" height="56"></div><div class="app-title"><h3 dir="auto">سينمانا كيرا</h3><span class="app-label">تطبيق · ملاحظة</span></div></div><div class="card-actions"><button type="button" class="install-btn" data-idx="0" data-direct="false" aria-label="تثبيت سينمانا كيرا"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg><span>تثبيت</span></button><button type="button" class="tip-btn" aria-expanded="false" aria-controls="note-0" aria-label="ملاحظة سينمانا كيرا" title="ملاحظة"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg></button></div><div class="app-warning" id="note-0" hidden>النسخه تدعم التحميل بالكامل وتعمل مع انترنت ايرثلنك ومزوديها فقط</div></article><article class="app-card" data-name="يوتيوب بلس"><div class="card-top"><div class="app-icon"><img src="https://i.ibb.co/hxj3GJKB/EAFAC971-F96-B-4-A80-AF88-92-B50-CD73-D4-C.png" alt="" loading="eager" decoding="async" width="56" height="56"></div><div class="app-title"><h3 dir="auto">يوتيوب بلس</h3><span class="app-label">تطبيق iOS</span></div></div><div class="card-actions"><button type="button" class="install-btn" data-idx="5" data-direct="false" aria-label="تثبيت يوتيوب بلس"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg><span>تثبيت</span></button></div></article><article class="app-card" data-name="سينما بوكس"><div class="card-top"><div class="app-icon"><img src="https://i.ibb.co/DDn3tgDz/cinemabox.png" alt="" loading="eager" decoding="async" width="56" height="56"></div><div class="app-title"><h3 dir="auto">سينما بوكس</h3><span class="app-label">تطبيق · ملاحظة</span></div></div><div class="card-actions"><button type="button" class="install-btn" data-idx="11" data-direct="false" aria-label="تثبيت سينما بوكس"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg><span>تثبيت</span></button><button type="button" class="tip-btn" aria-expanded="false" aria-controls="note-11" aria-label="ملاحظة سينما بوكس" title="ملاحظة"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg></button></div><div class="app-warning" id="note-11" hidden>محذوف من المتجر يعمل مع شبكات وانترنت ( الجزيرة - سوبرسيل - هرنز )</div></article><article class="app-card" data-name="FatiScore"><div class="card-top"><div class="app-icon"><img src="https://i.ibb.co/k2QYCXrz/fatiscore.png" alt="" loading="eager" decoding="async" width="56" height="56"></div><div class="app-title"><h3 dir="auto">FatiScore</h3><span class="app-label">تطبيق · ملاحظة</span></div></div><div class="card-actions"><button type="button" class="install-btn" data-idx="9" data-direct="false" aria-label="تثبيت FatiScore"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg><span>تثبيت</span></button><button type="button" class="tip-btn" aria-expanded="false" aria-controls="note-9" aria-label="ملاحظة FatiScore" title="ملاحظة"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg></button></div><div class="app-warning" id="note-9" hidden>كود التفعيل 22455 هذا التطبيق مختص لمشاهدة القنوات الرياضية والتلفزيونية المشفرة ويحتوي قسم خاص بالأفلام والمسلسلات بالاسفل كما يحتوي قسم أنمي وموسيقى</div></article><article class="app-card" data-name="MooxTV"><div class="card-top"><div class="app-icon"><img src="https://i.ibb.co/nsN3Z9qG/mooxtv.png" alt="" loading="lazy" decoding="async" width="56" height="56"></div><div class="app-title"><h3 dir="auto">MooxTV</h3><span class="app-label">تطبيق iOS</span></div></div><div class="card-actions"><button type="button" class="install-btn" data-idx="6" data-direct="false" aria-label="تثبيت MooxTV"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg><span>تثبيت</span></button></div></article><article class="app-card" data-name="Hitv Pro"><div class="card-top"><div class="app-icon"><img src="https://i.ibb.co/Jj6ycNq4/CB3973-F3-F85-C-4926-979-E-0486-B1-C56-B77.png" alt="" loading="lazy" decoding="async" width="56" height="56"></div><div class="app-title"><h3 dir="auto">Hitv Pro</h3><span class="app-label">تطبيق iOS</span></div></div><div class="card-actions"><button type="button" class="install-btn" data-idx="7" data-direct="false" aria-label="تثبيت Hitv Pro"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg><span>تثبيت</span></button></div></article></div></section><section class="category creative" id="creative" data-group="creative"><div class="category-head"><div class="category-icon"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="m3 17 5-4 3 3 4-5 6 6"/></svg></div><div class="category-label"><span class="eyebrow">القسم 03</span><h2>تعديل الصور</h2><p>تحرير الصور وتحسين جودتها</p></div><div class="count"><strong>02</strong><span>تطبيقات</span></div></div><div class="apps-grid"><article class="app-card" data-name="picsart"><div class="card-top"><div class="app-icon"><img src="https://i.ibb.co/0pPkC4WM/piscart.png" alt="" loading="eager" decoding="async" width="56" height="56"></div><div class="app-title"><h3 dir="auto">picsart</h3><span class="app-label">تطبيق iOS</span></div></div><div class="card-actions"><button type="button" class="install-btn" data-idx="10" data-direct="false" aria-label="تثبيت picsart"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg><span>تثبيت</span></button></div></article><article class="app-card" data-name="Remini pro"><div class="card-top"><div class="app-icon"><img src="https://i.ibb.co/cKCkKzXR/EAFA8-A9-E-B26-F-4-BEB-868-F-9-FA46-AFBD659.png" alt="" loading="eager" decoding="async" width="56" height="56"></div><div class="app-title"><h3 dir="auto">Remini pro</h3><span class="app-label">تطبيق iOS</span></div></div><div class="card-actions"><button type="button" class="install-btn" data-idx="8" data-direct="false" aria-label="تثبيت Remini pro"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M5 17v3h14v-3"/></svg><span>تثبيت</span></button></div></article></div></section>
+<div class="empty" hidden id="empty">ما لكينا تطبيق بهذا الاسم. جرّب كلمة ثانية.</div>
+<section class="guide"><div class="guide-head"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg><h2>خطوات توثيق الشهادة</h2></div><p>إذا ظهرت لك رسالة «المؤسسة غير موثوق بها» اتبع الخطوات التالية:</p><div class="steps"><div class="step"><strong>01</strong>الإعدادات</div><div class="step"><strong>02</strong>عام</div><div class="step"><strong>03</strong>إدارة الأجهزة</div><div class="step"><strong>04</strong>وثّق الشهادة</div></div></section>
+</main>
+<footer class="footer"><div><strong>تحتاج مساعدة؟</strong><small>اذا واجهتك مشكلة تواصل معي هنا</small></div><a class="support" href="https://t.me/ikira18" target="_blank" rel="noopener noreferrer"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 3-7 19-4-9-9-4 20-6Z"/><path d="m11 13 11-10"/></svg> تواصل معي</a></footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+const installLinks=[ 'aXRtcy1zZXJ2aWNlczovLz9hY3Rpb249ZG93bmxvYWQtbWFuaWZlc3QmdXJsPWh0dHBzOi8vaWtpcmFwbHVzLnBhZ2VzLmRldi9tYW5pZmVzdC1jaW5lbWFuYS5wbGlzdA==', 'aXRtcy1zZXJ2aWNlczovLz9hY3Rpb249ZG93bmxvYWQtbWFuaWZlc3QmdXJsPWh0dHBzOi8vaWtpcmFwbHVzLnBhZ2VzLmRldi9tYW5pZmVzdC1yZWdyYW0ucGxpc3Q=', 'aXRtcy1zZXJ2aWNlczovLz9hY3Rpb249ZG93bmxvYWQtbWFuaWZlc3QmdXJsPWh0dHBzOi8vaWtpcmFwbHVzLnBhZ2VzLmRldi9tYW5pZmVzdC13aGF0c2FwcGdvbGQucGxpc3Q=', 'aXRtcy1zZXJ2aWNlczovLz9hY3Rpb249ZG93bmxvYWQtbWFuaWZlc3QmdXJsPWh0dHBzOi8vaWtpcmFwbHVzLnBhZ2VzLmRldi9tYW5pZmVzdC10ZWxlZ3JhbXBsdXMucGxpc3Q=', 'aXRtcy1zZXJ2aWNlczovLz9hY3Rpb249ZG93bmxvYWQtbWFuaWZlc3QmdXJsPWh0dHBzOi8vaWtpcmFwbHVzLnBhZ2VzLmRldi9tYW5pZmVzdC10aWt0b2twbHVzLnBsaXN0', 'aXRtcy1zZXJ2aWNlczovLz9hY3Rpb249ZG93bmxvYWQtbWFuaWZlc3QmdXJsPWh0dHBzOi8vaWtpcmFwbHVzLnBhZ2VzLmRldi9tYW5pZmVzdC15b3V0dWJlcGx1cy5wbGlzdA==', 'aXRtcy1zZXJ2aWNlczovLz9hY3Rpb249ZG93bmxvYWQtbWFuaWZlc3QmdXJsPWh0dHBzOi8vaWtpcmFwbHVzLnBhZ2VzLmRldi9tYW5pZmVzdC1tb294dHYucGxpc3Q=', 'aXRtcy1zZXJ2aWNlczovLz9hY3Rpb249ZG93bmxvYWQtbWFuaWZlc3QmdXJsPWh0dHBzOi8vaWtpcmFwbHVzLnBhZ2VzLmRldi9tYW5pZmVzdC1oaXR2LnBsaXN0', 'aXRtcy1zZXJ2aWNlczovLz9hY3Rpb249ZG93bmxvYWQtbWFuaWZlc3QmdXJsPWh0dHBzOi8vaWtpcmFwbHVzLnBhZ2VzLmRldi9tYW5pZmVzdC1yZW1pbmlwbHVzLnBsaXN0', 'aXRtcy1zZXJ2aWNlczovLz9hY3Rpb249ZG93bmxvYWQtbWFuaWZlc3QmdXJsPWh0dHBzOi8vaWtpcmFwbHVzLnBhZ2VzLmRldi9tYW5pZmVzdC1mYXRpc2NvcmUucGxpc3Q=', 'aXRtcy1zZXJ2aWNlczovLz9hY3Rpb249ZG93bmxvYWQtbWFuaWZlc3QmdXJsPWh0dHBzOi8vaWtpcmFwbHVzLnBhZ2VzLmRldi9tYW5pZmVzdC1waWNzYXJ0LnBsaXN0', 'aXRtcy1zZXJ2aWNlczovLz9hY3Rpb249ZG93bmxvYWQtbWFuaWZlc3QmdXJsPWh0dHBzOi8vaWtpcmFwbHVzLnBhZ2VzLmRldi9tYW5pZmVzdC1jaW5lbWFib3gucGxpc3Q='
+      ];
+let activeFilter='all';
+const sections=[...document.querySelectorAll('.category')];
+const search=document.getElementById('search');
+function applyFilters(){
+ const q=search.value.trim().toLocaleLowerCase();
+ let found=0;
+ sections.forEach(section=>{
+  let count=0;
+  const enabled=activeFilter==='all'||activeFilter===section.dataset.group;
+  section.querySelectorAll('.app-card').forEach(card=>{
+   const show=enabled&&card.dataset.name.toLocaleLowerCase().includes(q);
+   card.hidden=!show;if(show)count++;
+  });
+  section.hidden=count===0;
+  section.querySelector('.count strong').textContent=String(count).padStart(2,'0');
+  found+=count;
+ });
+ document.getElementById('empty').hidden=found>0;
+}
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
+ activeFilter=btn.dataset.filter;
+ document.querySelectorAll('.filter').forEach(b=>{const on=b===btn;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
+ applyFilters();
+}));
+search.addEventListener('input',applyFilters);
+document.querySelectorAll('.tip-btn').forEach(btn=>btn.addEventListener('click',()=>{
+ const note=document.getElementById(btn.getAttribute('aria-controls')),open=note.hidden;
+ document.querySelectorAll('.tip-btn[aria-expanded=true]').forEach(b=>{
+  b.setAttribute('aria-expanded','false');document.getElementById(b.getAttribute('aria-controls')).hidden=true;
+ });
+ note.hidden=!open;btn.setAttribute('aria-expanded',String(open));
+}));
+let timer;
+function toast(text){const el=document.getElementById('toast');el.textContent=text;el.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>el.classList.remove('show'),2800);}
+document.querySelectorAll('.install-btn').forEach(btn=>btn.addEventListener('click',()=>{
+ const url=atob(installLinks[Number(btn.dataset.idx)]);
+ if(!/iPhone|iPad|iPod/i.test(navigator.userAgent)&&!(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)){toast('افتح الصفحة من جهاز iPhone أو iPad للتثبيت.');return;}
+ btn.disabled=true;const label=btn.querySelector('span');label.textContent='جاري التثبيت…';
+ if(btn.dataset.direct==='true')window.open(url,'_blank');else window.location.href=url;
+ setTimeout(()=>{btn.disabled=false;label.textContent='تثبيت';},1800);
+}));
+let dark=false;try{const t=localStorage.getItem('ikira-infographic-theme');dark=t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;}catch(e){}
+const theme=document.getElementById('themeToggle');
+function setTheme(){document.body.classList.toggle('dark',dark);theme.setAttribute('aria-pressed',String(dark));theme.innerHTML=dark?"<svg class=\"\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4\"/></svg>":"<svg class=\"\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20.9 13.35a9 9 0 1 1-10.25-10.25 7 7 0 0 0 10.25 10.25Z\"/></svg>";document.querySelector('meta[name=theme-color]').setAttribute('content',dark?'#0c1a2b':'#e5f1ff');}
+theme.addEventListener('click',()=>{dark=!dark;setTheme();try{localStorage.setItem('ikira-infographic-theme',dark?'dark':'light');}catch(e){}});
+setTheme();
+</script>
+</body>
+</html>
