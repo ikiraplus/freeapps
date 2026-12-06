@@ -104,7 +104,7 @@ async function play(){if(!loaded||recording||starting||!voiceBuffer)return;start
 function pause(){if(playing&&audioCtx)t=voiceTime();playing=false;stopVoice();cancelAnimationFrame(raf);ui()}
 $('play').onclick=()=>playing?pause():play();
 $('restart').onclick=()=>{pause();t=0;render(t);ui();play()};
-$('seek').oninput=()=>{const wasPlaying=playing;pause();t=Number($('seek').value);render(t);ui();if(wasPlaying&&t<DURATION)play()};
+$('seek').oninput=()=>{const target=Number($('seek').value),wasPlaying=playing;pause();t=target;render(t);ui();if(wasPlaying&&t<DURATION)play()};
 function loadOne(src){return new Promise(resolve=>{const img=new Image();let done=false;const finish=(v)=>{if(done)return;done=true;clearTimeout(timer);resolve(v)};const timer=setTimeout(()=>finish(null),15000);img.crossOrigin='anonymous';img.onload=()=>{try{const out=document.createElement('canvas');out.width=out.height=360;const c=out.getContext('2d'),n=Math.min(img.naturalWidth,img.naturalHeight);c.drawImage(img,(img.naturalWidth-n)/2,(img.naturalHeight-n)/2,n,n,0,0,360,360);c.getImageData(0,0,1,1);finish(out)}catch(e){finish(null)}};img.onerror=()=>finish(null);img.src=src;});}
 function supportedMime(){if(!window.MediaRecorder||!canvas.captureStream)return null;const types=['video/mp4;codecs=avc1.420034,mp4a.40.2','video/mp4','video/webm;codecs=vp8,opus','video/webm;codecs=vp9,opus','video/webm'];return types.find(x=>MediaRecorder.isTypeSupported(x))||null;}
 let mime=null;
