@@ -1538,7 +1538,8 @@
         {
           "version": "0.10.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/RainTweak-0.10.0",
-          "date": "2026-09-30"
+          "date": "2026-09-30",
+          "size": 209715
         },
         {
           "version": "0.9.6",
@@ -1549,7 +1550,7 @@
       "versionDate": "2026-09-30",
       "downloadURL": "https://dl.ikiraplus.workers.dev/dl/RainTweak-0.10.0",
       "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/RainTweak-0.10.0",
-      "size": 0,
+      "size": 209715,
       "addedAt": "2026-07-20",
       "updatedAt": "2026-09-30"
     },
