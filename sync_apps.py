@@ -52,6 +52,7 @@ APP_FIELD_ORDER = [
     "iconURL",
     "localizedDescription",
     "category",
+    "_kiraSecondaryCategory",
     "recommended",
     "toolVersion",
     "versions",
@@ -77,6 +78,7 @@ TRACKED_UPDATE_FIELDS = [
     "localizedDescription",
     "size",
     "category",
+    "_kiraSecondaryCategory",
     "versions",
     "previousVersions",
     "recommended",
@@ -463,6 +465,10 @@ def normalize_app(app, used_bundles, fallback_bundle=None, used_ids=None):
     fixed = copy.deepcopy(app)
     # Check JOM's original category before it is mapped to the public Games category.
     is_emulator_game = is_emulator_game_category(fixed.get("category"))
+    if is_emulator_game:
+        fixed["_kiraSecondaryCategory"] = "ألعاب محاكيات"
+    else:
+        fixed.pop("_kiraSecondaryCategory", None)
 
     if "name" in fixed:
         fixed["name"] = clean_text(fixed.get("name"))
@@ -923,6 +929,13 @@ def validate_output(output_source, source_records, ignored_before_start):
 
     if not output_apps:
         raise ValueError("Output has no apps")
+
+    for app, record in zip(output_apps, source_records):
+        expected = record["fixed"].get("_kiraSecondaryCategory")
+        if app.get("_kiraSecondaryCategory") != expected:
+            raise ValueError(f"Secondary category mismatch: {app.get('name')}")
+        if expected == "ألعاب محاكيات" and app.get("category") != "ألعاب":
+            raise ValueError(f"Invalid emulator game category: {app.get('name')}")
 
     first_name = output_apps[0].get("name")
     if normalize_arabic(first_name) != normalize_arabic(START_APP_NAME):
@@ -1764,6 +1777,8 @@ def translate_categories(output, old_ar_source=None, old_en_source=None):
         category = clean_text(app.get("category"))
         if category and category in category_map:
             app["category"] = category_map[category]
+        if app.get("_kiraSecondaryCategory") == "ألعاب محاكيات":
+            app["_kiraSecondaryCategory"] = "Emulator Games"
 
 
 EN_NEWS_IMAGE_OVERRIDES = {
