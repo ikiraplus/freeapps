@@ -60018,6 +60018,31 @@
       "size": 435683328,
       "addedAt": "2026-12-02",
       "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "app-1796806684744",
+      "name": "Ball Pool Autoplay",
+      "bundleIdentifier": "com.miniclip.8ballpoolmult",
+      "bundleId": "com.miniclip.8ballpoolmult",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1796806684744.png",
+      "localizedDescription": "Here is a fully localized version of Billiards.\n\nMod features:\n- Automatic aiming and shooting: You can have the assistant aim while you take the shot, or you can let it aim and shoot automatically. If you touch the table, you can take control manually.\n- Pocket Selection: Choose one of the six pockets by tapping it directly on the table or let The assistant selects the pocket for each shot. A second tap on the same pocket cancels the lock.\n- Preview the trajectory of the balls: You can see the aiming line, the point of impact of the balls, and where each ball is expected to stop after the shot.\n- Preview Rebounds: See the ball's trajectory after it hits the rim. The number of rebounds displayed can be set from one to three.\n- Finding the Right Shot: It examines the paths towards the six pockets. You can choose a shot that can withstand a slight difference in force or allows for a more precise shot with a narrower margin of error. If it doesn't find a path to the pocket, it looks for Safety shot.\n- Shot details in Arabic: The bar at the top of the table shows the type of shot, the number of the target ball, the suggested pocket, and the power level.\n- Customize Lines: Control their thickness and transparency, and choose whether you want to see the full path or the balls' stopping points.\n- Continue playing: After the results appear, you can have the assistant tap \"Play Again\" and continue in the same pattern. The menu also includes an option to skip interstitial ads.",
+      "category": "Games",
+      "recommended": true,
+      "versions": [
+        {
+          "version": "56.36.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ball-pool-autoplay_56.36.1",
+          "date": "2026-12-09",
+          "size": 95734988
+        }
+      ],
+      "version": "56.36.1",
+      "versionDate": "2026-12-09",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ball-pool-autoplay_56.36.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ball-pool-autoplay_56.36.1",
+      "size": 95734988,
+      "addedAt": "2026-12-09",
+      "updatedAt": "2026-12-09"
     }
   ],
   "translationFormatVersion": 5,
