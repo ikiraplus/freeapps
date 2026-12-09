@@ -872,37 +872,36 @@ body.dark .note-path{background:#443137;border-color:#825642;color:#ffdcc7!impor
 :root {color-scheme:light;}
 
 #free-cert-notice {
-  position:fixed; inset:0; margin:auto; width:calc(100% - 28px); max-width:410px;
+  position:fixed; inset:0; margin:auto; width:calc(100% - 28px); max-width:400px;
   max-height:calc(100% - 28px); max-height:calc(100dvh - 28px); overflow:auto; padding:0;
-  border:1px solid #e6b62f; border-radius:25px; background:#fff9e5; color:#33270e;
-  box-shadow:0 24px 80px #20180566; font-family:inherit; text-align:right;
+  border:1px solid #91cfea; border-radius:25px; background:#f5fcff; color:#17324a;
+  box-shadow:0 24px 80px #10476b50; font-family:inherit; text-align:right;
 }
-#free-cert-notice::backdrop {background:rgba(25,22,15,.68);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
-#free-cert-notice .fc-head {position:relative;isolation:isolate;overflow:hidden;min-height:146px;display:flex;align-items:center;gap:10px;padding:23px 18px;background:linear-gradient(135deg,#ffe38a,#ffd049 65%,#f9b91f);border-bottom:1px solid #ecc047}
+#free-cert-notice::backdrop {background:rgba(10,28,45,.62);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+#free-cert-notice .fc-head {position:relative;isolation:isolate;overflow:hidden;min-height:106px;display:flex;align-items:center;gap:8px;padding:9px 15px;background:linear-gradient(135deg,#dff7ff,#aeeaff 65%,#74d4f8);border-bottom:1px solid #99d9f5}
 #free-cert-notice .fc-head::before {content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 15% 20%,#fff9 0 2px,transparent 3px),repeating-linear-gradient(135deg,transparent 0 18px,#fff2 18px 20px);mask-image:linear-gradient(90deg,#000,transparent 76%);pointer-events:none}
 #free-cert-notice .fc-heading {flex:1;min-width:0;position:relative}
-#free-cert-notice .fc-tag {display:inline-flex;align-items:center;gap:6px;border:1px solid #a9761d55;border-radius:20px;background:#fff7d1a6;padding:4px 9px;font-size:11px;font-weight:700;color:#745019;margin-bottom:8px}
-#free-cert-notice .fc-tag::before {content:"";width:7px;height:7px;background:#b94a27;border-radius:50%}
-#free-cert-notice h2 {font-size:clamp(24px,6.3vw,30px);line-height:1.27;font-weight:700;letter-spacing:-.6px;margin:0;color:#36270b}
-#free-cert-notice .fc-art {width:112px;flex:0 0 112px;display:block;filter:drop-shadow(0 8px 8px #754b1520)}
-#free-cert-notice .fc-content {padding:16px 16px 18px}
-#free-cert-notice .fc-status {display:flex;align-items:center;gap:10px;padding:12px;background:#fff0cb;border:1px solid #efd18a;border-radius:15px;margin:0 0 12px}
-#free-cert-notice .fc-status-icon {display:grid;place-items:center;width:39px;height:39px;flex:0 0 39px;background:#ffe1ad;color:#a3471c;border-radius:12px}
-#free-cert-notice .fc-status svg,#free-cert-notice .fc-solution svg {width:23px;height:23px}
-#free-cert-notice .fc-status p,#free-cert-notice .fc-solution p {font-size:13px;line-height:1.75;font-weight:600;margin:0;color:#604b26}
-#free-cert-notice .fc-status strong,#free-cert-notice .fc-solution strong {display:block;color:#472f0c;font-size:14px;font-weight:700;margin-bottom:2px}
-#free-cert-notice .fc-solution {display:flex;align-items:center;gap:10px;background:#fffdf3;border:1px solid #e5cb79;border-radius:15px;padding:12px;margin-bottom:15px}
-#free-cert-notice .fc-solution-icon {display:grid;place-items:center;width:39px;height:39px;flex:0 0 39px;border-radius:12px;color:#73520d;background:#ffdf65}
+#free-cert-notice .fc-tag {display:inline-flex;align-items:center;gap:6px;border:1px solid #1e78a738;border-radius:20px;background:#ffffffa6;padding:4px 9px;font-size:11px;font-weight:700;color:#216b95;margin-bottom:5px}
+#free-cert-notice .fc-tag::before {content:"";width:7px;height:7px;background:#d65b63;border-radius:50%}
+#free-cert-notice h2 {font-size:clamp(24px,6.3vw,30px);line-height:1.27;font-weight:700;letter-spacing:-.6px;margin:0;color:#10324e}
+#free-cert-notice .fc-art {width:86px;flex:0 0 86px;display:block;filter:drop-shadow(0 8px 8px #1a73a420)}
+#free-cert-notice .fc-content {padding:11px 12px 13px}
+#free-cert-notice .fc-status {display:flex;align-items:center;gap:8px;padding:9px;background:#ebf9ff;border:1px solid #bfe9fa;border-radius:15px;margin:0 0 7px}
+#free-cert-notice .fc-status-icon {display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;background:#d8f2ff;color:#2a78a5;border-radius:12px}
+#free-cert-notice .fc-status svg,#free-cert-notice .fc-solution svg {width:19px;height:19px}
+#free-cert-notice .fc-status p,#free-cert-notice .fc-solution p {font-size:13px;line-height:1.55;font-weight:600;margin:0;color:#45657d}
+#free-cert-notice .fc-status strong,#free-cert-notice .fc-solution strong {display:block;color:#17324a;font-size:14px;font-weight:700;margin-bottom:2px}
+#free-cert-notice .fc-solution {display:flex;align-items:center;gap:10px;background:#f4fcff;border:1px solid #cdeefd;border-radius:15px;padding:12px;margin-bottom:9px}
+#free-cert-notice .fc-solution-icon {display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;border-radius:12px;color:#176d9c;background:#c7efff}
 #free-cert-notice .fc-actions {display:grid;grid-template-columns:1.65fr 1fr;gap:9px}
-#free-cert-notice .fc-actions>* {display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;border-radius:12px;padding:9px 8px;font:inherit;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;touch-action:manipulation}
-#free-cert-notice .fc-dismiss {background:#fff8df;color:#5d4518;border:1px solid #d9bd72}
-#free-cert-notice .fc-buy {background:#35290f;color:#fff1b9;border:1px solid #35290f;box-shadow:0 4px 10px #76571930}
+#free-cert-notice .fc-actions>* {display:flex;align-items:center;justify-content:center;gap:7px;min-height:43px;border-radius:12px;padding:7px 8px;font:inherit;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;touch-action:manipulation}
+#free-cert-notice .fc-dismiss {background:#f1fbff;color:#27698f;border:1px solid #bfe5f7}
+#free-cert-notice .fc-buy {background:linear-gradient(115deg,#087eb6,#159ed3);color:#ffffff;border:1px solid #087eb6;box-shadow:0 4px 10px #1697d230}
 #free-cert-notice .fc-buy svg {width:18px;height:18px;flex:none;pointer-events:none}
-#free-cert-notice .fc-actions>*:focus-visible,#free-cert-notice .fc-fallback:focus-visible {outline:3px solid #af7400;outline-offset:2px}
+#free-cert-notice .fc-actions>*:focus-visible {outline:3px solid #6ad1f7;outline-offset:2px}
 #free-cert-notice .fc-actions>*:active {transform:scale(.98)}
-#free-cert-notice .fc-fallback {display:block;width:fit-content;margin:12px auto 0;color:#795a1d;font-size:11px;text-decoration:underline;text-underline-offset:3px}
 html.fc-notice-open {overflow:hidden}
-@media(max-width:340px){#free-cert-notice .fc-head{padding:17px 12px;min-height:125px}#free-cert-notice .fc-art{width:86px;flex-basis:86px}#free-cert-notice .fc-content{padding:12px}}
+@media(max-width:340px){#free-cert-notice .fc-head{padding:10px 11px;min-height:94px}#free-cert-notice .fc-art{width:72px;flex-basis:72px}#free-cert-notice .fc-content{padding:9px}}
 
 </style>
 </head>
@@ -912,19 +911,18 @@ html.fc-notice-open {overflow:hidden}
   <div class="fc-head">
     <div class="fc-heading"><span class="fc-tag">تنبيه مهم</span><h2 id="fc-notice-title">انتهت الشهادة<br/>المجانية</h2></div>
     <svg class="fc-art" aria-hidden="true" viewBox="0 0 128 132" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="65" cy="65" r="56" fill="#fff4c0" fill-opacity=".65"/><circle cx="65" cy="65" r="47" stroke="#a87316" stroke-opacity=".23" stroke-dasharray="3 6"/>
-      <g transform="rotate(-10 62 61)"><rect x="30" y="15" width="67" height="87" rx="10" fill="#d49c29"/><rect x="25" y="10" width="67" height="87" rx="10" fill="#fffdf1" stroke="#b78b31" stroke-width="1.5"/><rect x="34" y="20" width="49" height="14" rx="4" fill="#ffe09a"/><path d="M39 45h39M39 53h32M39 61h37" stroke="#c8ad6f" stroke-width="3" stroke-linecap="round"/><path d="m46 83 2-14 10 4 10-4 2 14-12-5-12 5Z" fill="#e5b943"/><circle cx="58" cy="69" r="10" fill="#ffdf72" stroke="#bd8c21"/></g>
-      <circle cx="95" cy="91" r="25" fill="#a84722" stroke="#fff2c6" stroke-width="5"/><path d="m87 83 16 16m0-16L87 99" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M109 18v13m-6-6h12M13 82v12m-6-6h12" stroke="#fff9df" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="65" cy="65" r="56" fill="#dff7ff" fill-opacity=".65"/><circle cx="65" cy="65" r="47" stroke="#6bc7ee" stroke-opacity=".23" stroke-dasharray="3 6"/>
+      <g transform="rotate(-10 62 61)"><rect x="30" y="15" width="67" height="87" rx="10" fill="#70ccee"/><rect x="25" y="10" width="67" height="87" rx="10" fill="#ffffff" stroke="#69b9dc" stroke-width="1.5"/><rect x="34" y="20" width="49" height="14" rx="4" fill="#dff5ff"/><path d="M39 45h39M39 53h32M39 61h37" stroke="#a9c8d9" stroke-width="3" stroke-linecap="round"/><path d="m46 83 2-14 10 4 10-4 2 14-12-5-12 5Z" fill="#63c8f1"/><circle cx="58" cy="69" r="10" fill="#a6e7ff" stroke="#4aa7cf"/></g>
+      <circle cx="95" cy="91" r="25" fill="#d85b63" stroke="#ffffff" stroke-width="5"/><path d="m87 83 16 16m0-16L87 99" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M109 18v13m-6-6h12M13 82v12m-6-6h12" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
     </svg>
   </div>
   <div class="fc-content" id="fc-notice-description">
-    <div class="fc-status"><span class="fc-status-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="m9 9 6 6m0-6-6 6"/></svg></span><p><strong>التطبيقات متوقفة</strong>الشهادة المجانية انتهت، والتطبيقات الموجودة بالموقع ما راح تشتغل حالياً.</p></div>
-    <div class="fc-solution"><span class="fc-solution-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><p><strong>شهادة سنوية خاصة بجهازك</strong>تگدر تشتري شهادة سنوية مدفوعة خاصة بيك وتستغني عن الاعتماد على الشهادة المجانية.</p></div>
+    <div class="fc-status"><span class="fc-status-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="m9 9 6 6m0-6-6 6"/></svg></span><p><strong>التطبيقات متوقفة</strong>التطبيقات ما راح تشتغل حالياً. بس تتوفر شهادة مجانية جديدة راح نحدّث الموقع وتشتغل من جديد، لكن ما نعرف شوكت تتوفر.</p></div>
+    <div class="fc-solution"><span class="fc-solution-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><p><strong>شهادة سنوية خاصة بجهازك</strong>تگدر تشتري شهادة سنوية مدفوعة خاصة بيك وتستغني عن الشهادة المجانية.</p></div>
     <div class="fc-actions">
       <a class="fc-buy" href="tg://resolve?domain=ikira18&amp;text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%0A%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B4%D8%AA%D8%B1%D9%8A%20%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D8%B3%D9%86%D9%88%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D9%84%D9%8A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></svg>شراء شهادة</a>
       <button class="fc-dismiss" type="button" autofocus>حسناً</button>
     </div>
-    <a class="fc-fallback" href="https://t.me/ikira18?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%0A%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B4%D8%AA%D8%B1%D9%8A%20%D8%B4%D9%87%D8%A7%D8%AF%D8%A9%20%D8%B3%D9%86%D9%88%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D9%84%D9%8A" target="_blank" rel="noopener noreferrer">فتح المحادثة عبر المتصفح</a>
   </div>
 </dialog>
 
