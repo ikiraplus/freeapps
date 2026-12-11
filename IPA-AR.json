@@ -60068,6 +60068,110 @@
       "size": 95734988,
       "addedAt": "2026-12-09",
       "updatedAt": "2026-12-09"
+    },
+    {
+      "id": "app-1796999917741",
+      "name": "Tekken 3",
+      "bundleIdentifier": "com.ikiraplus-ps1.tekken3",
+      "bundleId": "com.ikiraplus-ps1.tekken3",
+      "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLUS/004/SLUS-00402.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tekken3_v1.0.0",
+          "date": "2026-12-11",
+          "size": 508035072
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tekken3_v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tekken3_v1.0.0",
+      "size": 508035072,
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "app-1796999952722",
+      "name": "Pepsiman",
+      "bundleIdentifier": "com.ikiraplus-ps1.pepsiman",
+      "bundleId": "com.ikiraplus-ps1.pepsiman",
+      "iconURL": "https://psxdatacenter.com/images/covers/J/P/SLPS-01762.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pepsiman_1.0.0",
+          "date": "2026-12-11",
+          "size": 146381209
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pepsiman_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pepsiman_1.0.0",
+      "size": 146381209,
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "app-1796999992628",
+      "name": "Crash Bash",
+      "bundleIdentifier": "com.ikiraplus-ps1.crashbash",
+      "bundleId": "com.ikiraplus-ps1.crashbash",
+      "iconURL": "https://psxdatacenter.com/images/covers/U/C/SCUS-94570.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-bash_1.0.0",
+          "date": "2026-12-11",
+          "size": 117021081
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-bash_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/crash-bash_1.0.0",
+      "size": 117021081,
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "app-1797000026830",
+      "name": "Winning Eleven 2002",
+      "bundleIdentifier": "com.ikiraplus-ps1.winningeleven2002",
+      "bundleId": "com.ikiraplus-ps1.winningeleven2002",
+      "iconURL": "https://psxdatacenter.com/images/covers/J/W/SLPM-87056.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/winning-eleven-2002-v1.0.0",
+          "date": "2026-12-11",
+          "size": 357669273
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/winning-eleven-2002-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/winning-eleven-2002-v1.0.0",
+      "size": 357669273,
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
     }
   ]
 }
