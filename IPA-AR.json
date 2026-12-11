@@ -60172,6 +60172,188 @@
       "size": 357669273,
       "addedAt": "2026-12-11",
       "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "app-1797004688905",
+      "name": "Return Runaway",
+      "bundleIdentifier": "org.nxnative.01006ed015bd4000",
+      "bundleId": "org.nxnative.01006ed015bd4000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797004688905.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "0.3.8",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/return-runaway-0.3.8",
+          "date": "2026-12-11",
+          "size": 622015283
+        }
+      ],
+      "version": "0.3.8",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/return-runaway-0.3.8",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/return-runaway-0.3.8",
+      "size": 622015283,
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "app-1797004763780",
+      "name": "Sandream",
+      "bundleIdentifier": "org.nxnative.0100172019e30000",
+      "bundleId": "org.nxnative.0100172019e30000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797004763780.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.178",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sandream-1.178",
+          "date": "2026-12-11",
+          "size": 429706444
+        }
+      ],
+      "version": "1.178",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sandream-1.178",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/sandream-1.178",
+      "size": 429706444,
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "app-1797004811199",
+      "name": "Cramped Room Of Death",
+      "bundleIdentifier": "org.nxnative.01002a3017de2000",
+      "bundleId": "org.nxnative.01002a3017de2000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797004811199.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "0.22.5",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cramped-room-of-death-0.22.5",
+          "date": "2026-12-11",
+          "size": 878496972
+        }
+      ],
+      "version": "0.22.5",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cramped-room-of-death-0.22.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/cramped-room-of-death-0.22.5",
+      "size": 878496972,
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "app-1797004846054",
+      "name": "Wukong Sun Black Legend",
+      "bundleIdentifier": "org.nxnative.01004ab0214ca000",
+      "bundleId": "org.nxnative.01004ab0214ca000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797004846054.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wukong-sun_black-legend-1.0.0",
+          "date": "2026-12-11",
+          "size": 479304089
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wukong-sun_black-legend-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/wukong-sun_black-legend-1.0.0",
+      "size": 479304089,
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "app-1797004905772",
+      "name": "Werewolf Hunter Survive The Howl",
+      "bundleIdentifier": "org.nxnative.010079c02352a000",
+      "bundleId": "org.nxnative.010079c02352a000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797004905772.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/werewolf-hunter-survive-the.howl-1.0.0",
+          "date": "2026-12-11",
+          "size": 1429418803
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/werewolf-hunter-survive-the.howl-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/werewolf-hunter-survive-the.howl-1.0.0",
+      "size": 1429418803,
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "app-1797004955190",
+      "name": "Well Dweller",
+      "bundleIdentifier": "org.nxnative.0100217023f6c000",
+      "bundleId": "org.nxnative.0100217023f6c000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797004955190.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/well-dweller-1.0.2",
+          "date": "2026-12-11",
+          "size": 794925465
+        }
+      ],
+      "version": "1.0.2",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/well-dweller-1.0.2",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/well-dweller-1.0.2",
+      "size": 794925465,
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "app-1797005013652",
+      "name": "Trigodpats",
+      "bundleIdentifier": "org.nxnative.010047a025f54000",
+      "bundleId": "org.nxnative.010047a025f54000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797005013652.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/trigodpats-1.0.0",
+          "date": "2026-12-11",
+          "size": 835505356
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/trigodpats-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/trigodpats-1.0.0",
+      "size": 835505356,
+      "addedAt": "2026-12-11",
+      "updatedAt": "2026-12-11"
     }
   ]
 }
