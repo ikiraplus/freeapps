@@ -60875,6 +60875,396 @@
       "size": 947388416,
       "addedAt": "2026-12-12",
       "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797087639865",
+      "name": "Dragon Ball Gt Final Bout",
+      "bundleIdentifier": "com.ikiraplus-ps1.dragonballgtfinalbout",
+      "bundleId": "com.ikiraplus-ps1.dragonballgtfinalbout",
+      "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLUS/004/SLUS-00493.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dragon-ball-gt-finalbout_1.0.0",
+          "date": "2026-12-12",
+          "size": 64172851
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dragon-ball-gt-finalbout_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/dragon-ball-gt-finalbout_1.0.0",
+      "size": 64172851,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797087678374",
+      "name": "Tomb Raider 2",
+      "bundleIdentifier": "com.ikiraplus-ps1.tombraider2",
+      "bundleId": "com.ikiraplus-ps1.tombraider2",
+      "iconURL": "https://psxdatacenter.com/images/covers/J/T/SLPS-01200.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-2-v1.0.0",
+          "date": "2026-12-12",
+          "size": 542113792
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-2-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-2-v1.0.0",
+      "size": 542113792,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797087712671",
+      "name": "Metal Slug X",
+      "bundleIdentifier": "com.ikiraplus-ps1.metalslugx",
+      "bundleId": "com.ikiraplus-ps1.metalslugx",
+      "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLES/035/SLES-03575.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/metal-slug-x_1.0.0",
+          "date": "2026-12-12",
+          "size": 79062630
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/metal-slug-x_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/metal-slug-x_1.0.0",
+      "size": 79062630,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797087753541",
+      "name": "Mortal Kombat 4",
+      "bundleIdentifier": "com.ikiraplus-ps1.mortalkombat4",
+      "bundleId": "com.ikiraplus-ps1.mortalkombat4",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLUS-00605.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat4-v1.0.0",
+          "date": "2026-12-12",
+          "size": 397410304
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat4-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat4-v1.0.0",
+      "size": 397410304,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797087803500",
+      "name": "Disney's Tarzan",
+      "bundleIdentifier": "com.ikiraplus-ps1.disneystarzan",
+      "bundleId": "com.ikiraplus-ps1.disneystarzan",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SCES-01431.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/disneys-tarzan_1.0.0",
+          "date": "2026-12-12",
+          "size": 355781836
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/disneys-tarzan_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/disneys-tarzan_1.0.0",
+      "size": 355781836,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797087833995",
+      "name": "Jackie Chan Stuntmaster",
+      "bundleIdentifier": "com.ikiraplus-ps1.jackiechanstuntmaster",
+      "bundleId": "com.ikiraplus-ps1.jackiechanstuntmaster",
+      "iconURL": "https://psxdatacenter.com/images/covers/U/J/SLUS-00684.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/jackie-chan-stuntmaster_1.0.0",
+          "date": "2026-12-12",
+          "size": 478360371
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/jackie-chan-stuntmaster_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/jackie-chan-stuntmaster_1.0.0",
+      "size": 478360371,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797087874061",
+      "name": "Mortal Kombat 3",
+      "bundleIdentifier": "com.ikiraplus-ps1.mortalkombat3",
+      "bundleId": "com.ikiraplus-ps1.mortalkombat3",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SCUS-94201.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-3-v1.0.0",
+          "date": "2026-12-12",
+          "size": 358193561
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-3-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-3-v1.0.0",
+      "size": 358193561,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797087919885",
+      "name": "ISS Pro Evolution",
+      "bundleIdentifier": "com.ikiraplus-ps1.issproevolution",
+      "bundleId": "com.ikiraplus-ps1.issproevolution",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLES-02424.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iss-pro-evolution_1.0.0",
+          "date": "2026-12-12",
+          "size": 329672294
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iss-pro-evolution_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/iss-pro-evolution_1.0.0",
+      "size": 329672294,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797087952185",
+      "name": "Driver",
+      "bundleIdentifier": "com.ikiraplus-ps1.driver",
+      "bundleId": "com.ikiraplus-ps1.driver",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLES-01816.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/driver_1.0.0",
+          "date": "2026-12-12",
+          "size": 500065894
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/driver_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/driver_1.0.0",
+      "size": 500065894,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797088027751",
+      "name": "Tomb Raider 4 The Last Revelation",
+      "bundleIdentifier": "com.ikiraplus-ps1.tombraider4thelastrevelation",
+      "bundleId": "com.ikiraplus-ps1.tombraider4thelastrevelation",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797088027751.png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-4-the-last-revelation_1.0.0",
+          "date": "2026-12-12",
+          "size": 566231040
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-4-the-last-revelation_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-4-the-last-revelation_1.0.0",
+      "size": 566231040,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797088201464",
+      "name": "Tomb Raider 5 Chronicles",
+      "bundleIdentifier": "com.ikiraplus-ps1.tombraider5chronicles",
+      "bundleId": "com.ikiraplus-ps1.tombraider5chronicles",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797088201464.png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-5-chronicles_1.0.0",
+          "date": "2026-12-12",
+          "size": 478779801
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-5-chronicles_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-5-chronicles_1.0.0",
+      "size": 478779801,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797088238123",
+      "name": "Destruction Derby 2",
+      "bundleIdentifier": "com.ikiraplus-ps1.destructionderby2",
+      "bundleId": "com.ikiraplus-ps1.destructionderby2",
+      "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SIPS/600/SIPS-60012.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/destructionderby2-v1.0.0",
+          "date": "2026-12-12",
+          "size": 595066880
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/destructionderby2-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/destructionderby2-v1.0.0",
+      "size": 595066880,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797088269632",
+      "name": "Spiderman",
+      "bundleIdentifier": "com.ikiraplus-ps1.spiderman",
+      "bundleId": "com.ikiraplus-ps1.spiderman",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLPM-86739.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spiderman_1.0.0",
+          "date": "2026-12-12",
+          "size": 452145971
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spiderman_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/spiderman_1.0.0",
+      "size": 452145971,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797088305578",
+      "name": "Tekken 2",
+      "bundleIdentifier": "com.ikiraplus-ps1.tekken2",
+      "bundleId": "com.ikiraplus-ps1.tekken2",
+      "iconURL": "https://psxdatacenter.com/images/covers/J/T/SLPS-00300.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tekken-2-v1.0.0",
+          "date": "2026-12-12",
+          "size": 531942604
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tekken-2-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tekken-2-v1.0.0",
+      "size": 531942604,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797088380747",
+      "name": "Need For Speed iii Hot Pursuit",
+      "bundleIdentifier": "com.ikiraplus-ps1.needforspeediiihotpursuit",
+      "bundleId": "com.ikiraplus-ps1.needforspeediiihotpursuit",
+      "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLES/011/SLES-01154.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without the Internet and does not require JIT.\n- Supports the Joystick linking feature.\n- Supports saving and returning progress.\n- Supports the Cheat feature or the ready-made cheat list integrated into the game.\n- Works on iOS 17 and above.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/need-for-speed-iii-hotpursuit_1.0.0",
+          "date": "2026-12-12",
+          "size": 434425036
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/need-for-speed-iii-hotpursuit_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/need-for-speed-iii-hotpursuit_1.0.0",
+      "size": 434425036,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
     }
   ],
   "translationFormatVersion": 5,
