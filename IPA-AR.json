@@ -60354,6 +60354,188 @@
       "size": 835505356,
       "addedAt": "2026-12-11",
       "updatedAt": "2026-12-11"
+    },
+    {
+      "id": "app-1797007933313",
+      "name": "Fighting Force",
+      "bundleIdentifier": "com.ikiraplus-ps1.fightingforce",
+      "bundleId": "com.ikiraplus-ps1.fightingforce",
+      "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLUS/004/SLUS-00433.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/fighting-force-1.0.0",
+          "date": "2026-12-11",
+          "size": 461897728
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/fighting-force-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/fighting-force-1.0.0",
+      "size": 461897728,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797007989265",
+      "name": "Disney's Aladdin in Nasira's Revenge",
+      "bundleIdentifier": "com.ikiraplus-ps1.disneysaladdininnasirasrevenge",
+      "bundleId": "com.ikiraplus-ps1.disneysaladdininnasirasrevenge",
+      "iconURL": "https://psxdatacenter.com/images/covers/P/D/SCES-03000.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/aladdin-1.0.0",
+          "date": "2026-12-11",
+          "size": 448161382
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/aladdin-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/aladdin-1.0.0",
+      "size": 448161382,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797009084542",
+      "name": "Crash Bandicoot",
+      "bundleIdentifier": "com.ikiraplus-ps1.crashbandicoot",
+      "bundleId": "com.ikiraplus-ps1.crashbandicoot",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SCUS-94900.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot_1.0.0",
+          "date": "2026-12-11",
+          "size": 552284979
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot_1.0.0",
+      "size": 552284979,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797009677307",
+      "name": "Driver 2",
+      "bundleIdentifier": "com.ikiraplus-ps1.driver2",
+      "bundleId": "com.ikiraplus-ps1.driver2",
+      "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLUS/013/SLUS-01318.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/driver-2-v1.0.0",
+          "date": "2026-12-11",
+          "size": 470600908
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/driver-2-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/driver-2-v1.0.0",
+      "size": 470600908,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797011133519",
+      "name": "Medal Of Honor",
+      "bundleIdentifier": "com.ikiraplus-ps1.medalofhonor",
+      "bundleId": "com.ikiraplus-ps1.medalofhonor",
+      "iconURL": "https://psxdatacenter.com/images/covers/P/M/SLES-02471.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/medal-of-honor-1.0.0",
+          "date": "2026-12-11",
+          "size": 536451481
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/medal-of-honor-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/medal-of-honor-1.0.0",
+      "size": 536451481,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797012385537",
+      "name": "Wwf Smackdown 2",
+      "bundleIdentifier": "com.ikiraplus-ps1.wwfsmackdown2knowyourrole",
+      "bundleId": "com.ikiraplus-ps1.wwfsmackdown2knowyourrole",
+      "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLUS/012/SLUS-01234.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wwf-smackdown-2-v1.0.0",
+          "date": "2026-12-11",
+          "size": 571369062
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wwf-smackdown-2-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/wwf-smackdown-2-v1.0.0",
+      "size": 571369062,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797014590331",
+      "name": "Fifa Street 2",
+      "bundleIdentifier": "com.ikiraplus-psp.fifastreet2",
+      "bundleId": "com.ikiraplus-psp.fifastreet2",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797014590331.png",
+      "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 12 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/fifa-street2-v1.0.0",
+          "date": "2026-12-11",
+          "size": 242850201
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-12",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/fifa-street2-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/fifa-street2-v1.0.0",
+      "size": 242850201,
+      "addedAt": "2026-12-12",
+      "updatedAt": "2026-12-12"
     }
   ]
 }
