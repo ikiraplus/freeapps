@@ -61993,6 +61993,31 @@
       "size": 1279157862,
       "addedAt": "2026-12-13",
       "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797188122259",
+      "name": "سينمانا بلس",
+      "bundleIdentifier": "night.ntv1.cinemaplus.2",
+      "bundleId": "night.ntv1.cinemaplus.2",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797188122259.png",
+      "localizedDescription": "An upgraded version of Cinemana that supports all networks and contains a section for watching encrypted channels and some platforms such as 1001.",
+      "category": "entertainment",
+      "recommended": true,
+      "versions": [
+        {
+          "version": "5.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cinemana-plus_5.0",
+          "date": "2026-12-13",
+          "size": 24431820
+        }
+      ],
+      "version": "5.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cinemana-plus_5.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/cinemana-plus_5.0",
+      "size": 24431820,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
     }
   ],
   "translationFormatVersion": 5,
