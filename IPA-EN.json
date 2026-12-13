@@ -61265,6 +61265,474 @@
       "size": 434425036,
       "addedAt": "2026-12-12",
       "updatedAt": "2026-12-12"
+    },
+    {
+      "id": "app-1797147743214",
+      "name": "Final Fantasy VIII",
+      "bundleIdentifier": "com.ikiraplus-ps1.finalfantasyviii",
+      "bundleId": "com.ikiraplus-ps1.finalfantasyviii",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Final%20Fantasy%20VIII%20(USA)%20(Disc%203).png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and doesn't require JIT.\n- Supports Joystick connection.\n- Supports the feature of saving progress and resuming from where you left off.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/final-fantasy-viii_1.0.0",
+          "date": "2026-12-13",
+          "size": 585734553
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/final-fantasy-viii_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/final-fantasy-viii_1.0.0",
+      "size": 585734553,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797147880822",
+      "name": "Crash Bandicoot 2 - Cortex Strikes Back",
+      "bundleIdentifier": "com.ikiraplus-ps1.crashbandicoot2cortexstrikesback",
+      "bundleId": "com.ikiraplus-ps1.crashbandicoot2cortexstrikesback",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Crash%20Bandicoot%202%20-%20Cortex%20Strikes%20Back%20(Europe)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and doesn't require JIT.\n- Supports Joystick connectivity.\n- Supports the feature of saving progress and returning to it.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot-2-cortex-strikesback_1.0.0",
+          "date": "2026-12-13",
+          "size": 134742016
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot-2-cortex-strikesback_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot-2-cortex-strikesback_1.0.0",
+      "size": 134742016,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797147923896",
+      "name": "Dino Crisis 2",
+      "bundleIdentifier": "com.ikiraplus-ps1.dinocrisis2",
+      "bundleId": "com.ikiraplus-ps1.dinocrisis2",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Dino%20Crisis%202%20(USA).png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and doesn't require JIT.\n- Supports Joystick connection.\n- Supports the feature of saving progress and resuming from where you left off.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dinocrisis-2-v1.0.0",
+          "date": "2026-12-13",
+          "size": 369203609
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dinocrisis-2-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/dinocrisis-2-v1.0.0",
+      "size": 369203609,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797147963562",
+      "name": "Twisted Metal 2",
+      "bundleIdentifier": "com.ikiraplus-ps1.twistedmetal2",
+      "bundleId": "com.ikiraplus-ps1.twistedmetal2",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Twisted%20Metal%202%20(USA).png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and doesn't require JIT.\n- Supports Joystick connection.\n- Supports the feature of saving progress and returning to it.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twisted-metal2-v1.0.0",
+          "date": "2026-12-13",
+          "size": 608698368
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twisted-metal2-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/twisted-metal2-v1.0.0",
+      "size": 608698368,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148001349",
+      "name": "Final Fantasy VII",
+      "bundleIdentifier": "com.ikiraplus-ps1.finalfantasyvii",
+      "bundleId": "com.ikiraplus-ps1.finalfantasyvii",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Final%20Fantasy%20VII%20(USA).png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and doesn't require JIT.\n- Supports Joystick connection.\n- Supports the feature of saving progress and resuming from where you left off.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/final-fantasy-vii_1.0.0",
+          "date": "2026-12-13",
+          "size": 550816972
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/final-fantasy-vii_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/final-fantasy-vii_1.0.0",
+      "size": 550816972,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148028617",
+      "name": "Crash Bandicoot 3 - Warped",
+      "bundleIdentifier": "com.ikiraplus-ps1.crashbandicoot3warped",
+      "bundleId": "com.ikiraplus-ps1.crashbandicoot3warped",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Crash%20Bandicoot%203%20-%20Warped%20(Europe%2C%20Australia)%20(En%2CFr%2CDe%2CEs%2CIt).png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports Joystick connection.\n- Supports the feature of saving progress and resuming from where you left off.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot-3-warped_1.0.0",
+          "date": "2026-12-13",
+          "size": 180040499
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot-3-warped_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/crash-bandicoot-3-warped_1.0.0",
+      "size": 180040499,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148118418",
+      "name": "Road Rash",
+      "bundleIdentifier": "com.ikiraplus-ps1.roadrash",
+      "bundleId": "com.ikiraplus-ps1.roadrash",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Road%20Rash%20(USA).png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports Joystick connection.\n- Supports the feature of saving progress and resuming from where you left off.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/road-rash_1.0.0",
+          "date": "2026-12-13",
+          "size": 542008934
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/road-rash_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/road-rash_1.0.0",
+      "size": 542008934,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148190286",
+      "name": "Silent Hill",
+      "bundleIdentifier": "com.ikiraplus-ps1.silenthill",
+      "bundleId": "com.ikiraplus-ps1.silenthill",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Silent%20Hill%20(USA).png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and doesn't require JIT.\n- Supports Joystick connection.\n- Supports the feature of saving progress and returning to it.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/silent-hill_1.0.0",
+          "date": "2026-12-13",
+          "size": 351797248
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/silent-hill_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/silent-hill_1.0.0",
+      "size": 351797248,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148237742",
+      "name": "Final Fantasy IX",
+      "bundleIdentifier": "com.ikiraplus-ps1.finalfantasyix",
+      "bundleId": "com.ikiraplus-ps1.finalfantasyix",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Final%20Fantasy%20IX%20(USA).png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT .\n- Supports Joystick connection.\n- Supports the feature of saving progress and returning to it.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/final-fantasy-ix_1.0.0",
+          "date": "2026-12-13",
+          "size": 514011955
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/final-fantasy-ix_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/final-fantasy-ix_1.0.0",
+      "size": 514011955,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148277866",
+      "name": "Contra - Legacy of War",
+      "bundleIdentifier": "com.ikiraplus-ps1.contralegacyofwar",
+      "bundleId": "com.ikiraplus-ps1.contralegacyofwar",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLES-00608.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports the Joystick connection feature.\n- Supports the feature of saving progress and returning to it.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Compatible with iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/contra-legacy-of-war_1.0.0",
+          "date": "2026-12-13",
+          "size": 399297740
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/contra-legacy-of-war_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/contra-legacy-of-war_1.0.0",
+      "size": 399297740,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148312805",
+      "name": "Resident Evil - Director's Cut",
+      "bundleIdentifier": "com.ikiraplus-ps1.residentevildirectorscut",
+      "bundleId": "com.ikiraplus-ps1.residentevildirectorscut",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Resident%20Evil%20-%20Director's%20Cut%20(Germany).png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and doesn't require JIT.\n- Supports Joystick connection.\n- Supports the feature of saving progress and returning to it.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-directorscut_1.0.0",
+          "date": "2026-12-13",
+          "size": 392377139
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-directorscut_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/resident-evil-directorscut_1.0.0",
+      "size": 392377139,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148343014",
+      "name": "Street Fighter Alpha 3",
+      "bundleIdentifier": "com.ikiraplus-ps1.streetfighteralpha3",
+      "bundleId": "com.ikiraplus-ps1.streetfighteralpha3",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLUS-00821.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports Joystick connection.\n- Supports the feature of saving progress and resuming from where you left off.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/street-fighter-alpha-3-v1.0.0",
+          "date": "2026-12-13",
+          "size": 362073292
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/street-fighter-alpha-3-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/street-fighter-alpha-3-v1.0.0",
+      "size": 362073292,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148405498",
+      "name": "Twisted Metal 4",
+      "bundleIdentifier": "com.ikiraplus-ps1.twistedmetal4",
+      "bundleId": "com.ikiraplus-ps1.twistedmetal4",
+      "iconURL": "https://psxdatacenter.com/images/covers/U/T/SCUS-94560.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports the Joystick connection feature.\n- Supports the feature of saving progress and resuming from where you left off.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twisted-metal-4-v1.0.0",
+          "date": "2026-12-13",
+          "size": 665636044
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twisted-metal-4-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/twisted-metal-4-v1.0.0",
+      "size": 665636044,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148437947",
+      "name": "MediEvil II",
+      "bundleIdentifier": "com.ikiraplus-ps1.medievilii",
+      "bundleId": "com.ikiraplus-ps1.medievilii",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/MediEvil%20II%20(USA).png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports the Joystick connection feature.\n- Supports the feature of saving progress and resuming from where you left off.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/medievil-ii_1.0.0",
+          "date": "2026-12-13",
+          "size": 292657561
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/medievil-ii_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/medievil-ii_1.0.0",
+      "size": 292657561,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148487406",
+      "name": "Nightmare Creatures II",
+      "bundleIdentifier": "com.ikiraplus-ps1.nightmarecreaturesii",
+      "bundleId": "com.ikiraplus-ps1.nightmarecreaturesii",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLES-02751.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT .\n- Supports Joystick connection.\n- Supports the feature of saving progress and resuming from where you left off.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/nightmare-creatures-ii_1.0.0",
+          "date": "2026-12-13",
+          "size": 397515161
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/nightmare-creatures-ii_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/nightmare-creatures-ii_1.0.0",
+      "size": 397515161,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148522289",
+      "name": "Bomberman - Party Edition",
+      "bundleIdentifier": "com.ikiraplus-ps1.bombermanpartyedition",
+      "bundleId": "com.ikiraplus-ps1.bombermanpartyedition",
+      "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLUS/011/SLUS-01189.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports the Joystick connection feature.\n- Supports the feature of saving progress and returning to it.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bomberman-party-edition_1.0.0",
+          "date": "2026-12-13",
+          "size": 273888051
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bomberman-party-edition_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/bomberman-party-edition_1.0.0",
+      "size": 273888051,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148556008",
+      "name": "Gran Turismo",
+      "bundleIdentifier": "com.ikiraplus-ps1.granturismo",
+      "bundleId": "com.ikiraplus-ps1.granturismo",
+      "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SCES/009/SCES-00984.jpg",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports Joystick connection.\n- Supports the feature of saving progress and returning to it.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gran-turismo_1.0.0",
+          "date": "2026-12-13",
+          "size": 445959372
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gran-turismo_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/gran-turismo_1.0.0",
+      "size": 445959372,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797148658115",
+      "name": "Gran Turismo 2 - Simulation Mode",
+      "bundleIdentifier": "com.ikiraplus-ps1.granturismo2simulationmode",
+      "bundleId": "com.ikiraplus-ps1.granturismo2simulationmode",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797148658115.png",
+      "localizedDescription": "PlayStation 1 game integrated with the emulator.\n\nGame features:\n- It works without an internet connection and doesn't require JIT.\n- Supports Joystick connection.\n- Supports the feature of saving progress and returning to it.\n- Supports the Cheat feature or the ready-made cheat menu integrated within the game.\n- Works on iOS 17 and later versions.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gran-turismo-2-simulatio-nmode_1.0.0",
+          "date": "2026-12-13",
+          "size": 549873254
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gran-turismo-2-simulatio-nmode_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/gran-turismo-2-simulatio-nmode_1.0.0",
+      "size": 549873254,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
     }
   ],
   "translationFormatVersion": 5,
