@@ -61732,6 +61732,266 @@
       "size": 549873254,
       "addedAt": "2026-12-13",
       "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797184587196",
+      "name": "Gta Liberty City Stories",
+      "bundleIdentifier": "com.ikiraplus-psp.gtalibertycitystories",
+      "bundleId": "com.ikiraplus-psp.gtalibertycitystories",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797184587196.png",
+      "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gta-liberty-city-stories_1.0.0",
+          "date": "2026-12-13",
+          "size": 617191833
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gta-liberty-city-stories_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/gta-liberty-city-stories_1.0.0",
+      "size": 617191833,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797184620208",
+      "name": "Ghost Rider",
+      "bundleIdentifier": "com.ikiraplus-psp.ghostrider",
+      "bundleId": "com.ikiraplus-psp.ghostrider",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797184620208.png",
+      "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ghost-rider_1.0.0",
+          "date": "2026-12-13",
+          "size": 762629324
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ghost-rider_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ghost-rider_1.0.0",
+      "size": 762629324,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797184683115",
+      "name": "Prince of Persia Rival Swords",
+      "bundleIdentifier": "com.ikiraplus-psp.princeofpersiarivalswords",
+      "bundleId": "com.ikiraplus-psp.princeofpersiarivalswords",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797184683115.png",
+      "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/prince-of-persia-rival-swords_1.0.0",
+          "date": "2026-12-13",
+          "size": 874512384
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/prince-of-persia-rival-swords_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/prince-of-persia-rival-swords_1.0.0",
+      "size": 874512384,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797184721353",
+      "name": "Tomb Raider Anniversary",
+      "bundleIdentifier": "com.ikiraplus-psp.tombraideranniversary",
+      "bundleId": "com.ikiraplus-psp.tombraideranniversary",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797184721353.png",
+      "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-anniversary_1.0.0",
+          "date": "2026-12-13",
+          "size": 1077831270
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-anniversary_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-anniversary_1.0.0",
+      "size": 1077831270,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797184770222",
+      "name": "NBA 2K13",
+      "bundleIdentifier": "com.ikiraplus-psp.nba2k13",
+      "bundleId": "com.ikiraplus-psp.nba2k13",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797184770222.png",
+      "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/nba2k13-v1.0.0",
+          "date": "2026-12-13",
+          "size": 934176358
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/nba2k13-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/nba2k13-v1.0.0",
+      "size": 934176358,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797184799326",
+      "name": "Pes 2012",
+      "bundleIdentifier": "com.ikiraplus-psp.pes2012",
+      "bundleId": "com.ikiraplus-psp.pes2012",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797184799326.png",
+      "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes-2012-v1.0.0",
+          "date": "2026-12-13",
+          "size": 1696805683
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes-2012-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pes-2012-v1.0.0",
+      "size": 1696805683,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797184846256",
+      "name": "WWE 2008",
+      "bundleIdentifier": "com.ikiraplus-psp.wwesmackdownvsraw2008",
+      "bundleId": "com.ikiraplus-psp.wwesmackdownvsraw2008",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797184846256.png",
+      "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wwe-smackdown-vs-raw-2008-v1.0.0",
+          "date": "2026-12-13",
+          "size": 1083388723
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wwe-smackdown-vs-raw-2008-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/wwe-smackdown-vs-raw-2008-v1.0.0",
+      "size": 1083388723,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797184892035",
+      "name": "Pes 2008",
+      "bundleIdentifier": "com.ikiraplus-psp.pes2008",
+      "bundleId": "com.ikiraplus-psp.pes2008",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797184892035.png",
+      "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes-2008-v1.0.0",
+          "date": "2026-12-13",
+          "size": 967206502
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pes-2008-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pes-2008-v1.0.0",
+      "size": 967206502,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797184933438",
+      "name": "Prince of Persia - The Forgotten Sands",
+      "bundleIdentifier": "com.ikiraplus-psp.princeofpersiatheforgottensands",
+      "bundleId": "com.ikiraplus-psp.princeofpersiatheforgottensands",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797184933438.png",
+      "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/prince-of-persia-the-forgotten-sands_1.0.0",
+          "date": "2026-12-13",
+          "size": 578184806
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/prince-of-persia-the-forgotten-sands_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/prince-of-persia-the-forgotten-sands_1.0.0",
+      "size": 578184806,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
+    },
+    {
+      "id": "app-1797186047209",
+      "name": "Crash Mind Over Mutant",
+      "bundleIdentifier": "com.ikiraplus-psp.crashmindovermutant",
+      "bundleId": "com.ikiraplus-psp.crashmindovermutant",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797186047209.png",
+      "localizedDescription": "لعبة جهاز الـPSP مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n- ينصح بألعب بجهاز iPhone 11 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-mind-over-mutant_1.0.0",
+          "date": "2026-12-13",
+          "size": 1279157862
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-13",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/crash-mind-over-mutant_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/crash-mind-over-mutant_1.0.0",
+      "size": 1279157862,
+      "addedAt": "2026-12-13",
+      "updatedAt": "2026-12-13"
     }
   ]
 }
