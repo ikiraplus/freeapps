@@ -33,27 +33,27 @@
       "localizedDescription": "مميزات التطبيق :\n- إخفاء قائمة المتابعين والأشخاص الذين تتابعهم عن الآخرين، مع إمكانية التحكم بظهور حسابك في قوائم المتابعة.\n- تحميل الصور والفيديوهات والريلز والستوري والهايلايت والصور الشخصية والمقاطع الصوتية بجودة عالية، مع إمكانية تحميل محتوى الحساب دفعة واحدة.\n- مشاهدة الستوري وقراءة الرسائل دون إظهار إشعار بالمشاهدة، مع إخفاء حالة الكتابة ومؤشرات النشاط.\n- تحليل المتابعين ومعرفة من لا يتابعك ومن ألغى متابعتك، مع إحصائيات نمو الحساب وسجل تغييرات المتابعين.\n- الاحتفاظ بالرسائل المحذوفة والتفاعلات الملغاة، مع حفظ الصور والفيديوهات المؤقتة ووسائط العرض لمرة واحدة وإمكانية مشاهدتها مجدداً بعد حفظها.\n- أرشفة الستوري تلقائياً مع الاحتفاظ بمعلومات المشاهدين والتفاعلات، وعرض إحصائيات الجمهور وأفضل أوقات النشر.\n- معرض خاص لحفظ الصور والفيديوهات وتنظيمها داخل مجلدات، مع إمكانية قفل المجلدات وتعديل الوسائط المحفوظة.\n- تشغيل الريلز والفيديوهات في نافذة عائمة، مع التحكم بسرعة التشغيل والتقديم والتأخير وعرض تاريخ النشر.\n- إخفاء الإعلانات والمنشورات المقترحة ومحتوى Meta AI من أقسام التطبيق، للحصول على واجهة أكثر تنظيماً.\n- تخصيص واجهة إنستغرام من خلال إعادة ترتيب التبويبات والأزرار، وإضافة اختصارات والتحكم بالعناصر الظاهرة.\n- إرسال الرسائل الصوتية من المعرض أو الملفات الصوتية وتحويل الفيديوهات إلى رسائل صوتية، مع إمكانية تسجيل المكالمات الصوتية والمرئية وحفظها.\n- إنشاء نسخ احتياطية لإعدادات وبيانات Regram عبر Google Drive واستعادتها، مع أدوات لإدارة التخزين والملفات المؤقتة.",
       "category": "تواصل",
       "recommended": true,
-      "toolVersion": "7.1",
+      "toolVersion": "7.4.1",
       "versions": [
+        {
+          "version": "458.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/regram-458.0.0-v7.4.1-ig",
+          "date": "2026-12-14",
+          "size": 403806617
+        },
         {
           "version": "456.0.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/regram_456.0.0-cracked_7.1",
-          "date": "2026-12-02",
-          "size": 380213657
-        },
-        {
-          "version": "454.1.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/instagram_454.1.0_regram_7.0",
-          "date": "2026-11-06"
+          "date": "2026-12-02"
         }
       ],
-      "version": "456.0.0",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/regram_456.0.0-cracked_7.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/regram_456.0.0-cracked_7.1",
-      "size": 380213657,
+      "version": "458.0.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/regram-458.0.0-v7.4.1-ig",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/regram-458.0.0-v7.4.1-ig",
+      "size": 403806617,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-14",
       "_rowKey": 3
     },
     {
@@ -217,27 +217,27 @@
       "localizedDescription": "سجل الدخول في التطبيق كجهاز مرتبط فقط\n\nمميزات التطبيق:\n- إخفاء حالة الاتصال بالإنترنت.\n- إخفاء مؤشر الكتابة.\n- إخفاء آخر ظهور.\n- إخفاء حالة تسجيل الملاحظات الصوتية.\n- إخفاء حالة قراءة الرسائل.\n- تعيين كلمة مرور للتطبيق.\n- تعيين كلمة مرور للمحادثات.\n- الاحتفاظ بالرسائل المحذوفة.\n- الاحتفاظ بالحالات المحذوفة.\n- تقسيم مقاطع الفيديو الطويلة.\n- إخفاء المحادثات.\n- دعم النسخ الاحتياطي من خلال تطبيق الملفات.\n- دعم الإشعارات عند بقاء التطبيق مفتوحاً في الخلفية.\n- مزايا إضافية متاحة من إعدادات الأداة.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "1.0.2",
+      "toolVersion": "1.1",
       "versions": [
+        {
+          "version": "26.46.74",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whatsapp_watusi_26.46.74_v1.1",
+          "date": "2026-12-14",
+          "size": 183500800
+        },
         {
           "version": "26.46.72",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whatsapp_26.46.72_watusi_1.0.2",
-          "date": "2026-12-02",
-          "size": 182661939
-        },
-        {
-          "version": "26.44.74",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/watusi_1.0.1-crack",
-          "date": "2026-11-17"
+          "date": "2026-12-02"
         }
       ],
-      "version": "26.46.72",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whatsapp_26.46.72_watusi_1.0.2",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/whatsapp_26.46.72_watusi_1.0.2",
-      "size": 182661939,
+      "version": "26.46.74",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whatsapp_watusi_26.46.74_v1.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/whatsapp_watusi_26.46.74_v1.1",
+      "size": 183500800,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "APP-2606013128",
@@ -636,24 +636,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "2.70.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/locket-widget_2.70.0",
-          "date": "2026-10-24",
-          "size": 142291763
+          "version": "2.77.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/locket-widget-v2.77.1-locket-gold-patched",
+          "date": "2026-12-14",
+          "size": 112092774
         },
         {
-          "version": "2.66.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/locket-widget-v2.66.1-locket-gold-patched",
-          "date": "2026-10-02"
+          "version": "2.70.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/locket-widget_2.70.0",
+          "date": "2026-10-24"
         }
       ],
-      "version": "2.70.0",
-      "versionDate": "2026-10-24",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/locket-widget_2.70.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/locket-widget_2.70.0",
-      "size": 142291763,
+      "version": "2.77.1",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/locket-widget-v2.77.1-locket-gold-patched",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/locket-widget-v2.77.1-locket-gold-patched",
+      "size": 112092774,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-10-24",
+      "updatedAt": "2026-12-14",
       "_rowKey": 25
     },
     {
@@ -692,24 +692,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "455.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/threads-455.0-threadsaver",
-          "date": "2026-11-10",
-          "size": 119432806
+          "version": "458.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/threads-458.0.0-threadsaver",
+          "date": "2026-12-14",
+          "size": 139565465
         },
         {
-          "version": "453.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/threads-453.0-threadsaver",
-          "date": "2026-10-26"
+          "version": "455.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/threads-455.0-threadsaver",
+          "date": "2026-11-10"
         }
       ],
-      "version": "455.0",
-      "versionDate": "2026-11-10",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/threads-455.0-threadsaver",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/threads-455.0-threadsaver",
-      "size": 119432806,
+      "version": "458.0.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/threads-458.0.0-threadsaver",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/threads-458.0.0-threadsaver",
+      "size": 139565465,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-11-10",
+      "updatedAt": "2026-12-14",
       "_rowKey": 27
     },
     {
@@ -832,27 +832,27 @@
       "localizedDescription": "مميزات التطبيق:\n- إزالة الإعلانات وMeta AI مع تفعيل Instagram Plus وبعض المميزات الإضافية داخل Instagram.\n- تنزيل الصور والفيديوهات وReels والقصص والصوتيات بأعلى جودة، مع تنزيل جماعي ومدير تنزيلات ومكتبة خاصة داخل التطبيق.\n- الاحتفاظ بالرسائل المحذوفة والـ Unsend وحفظ الوسائط ذات العرض لمرة واحدة والمحتوى المختفي بجودته الكاملة.\n- سجل متقدم للنشاط والرسائل المحذوفة مع تتبع القراءة والاتصال والكتابة لكل شخص وخيارات مشاهدة القصص والتحكم بحالة Seen.\n- Profile Analyzer لتحليل المتابعين والمتابَعين، كشف من لا يتابعك، تتبع المتابعين الجدد والمفقودين وسجل تغييرات الاسم والصورة والنبذة.\n- أدوات متقدمة للـ Reels والخلاصة تشمل التحكم بالسرعة والسحب التلقائي وPicture in Picture وإظهار شريط التقدم وفلترة المقاطع حسب الإعجابات والمشاهدات والتعليقات.\n- تسجيل مكالمات الصوت والفيديو وحفظها وإدارتها ومشاركتها، مع إمكانية استخراج الصوت منها.\n- Fake Location لتغيير الموقع داخل Instagram واختيار مواقع محفوظة مسبقاً.\n- حماية متقدمة بقفل التطبيق والمحادثات والسجلات بالبصمة أو رمز مرور، مع إخفاء المحادثات وإخفاء المعاينات من مبدل التطبيقات.\n- تخصيص شامل للواجهة يشمل OLED والثيمات والخطوط والأيقونات وترتيب شريط التبويب، مع نسخ احتياطي للإعدادات وحفظ عدة Profiles.",
       "category": "تواصل",
       "recommended": true,
-      "toolVersion": "1.5.1",
+      "toolVersion": "2.0.0",
       "versions": [
+        {
+          "version": "458.1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram-410.1.0-v2.0.0-ig",
+          "date": "2026-12-14",
+          "size": 286995251
+        },
         {
           "version": "453.0.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig453.0.0.1.5.1",
-          "date": "2026-10-31",
-          "size": 361339289
-        },
-        {
-          "version": "452.0.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_452.0.1-ig_1.5.0",
-          "date": "2026-10-24"
+          "date": "2026-10-31"
         }
       ],
-      "version": "453.0.0",
-      "versionDate": "2026-10-31",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig453.0.0.1.5.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig453.0.0.1.5.1",
-      "size": 361339289,
+      "version": "458.1.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram-410.1.0-v2.0.0-ig",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ryukgram-410.1.0-v2.0.0-ig",
+      "size": 286995251,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-10-31"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "APP-9557202113",
@@ -996,21 +996,27 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/e8/62/e0e86206-237c-808a-50cc-93af906e2bf3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "localizedDescription": "تم فتح جميع المميزات وعضوية الـVip.\n- اضغط شراء ثم الغاء او قم بالتسجيل عبر حساب كوكل.",
       "category": "أدوات",
+      "recommended": false,
       "versions": [
+        {
+          "version": "2.10.223",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/remini_2.10.223",
+          "date": "2026-12-14",
+          "size": 119432806
+        },
         {
           "version": "29.4.1",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/remini_-_ai_photo_enhancer_2.10.198_1778930433",
-          "date": "2026-08-24",
-          "size": 113246208
+          "date": "2026-08-24"
         }
       ],
-      "version": "29.4.1",
-      "versionDate": "2026-09-19",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/remini_-_ai_photo_enhancer_2.10.198_1778930433",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/remini_-_ai_photo_enhancer_2.10.198_1778930433",
-      "size": 113246208,
+      "version": "2.10.223",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/remini_2.10.223",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/remini_2.10.223",
+      "size": 119432806,
       "addedAt": "2026-09-17",
-      "updatedAt": "2026-09-19"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "APP-1362584498",
@@ -1158,23 +1164,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "5.0.2",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/collanote_notes_pdf_markup_v5.0.2_pro_unlocked_patched",
-          "date": "2026-09-12",
-          "size": 130757427
+          "version": "5.1.3",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/collanote_notes_pdf_markup_v5.1.3_pro_unlocked_patched",
+          "date": "2026-12-14",
+          "size": 125095116
         },
         {
-          "version": "4.3.3",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/collanote_notes_-_pdf_markup_v4.3.3_pro_unlocked_patched"
+          "version": "5.0.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/collanote_notes_pdf_markup_v5.0.2_pro_unlocked_patched",
+          "date": "2026-09-12"
         }
       ],
-      "version": "5.0.2",
-      "versionDate": "2026-09-19",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/collanote_notes_pdf_markup_v5.0.2_pro_unlocked_patched",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/collanote_notes_pdf_markup_v5.0.2_pro_unlocked_patched",
-      "size": 130757427,
+      "version": "5.1.3",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/collanote_notes_pdf_markup_v5.1.3_pro_unlocked_patched",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/collanote_notes_pdf_markup_v5.1.3_pro_unlocked_patched",
+      "size": 125095116,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-09-19",
+      "updatedAt": "2026-12-14",
       "_rowKey": 44
     },
     {
@@ -1188,24 +1195,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "30.9.6",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/picsart_ai_photo_editor_video_v30.9.6_subscription_unlocked",
-          "date": "2026-11-10",
-          "size": 119223091
+          "version": "31.4",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/picsart_ai_photo_editor_video_v31.4_subscription_unlocked",
+          "date": "2026-12-14",
+          "size": 143025766
         },
         {
-          "version": "30.9.2",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/picsart_ai_photo_editor_video_v30.9.2_subscription_unlocked",
-          "date": "2026-10-08"
+          "version": "30.9.6",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/picsart_ai_photo_editor_video_v30.9.6_subscription_unlocked",
+          "date": "2026-11-10"
         }
       ],
-      "version": "30.9.6",
-      "versionDate": "2026-11-10",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/picsart_ai_photo_editor_video_v30.9.6_subscription_unlocked",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/picsart_ai_photo_editor_video_v30.9.6_subscription_unlocked",
-      "size": 119223091,
+      "version": "31.4",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/picsart_ai_photo_editor_video_v31.4_subscription_unlocked",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/picsart_ai_photo_editor_video_v31.4_subscription_unlocked",
+      "size": 143025766,
       "addedAt": "2026-09-17",
-      "updatedAt": "2026-11-10"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "APP-1159579568",
@@ -3147,33 +3154,33 @@
     },
     {
       "id": "APP-1024866134",
-      "name": "Dazz Cam pro",
+      "name": "Dazz Cam Pro",
       "bundleIdentifier": "dazz.camera.vintagecamera",
       "bundleId": "dazz.camera.vintagecamera",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/e0/09/a7e00958-1a18-ec92-5d58-316f101572b7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/APP-1024866134.png",
       "localizedDescription": "تم فتح جميع المميزات وعضوية الـVip.\n- اضغط شراء ثم الغاء او قم بالتسجيل عبر حساب كوكل.",
       "category": "أدوات",
       "recommended": false,
       "versions": [
         {
-          "version": "2.18",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dazz-cam-vintage-camera-v2.18-dazz-pro-patched",
-          "date": "2026-11-10",
-          "size": 123312537
+          "version": "2.18.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dazz-cam-vintage-camera-v2.18.2-dazz-pro-patched",
+          "date": "2026-12-14",
+          "size": 123522252
         },
         {
-          "version": "2.17.5",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dazz-cam-vintage-camera-v2.17.5-dazz-pro-patched",
-          "date": "2026-09-22"
+          "version": "2.18",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dazz-cam-vintage-camera-v2.18-dazz-pro-patched",
+          "date": "2026-11-10"
         }
       ],
-      "version": "2.18",
-      "versionDate": "2026-11-10",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dazz-cam-vintage-camera-v2.18-dazz-pro-patched",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/dazz-cam-vintage-camera-v2.18-dazz-pro-patched",
-      "size": 123312537,
+      "version": "2.18.2",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dazz-cam-vintage-camera-v2.18.2-dazz-pro-patched",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/dazz-cam-vintage-camera-v2.18.2-dazz-pro-patched",
+      "size": 123522252,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-11-10",
+      "updatedAt": "2026-12-14",
       "_rowKey": 116
     },
     {
@@ -3242,24 +3249,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "7.29.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/camscanner_pdf_scanner_app_v7.29.0_vip_unlocked_patched",
-          "date": "2026-11-10",
-          "size": 217264947
+          "version": "7.31.5",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/camscanner_pdf_scanner_app_v7.31.5_vip_unlocked_patched",
+          "date": "2026-12-14",
+          "size": 223241830
         },
         {
-          "version": "7.27.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/camscanner_pdf_scanner_app_v7.27.0_vip_unlocked_patched",
-          "date": "2026-10-08"
+          "version": "7.29.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/camscanner_pdf_scanner_app_v7.29.0_vip_unlocked_patched",
+          "date": "2026-11-10"
         }
       ],
-      "version": "7.29.0",
-      "versionDate": "2026-11-10",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/camscanner_pdf_scanner_app_v7.29.0_vip_unlocked_patched",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/camscanner_pdf_scanner_app_v7.29.0_vip_unlocked_patched",
-      "size": 217264947,
+      "version": "7.31.5",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/camscanner_pdf_scanner_app_v7.31.5_vip_unlocked_patched",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/camscanner_pdf_scanner_app_v7.31.5_vip_unlocked_patched",
+      "size": 223241830,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-11-10",
+      "updatedAt": "2026-12-14",
       "_rowKey": 119
     },
     {
@@ -4229,24 +4236,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "8.28.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bike-race-free-style-games_8.28.0",
-          "date": "2026-10-27",
-          "size": 219886387
+          "version": "8.34.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bike-race-v8.34.0",
+          "date": "2026-12-14",
+          "size": 227750707
         },
         {
-          "version": "8.24.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bike-race-free-style-games_8.24.0",
-          "date": "2026-09-30"
+          "version": "8.28.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bike-race-free-style-games_8.28.0",
+          "date": "2026-10-27"
         }
       ],
-      "version": "8.28.0",
-      "versionDate": "2026-10-27",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bike-race-free-style-games_8.28.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/bike-race-free-style-games_8.28.0",
-      "size": 219886387,
+      "version": "8.34.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bike-race-v8.34.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/bike-race-v8.34.0",
+      "size": 227750707,
       "addedAt": "2026-09-30",
-      "updatedAt": "2026-10-27"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "APP-4434364724",
@@ -6131,30 +6138,30 @@
       "name": "Magic Tiles 3 Piano",
       "bundleIdentifier": "com.amanotes.magictiles",
       "bundleId": "com.amanotes.magictiles",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/ff/24/5aff2443-13ae-423c-caa8-10d4ec4b08a5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/APP-5926837492.png",
       "localizedDescription": "مميزات اللعبة:\n- عملات غير محدودة.\n- أرواح غير محدودة.\n- إزالة الإعلانات.\n- فتح جميع الأغاني.\n- تفعيل المزايا المميزة.",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
         {
-          "version": "13.105.101",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/magictiles3pianogame_13.105.101",
-          "date": "2026-11-06",
-          "size": 719952281
+          "version": "13.121.007",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/magic-tiles-3-v13.121.007",
+          "date": "2026-12-14",
+          "size": 554906419
         },
         {
-          "version": "13.105.018",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/magictiles3pianogame_13.105.018",
-          "date": "2026-11-02"
+          "version": "13.105.101",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/magictiles3pianogame_13.105.101",
+          "date": "2026-11-06"
         }
       ],
-      "version": "13.105.101",
-      "versionDate": "2026-11-06",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/magictiles3pianogame_13.105.101",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/magictiles3pianogame_13.105.101",
-      "size": 719952281,
+      "version": "13.121.007",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/magic-tiles-3-v13.121.007",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/magic-tiles-3-v13.121.007",
+      "size": 554906419,
       "addedAt": "2026-09-19",
-      "updatedAt": "2026-11-06"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "APP-6449556329",
@@ -6770,29 +6777,32 @@
     },
     {
       "id": "APP-1398951600",
-      "name": "War Drone 3D Shooting",
+      "name": "War Drone: 3D Shooting Games",
       "bundleIdentifier": "com.miniclip.drone1",
       "bundleId": "com.miniclip.drone1",
-      "iconURL": "https://play-lh.googleusercontent.com/6EsuG7Qj5rp2f-wjo91pwio-DdDwDhxnH9c2Nsoyv84VncD74HneUv_6_ewpeu4A4hg35Q9fJctOAuCyGluX1g=w526-h296-rw",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/10/fb/a010fb21-86b3-d254-6f6f-73cf39cee859/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "localizedDescription": "مميزات اللعبة:\n- زيادة الضرر.",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
         {
-          "version": "last version",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/war-drone-3d-shooting-games_500241",
-          "date": "2026-09-28",
-          "size": 347183513
+          "version": "500261",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/war-drone-v500261",
+          "date": "2026-12-14",
+          "size": 363226726
+        },
+        {
+          "version": "500111",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/war-drone-3d-shooting-games_500241"
         }
       ],
-      "version": "last version",
-      "versionDate": "2026-09-29",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/war-drone-3d-shooting-games_500241",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/war-drone-3d-shooting-games_500241",
-      "size": 347183513,
-      "addedAt": "2026-08-22",
-      "updatedAt": "2026-09-29",
-      "_rowKey": 262
+      "version": "500261",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/war-drone-v500261",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/war-drone-v500261",
+      "size": 363226726,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "APP-8097182077",
@@ -7138,24 +7148,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "17.3.14",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/guardian-hunter_17.3.14",
-          "date": "2026-12-02",
-          "size": 198705152
+          "version": "17.6.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/guardianhunter-v17.6.2",
+          "date": "2026-12-14",
+          "size": 201116876
         },
         {
-          "version": "17.3.7",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/guardian-hunter_17.3.7",
-          "date": "2026-11-08"
+          "version": "17.3.14",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/guardian-hunter_17.3.14",
+          "date": "2026-12-02"
         }
       ],
-      "version": "17.3.14",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/guardian-hunter_17.3.14",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/guardian-hunter_17.3.14",
-      "size": 198705152,
+      "version": "17.6.2",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/guardianhunter-v17.6.2",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/guardianhunter-v17.6.2",
+      "size": 201116876,
       "addedAt": "2026-10-08",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "APP-8702085917",
@@ -7598,28 +7608,28 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/ab/60/54ab609e-017b-5ad4-2d0b-3f866fcca926/AppIcon_TikTok-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
       "localizedDescription": "مميزات التطبيق:\n- إزالة الإعلانات.\n- دعم ميزة الغلاف او البانر في الملف الشخصي.\n- تنزيل الفيديوهات والمنشورات بدون علامة مائية.\n- تغيير المنطقة مع دعم عدة دول.\n- الاحتفاظ بالرسائل المحذوفة.\n- وضع الشبح لمشاهدة القصص والفيديوهات والملفات الشخصية بخصوصية.\n- قراءة الرسائل بدون إرسال إشعار القراءة.\n- إخفاء حالة الاتصال وحالة الكتابة في الرسائل.\n- إخفاء LIVE وفيديوهات الذكاء الاصطناعي والحسابات المقترحة.\n- تخصيص واجهة التطبيق والخط واللون وعناصر شريط التبويب.\n- فتح الروابط في Safari ونسخ التعليقات.",
       "category": "تواصل",
-      "recommended": false,
-      "toolVersion": "2.6.1",
+      "recommended": true,
+      "toolVersion": "2.7",
       "versions": [
+        {
+          "version": "48.1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.1.0-gtok-2.7",
+          "date": "2026-12-14",
+          "size": 587097702
+        },
         {
           "version": "47.5.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gtok-47.5.0",
-          "date": "2026-11-08",
-          "size": 505728204
-        },
-        {
-          "version": "47.3.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gtok-47.3.0-tweak-2.5",
-          "date": "2026-10-26"
+          "date": "2026-11-08"
         }
       ],
-      "version": "47.5.0",
-      "versionDate": "2026-11-08",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gtok-47.5.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/gtok-47.5.0",
-      "size": 505728204,
+      "version": "48.1.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.1.0-gtok-2.7",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.1.0-gtok-2.7",
+      "size": 587097702,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-11-08"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "APP-6203305465",
@@ -8675,24 +8685,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "9.44.2",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ytmultimateplus-9.44.2",
-          "date": "2026-11-04",
-          "size": 112617062
+          "version": "9.50.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ytmultimate-9.50.2",
+          "date": "2026-12-14",
+          "size": 126248550
         },
         {
-          "version": "9.43.2",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ytmultimateplus-9.43.2",
-          "date": "2026-10-26"
+          "version": "9.44.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ytmultimateplus-9.44.2",
+          "date": "2026-11-04"
         }
       ],
-      "version": "9.44.2",
-      "versionDate": "2026-11-04",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ytmultimateplus-9.44.2",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ytmultimateplus-9.44.2",
-      "size": 112617062,
+      "version": "9.50.2",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ytmultimate-9.50.2",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ytmultimate-9.50.2",
+      "size": 126248550,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-14",
       "_rowKey": 329
     },
     {
@@ -8867,30 +8877,30 @@
       "name": "365scores Live Scores News",
       "bundleIdentifier": "com.365scores.365scroesapp",
       "bundleId": "com.365scores.365scroesapp",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/7b/23/517b2300-c347-8a58-611a-973d08a5b2cb/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/APP-7765940369.png",
       "localizedDescription": "تم فتح جميع المميزات وعضوية الـVip.\n- تم حل مشكلة الإشعارات.\n- اضغط شراء ثم الغاء او قم بالتسجيل عبر حساب كوكل.",
       "category": "أدوات",
       "recommended": false,
       "versions": [
         {
-          "version": "6.7.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/e365scores-live-scores-news-v6.7.1",
-          "date": "2026-10-25",
-          "size": 90072678
+          "version": "6.7.8",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/scores-v6.7.8",
+          "date": "2026-12-14",
+          "size": 191365120
         },
         {
-          "version": "6.7.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/e365scores-live-scores-news-v6.7.0",
-          "date": "2026-10-20"
+          "version": "6.7.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/e365scores-live-scores-news-v6.7.1",
+          "date": "2026-10-25"
         }
       ],
-      "version": "6.7.1",
-      "versionDate": "2026-10-25",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/e365scores-live-scores-news-v6.7.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/e365scores-live-scores-news-v6.7.1",
-      "size": 90072678,
+      "version": "6.7.8",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/scores-v6.7.8",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/scores-v6.7.8",
+      "size": 191365120,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-10-25",
+      "updatedAt": "2026-12-14",
       "_rowKey": 336
     },
     {
@@ -9162,27 +9172,27 @@
       "localizedDescription": "مميزات التطبيق:\n- تنزيل الفيديوهات والصوتيات وShorts مع دعم قوائم التنزيل والفرز والنسخ الاحتياطي والاستعادة.\n- تشغيل الفيديو والصوت في الخلفية.\n- دعم Picture in Picture.\n- التحكم بسرعة التشغيل وتعيين سرعة افتراضية مع Loop وإيماءات وتحكم Tap to Seek.\n- SponsorBlock مدمج مع التحكم بالفئات وعلامات على شريط التقدم وأنماط تخطي وتنبيهات قابلة للتخصيص.\n- OLED Mode وتخصيص عناصر المشغل وأزرار Overlay وتنظيف واجهة التنقل.\n- إمكانية إخفاء وإعادة ترتيب وإضافة تبويبات YouTube.\n- مكتبة مدمجة لتشغيل الفيديوهات وShorts والصوتيات المحملة مع استكمال التشغيل من آخر موضع.\n- إعدادات قابلة للبحث ومندمجة داخل إعدادات YouTube.\n- دعم 15 لغة مع Native Share Sheets وخيارات تخصيص إضافية.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "1.1.9",
+      "toolVersion": "1.2.2",
       "versions": [
+        {
+          "version": "21.50.4",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.50.4-ytkace-1.2.2",
+          "date": "2026-12-14",
+          "size": 158125260
+        },
         {
           "version": "21.46.6",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.33.6-ytkace-1.1.9",
-          "date": "2026-12-02",
-          "size": 142711193
-        },
-        {
-          "version": "21.46.3",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.46.3-ytkace-1.1.8",
-          "date": "2026-11-17"
+          "date": "2026-12-02"
         }
       ],
-      "version": "21.46.6",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.33.6-ytkace-1.1.9",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/youtube-21.33.6-ytkace-1.1.9",
-      "size": 142711193,
+      "version": "21.50.4",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.50.4-ytkace-1.2.2",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/youtube-21.50.4-ytkace-1.2.2",
+      "size": 158125260,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "APP-7774854673",
@@ -9824,24 +9834,24 @@
       "toolVersion": "4.7.1",
       "versions": [
         {
-          "version": "2026.48.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.48.0-redditfilter",
-          "date": "2026-12-02",
-          "size": 157286400
+          "version": "2026.49.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.49.0-redditfilter",
+          "date": "2026-12-14",
+          "size": 157705830
         },
         {
-          "version": "2026.45.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.45.0-redditfilter",
-          "date": "2026-11-11"
+          "version": "2026.48.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.48.0-redditfilter",
+          "date": "2026-12-02"
         }
       ],
-      "version": "2026.48.0",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.48.0-redditfilter",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.48.0-redditfilter",
-      "size": 157286400,
+      "version": "2026.49.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.49.0-redditfilter",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.49.0-redditfilter",
+      "size": 157705830,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-14",
       "_rowKey": 371
     },
     {
@@ -14216,24 +14226,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "2.58.2",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cooking-diary-restaurant-game_2.58.2",
-          "date": "2026-10-23",
-          "size": 845257113
+          "version": "2.60.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cookingdiary-v2.60.1",
+          "date": "2026-12-14",
+          "size": 994888908
         },
         {
-          "version": "2.58.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cooking-diary-restaurant-game_2.58.1",
-          "date": "2026-10-20"
+          "version": "2.58.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cooking-diary-restaurant-game_2.58.2",
+          "date": "2026-10-23"
         }
       ],
-      "version": "2.58.2",
-      "versionDate": "2026-10-23",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cooking-diary-restaurant-game_2.58.2",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/cooking-diary-restaurant-game_2.58.2",
-      "size": 845257113,
+      "version": "2.60.1",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cookingdiary-v2.60.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/cookingdiary-v2.60.1",
+      "size": 994888908,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-10-23",
+      "updatedAt": "2026-12-14",
       "_rowKey": 534
     },
     {
@@ -14704,26 +14714,27 @@
       "localizedDescription": "مميزات التطبيق:\n- تنزيل الفيديوهات والصوتيات والترجمات والصور المصغرة ومعلومات الفيديو، مع دعم جودة تصل إلى 1080p60.\n- تشغيل الفيديو والصوت في الخلفية مع مجموعة كبيرة من تحسينات المشغل.\n- OLED Theme مع دعم OLED Keyboard.\n- إخفاء وتخصيص عناصر وأزرار شريط التنقل.\n- تخصيص عناصر وأزرار المشغل وإضافة Custom Actions.\n- تخصيص واجهة Shorts وإخفاء عناصرها وإضافة إجراءات مخصصة.\n- إعادة ترتيب تبويبات YouTube وإخفاء العناصر غير المرغوبة من Tab Bar.\n- SponsorBlock مدمج لتخطي المقاطع الدعائية والرعايات تلقائياً.\n- دمج العديد من تحسينات جودة الاستخدام المستوحاة من YTLite وتعديلات YouTube الأخرى.\n- دعم إصدارات YouTube الحديثة مع خيارات تخصيص واسعة للواجهة والتشغيل.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "2.0",
+      "toolVersion": "2.1",
       "versions": [
+        {
+          "version": "21.50.4",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.50.4-youmod-2.1.0",
+          "date": "2026-12-14",
+          "size": 168611020
+        },
         {
           "version": "21.41.5",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.41.5-youmod-2.0.0",
-          "date": "2026-10-13",
-          "size": 141557760
-        },
-        {
-          "version": "21.38.3",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youmod_21.38.3_v2.0.0"
+          "date": "2026-10-13"
         }
       ],
-      "version": "21.41.5",
-      "versionDate": "2026-10-13",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.41.5-youmod-2.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/youtube-21.41.5-youmod-2.0.0",
-      "size": 141557760,
+      "version": "21.50.4",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.50.4-youmod-2.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/youtube-21.50.4-youmod-2.1.0",
+      "size": 168611020,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-10-13"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "APP-3682714667",
@@ -14817,24 +14828,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "1.39.4",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/my-perfect-hotel-v1.39.4",
-          "date": "2026-11-17",
-          "size": 203318886
+          "version": "1.39.5",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/my-hotel-v1.39.5",
+          "date": "2026-12-14",
+          "size": 465567744
         },
         {
-          "version": "1.39.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/my-perfect-hotel_1.39.0",
-          "date": "2026-10-21"
+          "version": "1.39.4",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/my-perfect-hotel-v1.39.4",
+          "date": "2026-11-17"
         }
       ],
-      "version": "1.39.4",
-      "versionDate": "2026-11-17",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/my-perfect-hotel-v1.39.4",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/my-perfect-hotel-v1.39.4",
-      "size": 203318886,
+      "version": "1.39.5",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/my-hotel-v1.39.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/my-hotel-v1.39.5",
+      "size": 465567744,
       "addedAt": "2026-08-25",
-      "updatedAt": "2026-11-17",
+      "updatedAt": "2026-12-14",
       "_rowKey": 556
     },
     {
@@ -15097,27 +15108,27 @@
       "localizedDescription": "مميزات التطبيق:\n- دعم الإضافات Plugins لتغيير وظائف Discord وإضافة أوامر وخصائص جديدة.\n- دعم Themes لتخصيص ألوان وخلفيات Discord بالكامل.\n- دعم الخطوط Fonts المخصصة وتثبيتها داخل التطبيق.\n- دعم Icon Packs لتغيير أيقونات وعناصر Discord.\n- Safe Hot Reloading لتحديث الإضافات أثناء التشغيل بدون الحاجة لإعادة تشغيل Discord.\n- عزل أخطاء الإضافات لمنع الإضافة المعطوبة من إسقاط التطبيق بالكامل.\n- Recovery Mode للعودة إلى Discord الأصلي وتعطيل التعديلات عند حدوث مشكلة.\n- نظام Add-ons قابل للتثبيت والإزالة والتحديث مع إمكانية الرجوع للوضع الأصلي عند تعطيل أي إضافة.\n- أدوات متقدمة للمطورين والوصول إلى وحدات Discord الداخلية وتعديل الواجهة والسلوك.\n- دعم iOS وAndroid مع تجربة موحدة للتعديلات والإضافات.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "3.13.1",
+      "toolVersion": "3.13.2",
       "versions": [
+        {
+          "version": "357.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-357.0-unbound-1.13.2",
+          "date": "2026-12-14",
+          "size": 120586240
+        },
         {
           "version": "356.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-356.0-unbound-1.13.1",
-          "date": "2026-12-02",
-          "size": 125514547
-        },
-        {
-          "version": "354.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-354.0-unbound-3.8.0",
-          "date": "2026-11-17"
+          "date": "2026-12-02"
         }
       ],
-      "version": "356.0",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-356.0-unbound-1.13.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/discord-356.0-unbound-1.13.1",
-      "size": 125514547,
+      "version": "357.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-357.0-unbound-1.13.2",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/discord-357.0-unbound-1.13.2",
+      "size": 120586240,
       "addedAt": "2026-08-25",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-14",
       "_rowKey": 66
     },
     {
@@ -17624,23 +17635,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "1.4.128",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/vampires-fall-2.1.4.128",
-          "date": "2026-09-14",
-          "size": 393216000
+          "version": "1.4.153",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/vampires-fall-2-v1.4.153",
+          "date": "2026-12-14",
+          "size": 733164339
         },
         {
-          "version": "1.1.108",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/vampires-fall-2-v1.1.108"
+          "version": "1.4.128",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/vampires-fall-2.1.4.128",
+          "date": "2026-09-14"
         }
       ],
-      "version": "1.4.128",
-      "versionDate": "2026-09-21",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/vampires-fall-2.1.4.128",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/vampires-fall-2.1.4.128",
-      "size": 393216000,
+      "version": "1.4.153",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/vampires-fall-2-v1.4.153",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/vampires-fall-2-v1.4.153",
+      "size": 733164339,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-09-21"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "APP-1073812706",
@@ -20993,24 +21005,24 @@
       "toolVersion": "5.0",
       "versions": [
         {
-          "version": "8.85.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/soundcloud-8.85.0-nexasc-b5",
-          "date": "2026-11-08",
-          "size": 238026752
+          "version": "9.3.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/soundcloud-9.3.0-nexasc-b5",
+          "date": "2026-12-14",
+          "size": 168506163
         },
         {
-          "version": "8.83.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/soundcloud-8.83.1-nexasc",
-          "date": "2026-10-26"
+          "version": "8.85.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/soundcloud-8.85.0-nexasc-b5",
+          "date": "2026-11-08"
         }
       ],
-      "version": "8.85.0",
-      "versionDate": "2026-11-08",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/soundcloud-8.85.0-nexasc-b5",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/soundcloud-8.85.0-nexasc-b5",
-      "size": 238026752,
+      "version": "9.3.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/soundcloud-9.3.0-nexasc-b5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/soundcloud-9.3.0-nexasc-b5",
+      "size": 168506163,
       "addedAt": "2026-09-03",
-      "updatedAt": "2026-11-08"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1788519035815",
@@ -21841,30 +21853,30 @@
       "name": "Love & Pies - Merge Mystery",
       "bundleIdentifier": "com.Trailmix.LoveAndPiesMerge",
       "bundleId": "com.Trailmix.LoveAndPiesMerge",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/b9/02/52b902c5-17a1-a352-b819-343b8d02430d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1788710342366.png",
       "localizedDescription": "مميزات اللعبة:\n- عملات غير محدودة.\n- جواهر غير محدودة.\n- طاقة غير محدودة.\n- نجوم غير محدودة.\n- إكمال الطلبات مباشرة.\n- إكمال جميع الطلبات.\n- إزالة العوائق.\n- فتح جميع خانات التخزين.",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
         {
-          "version": "0.87.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/love-pies-merge-mystery_0.87.0",
-          "date": "2026-10-27",
-          "size": 462422016
+          "version": "0.90.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/love-pies-v0.90.0",
+          "date": "2026-12-14",
+          "size": 437675622
         },
         {
-          "version": "0.83.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/love-pies-merge-mystery_0.83.1",
-          "date": "2026-09-06"
+          "version": "0.87.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/love-pies-merge-mystery_0.87.0",
+          "date": "2026-10-27"
         }
       ],
-      "version": "0.87.0",
-      "versionDate": "2026-10-27",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/love-pies-merge-mystery_0.87.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/love-pies-merge-mystery_0.87.0",
-      "size": 462422016,
+      "version": "0.90.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/love-pies-v0.90.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/love-pies-v0.90.0",
+      "size": 437675622,
       "addedAt": "2026-09-06",
-      "updatedAt": "2026-10-27"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1788710476250",
@@ -22558,24 +22570,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "0.435.2",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spooferpro-0.435.2",
-          "date": "2026-11-17",
-          "size": 162424422
+          "version": "0.439.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spooferpro-0.439.0-v0.763",
+          "date": "2026-12-14",
+          "size": 162529280
         },
         {
-          "version": "0.433.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spooferpro-0.433.1.0.739-cracked",
-          "date": "2026-10-20"
+          "version": "0.435.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spooferpro-0.435.2",
+          "date": "2026-11-17"
         }
       ],
-      "version": "0.435.2",
-      "versionDate": "2026-11-17",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spooferpro-0.435.2",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/spooferpro-0.435.2",
-      "size": 162424422,
+      "version": "0.439.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spooferpro-0.439.0-v0.763",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/spooferpro-0.439.0-v0.763",
+      "size": 162529280,
       "addedAt": "2026-09-12",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1789236079905",
@@ -23204,30 +23216,30 @@
       "name": "Eyes Horror Coop Multi Player",
       "bundleIdentifier": "com.eyesthegame.lite",
       "bundleId": "com.eyesthegame.lite",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/6b/be/576bbe22-d50b-4ec8-7e77-9360fdfa250c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1789371610187.png",
       "localizedDescription": "مميزات اللعبة:\n- فتح كامل محتوى اللعبة والمميزات.",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
         {
-          "version": "8.2.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/eyes-horror-coop-multiplayer_8.2.0",
-          "date": "2026-10-27",
-          "size": 227016704
+          "version": "8.4.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/eyes-v8.4.2",
+          "date": "2026-12-14",
+          "size": 231525580
         },
         {
-          "version": "8.0.114",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/eyes-horror-coop-multi-player_8.0.114",
-          "date": "2026-09-14"
+          "version": "8.2.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/eyes-horror-coop-multiplayer_8.2.0",
+          "date": "2026-10-27"
         }
       ],
-      "version": "8.2.0",
-      "versionDate": "2026-10-27",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/eyes-horror-coop-multiplayer_8.2.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/eyes-horror-coop-multiplayer_8.2.0",
-      "size": 227016704,
+      "version": "8.4.2",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/eyes-v8.4.2",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/eyes-v8.4.2",
+      "size": 231525580,
       "addedAt": "2026-09-14",
-      "updatedAt": "2026-10-27"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1789371671440",
@@ -23539,31 +23551,31 @@
       "name": "Facebook Plus",
       "bundleIdentifier": "com.facebook.Facebook",
       "bundleId": "com.facebook.Facebook",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/5b/7b/775b7b40-4e22-ba5e-2255-668c2473048c/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/d8/26/83d8260a-7349-bcca-6980-52a13154f51d/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "localizedDescription": "مميزات التطبيق:\n- إزالة الإعلانات والمنشورات الممولة من الخلاصة.\n- إخفاء اقتراحات الأشخاص والمجموعات والصفحات وReels Carousel وترويج Threads.\n- Ghost Mode لمشاهدة القصص بدون تسجيل المشاهدة مع إمكانية إيقاف الانتقال التلقائي وإخفاء اقتراحات القصص.\n- تنزيل Reels والقصص بالصور والفيديو مباشرة إلى تطبيق الصور.\n- إضافة تأكيد قبل الإعجاب لتجنب الإعجابات بالخطأ في الخلاصة وReels.\n- فتح الروابط الخارجية في المتصفح الافتراضي بدلاً من متصفح Facebook الداخلي.\n- Safari Extension لفتح روابط facebook.com مباشرة داخل تطبيق Facebook.\n- OLED Dark Mode بخلفية سوداء حقيقية.\n- تغيير أيقونة التطبيق من داخل الإعدادات مع الحفاظ على أيقونات Facebook الأصلية.\n- فاحص تحديثات مدمج يعرض سجل التغييرات ويتيح الوصول السريع للإصدارات الجديدة.\n\nلفتح إعدادات Facebook Plus:\n- اضغط مطولاً على أي عنصر في شريط التبويب أو على زر إعدادات Facebook.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "1.1.1",
+      "toolVersion": "1.1.3",
       "versions": [
+        {
+          "version": "590.1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-590.1.0-v1.1.3-fb",
+          "date": "2026-12-14",
+          "size": 250714521
+        },
         {
           "version": "589.0.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-1.1.1-fb-589.0.0",
-          "date": "2026-12-02",
-          "size": 246310502
-        },
-        {
-          "version": "587.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-587.0.0-fb-1.0.6",
-          "date": "2026-11-17"
+          "date": "2026-12-02"
         }
       ],
-      "version": "589.0.0",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-1.1.1-fb-589.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-1.1.1-fb-589.0.0",
-      "size": 246310502,
+      "version": "590.1.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-590.1.0-v1.1.3-fb",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-590.1.0-v1.1.3-fb",
+      "size": 250714521,
       "addedAt": "2026-09-14",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1789402583098",
@@ -26037,25 +26049,30 @@
       "name": "RFS - Real Flight Simulator",
       "bundleIdentifier": "it.rortos.realflightsimulator",
       "bundleId": "it.rortos.realflightsimulator",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/04/b2/1704b247-63f5-6e90-5435-3136239a83b1/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1789558058919.png",
       "localizedDescription": "لعبة مدفوعة في المتجر الرسمي.",
       "category": "ألعاب",
       "recommended": false,
       "versions": [
         {
+          "version": "4.0.8",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/rfs-v4.0.8",
+          "date": "2026-12-14",
+          "size": 570844774
+        },
+        {
           "version": "3.2.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/rfs-real-flight-simulator_3.2.0",
-          "date": "2026-09-16",
-          "size": 619603558
+          "date": "2026-09-16"
         }
       ],
-      "version": "3.2.0",
-      "versionDate": "2026-09-16",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/rfs-real-flight-simulator_3.2.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/rfs-real-flight-simulator_3.2.0",
-      "size": 619603558,
+      "version": "4.0.8",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/rfs-v4.0.8",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/rfs-v4.0.8",
+      "size": 570844774,
       "addedAt": "2026-09-16",
-      "updatedAt": "2026-09-16"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1789558104008",
@@ -27781,19 +27798,24 @@
       "recommended": false,
       "versions": [
         {
+          "version": "62.1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pizza-ready-v62.1.0",
+          "date": "2026-12-14",
+          "size": 394998579
+        },
+        {
           "version": "59.2.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pizza-ready_59.2.0",
-          "date": "2026-09-18",
-          "size": 382415667
+          "date": "2026-09-18"
         }
       ],
-      "version": "59.2.0",
-      "versionDate": "2026-09-21",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pizza-ready_59.2.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pizza-ready_59.2.0",
-      "size": 382415667,
+      "version": "62.1.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pizza-ready-v62.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pizza-ready-v62.1.0",
+      "size": 394998579,
       "addedAt": "2026-09-19",
-      "updatedAt": "2026-09-21"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1790007787925",
@@ -27895,19 +27917,24 @@
       "recommended": false,
       "versions": [
         {
+          "version": "3.3.6",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/basketball-master-slam-hero-v3.3.6",
+          "date": "2026-12-14",
+          "size": 675282944
+        },
+        {
           "version": "3.0.1",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/basketball-master-slam-hero_3.0.1",
-          "date": "2026-09-21",
-          "size": 519569408
+          "date": "2026-09-21"
         }
       ],
-      "version": "3.0.1",
-      "versionDate": "2026-09-22",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/basketball-master-slam-hero_3.0.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/basketball-master-slam-hero_3.0.1",
-      "size": 519569408,
+      "version": "3.3.6",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/basketball-master-slam-hero-v3.3.6",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/basketball-master-slam-hero-v3.3.6",
+      "size": 675282944,
       "addedAt": "2026-09-21",
-      "updatedAt": "2026-09-22"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1790008739836",
@@ -31925,24 +31952,24 @@
       "toolVersion": "6.0.1",
       "versions": [
         {
-          "version": "21.47.6",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ytplus_21.47.6_patched6.0.1",
-          "date": "2026-12-02",
-          "size": 153930956
+          "version": "21.49.5",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.49.5-ytplus-6.0.1",
+          "date": "2026-12-14",
+          "size": 174063616
         },
         {
-          "version": "21.42.4",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.42.4-ytplus-6.0b2",
-          "date": "2026-10-23"
+          "version": "21.47.6",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ytplus_21.47.6_patched6.0.1",
+          "date": "2026-12-02"
         }
       ],
-      "version": "21.47.6",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ytplus_21.47.6_patched6.0.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ytplus_21.47.6_patched6.0.1",
-      "size": 153930956,
+      "version": "21.49.5",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.49.5-ytplus-6.0.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/youtube-21.49.5-ytplus-6.0.1",
+      "size": 174063616,
       "addedAt": "2026-09-26",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1790368944021",
@@ -37033,24 +37060,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "1.7.3",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twitchunblock-1.7.3",
-          "date": "2026-12-02",
-          "size": 5033164
+          "version": "1.7.4",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twitchunblock-1.7.4",
+          "date": "2026-12-14",
+          "size": 5872025
         },
         {
-          "version": "1.4.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twitchunblock-1.4.0",
-          "date": "2026-10-15"
+          "version": "1.7.3",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twitchunblock-1.7.3",
+          "date": "2026-12-02"
         }
       ],
-      "version": "1.7.3",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twitchunblock-1.7.3",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/twitchunblock-1.7.3",
-      "size": 5033164,
+      "version": "1.7.4",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twitchunblock-1.7.4",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/twitchunblock-1.7.4",
+      "size": 5872025,
       "addedAt": "2026-10-09",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1791482453479",
@@ -45323,19 +45350,24 @@
       "recommended": false,
       "versions": [
         {
+          "version": "1.11.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/drone-strike-gunship-war-v1.11.2",
+          "date": "2026-12-14",
+          "size": 375495065
+        },
+        {
           "version": "1.9.1",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/drone-strike-gunship-war-game_1.9.1",
-          "date": "2026-10-24",
-          "size": 339528908
+          "date": "2026-10-24"
         }
       ],
-      "version": "1.9.1",
-      "versionDate": "2026-10-24",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/drone-strike-gunship-war-game_1.9.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/drone-strike-gunship-war-game_1.9.1",
-      "size": 339528908,
+      "version": "1.11.2",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/drone-strike-gunship-war-v1.11.2",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/drone-strike-gunship-war-v1.11.2",
+      "size": 375495065,
       "addedAt": "2026-10-24",
-      "updatedAt": "2026-10-24"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1792836043995",
@@ -48752,19 +48784,24 @@
       "recommended": false,
       "versions": [
         {
+          "version": "2.48.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/survival-island-evo-v2.48.0",
+          "date": "2026-12-14",
+          "size": 590767718
+        },
+        {
           "version": "2.46.7",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/survival-island-evo-adventure_2.46.7",
-          "date": "2026-10-26",
-          "size": 605552640
+          "date": "2026-10-26"
         }
       ],
-      "version": "2.46.7",
-      "versionDate": "2026-10-26",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/survival-island-evo-adventure_2.46.7",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/survival-island-evo-adventure_2.46.7",
-      "size": 605552640,
+      "version": "2.48.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/survival-island-evo-v2.48.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/survival-island-evo-v2.48.0",
+      "size": 590767718,
       "addedAt": "2026-10-26",
-      "updatedAt": "2026-10-26"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1793027804588",
@@ -49986,25 +50023,30 @@
       "bundleIdentifier": "com.jerkgram.ios",
       "bundleId": "com.jerkgram.ios",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1793130140575.png",
-      "localizedDescription": "- وضع التخفي مع إعدادات متعددة.\n- إظهار الرسائل المحذوفة والاحتفاظ بها.\n- عرض سجل تعديلات الرسائل.\n- تجاوز حماية المحتوى في الدردشات والقنوات المحمية، مع إمكانية حفظ الصور والفيديو وتسجيل الشاشة وإعادة توجيه الرسائل.\n- تجاوز حماية الوسائط المؤقتة وذاتية الاختفاء، مع إمكانية أخذ لقطات شاشة أو تسجيل الفيديو.\n- تخصيص مظهر واجهة التطبيق.\n\nملاحظة: الإشعارات لا تعمل.",
+      "localizedDescription": "- وضع التخفي مع إعدادات متعددة.\n- إظهار الرسائل المحذوفة والاحتفاظ بها.\n- عرض سجل تعديلات الرسائل.\n- تجاوز حماية المحتوى في الدردشات والقنوات المحمية، مع إمكانية حفظ الصور والفيديو وتسجيل الشاشة وإعادة توجيه الرسائل.\n- تجاوز حماية الوسائط المؤقتة وذاتية الاختفاء، مع إمكانية أخذ لقطات شاشة أو تسجيل الفيديو.\n- تخصيص مظهر واجهة التطبيق.\n\nملاحظة: الإشعارات لا تعمل عند تغيير الباندل.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "1.1.0",
+      "toolVersion": "1.3.0",
       "versions": [
+        {
+          "version": "13.5",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/jerkgram_13.5",
+          "date": "2026-12-14",
+          "size": 110834483
+        },
         {
           "version": "13.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/jerkgram-v13.0-v1.1.0",
-          "date": "2026-10-27",
-          "size": 93847552
+          "date": "2026-10-27"
         }
       ],
-      "version": "13.0",
-      "versionDate": "2026-10-27",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/jerkgram-v13.0-v1.1.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/jerkgram-v13.0-v1.1.0",
-      "size": 93847552,
+      "version": "13.5",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/jerkgram_13.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/jerkgram_13.5",
+      "size": 110834483,
       "addedAt": "2026-10-27",
-      "updatedAt": "2026-10-27"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1793130227506",
@@ -53731,24 +53773,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "1.1.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ageof-aterra_1.1.0",
-          "date": "2026-11-06",
-          "size": 207932620
+          "version": "1.3.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/aterra-v1.3.0",
+          "date": "2026-12-14",
+          "size": 212546355
         },
         {
-          "version": "1.0.4",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ageof-aterra_1.0.4",
-          "date": "2026-11-02"
+          "version": "1.1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ageof-aterra_1.1.0",
+          "date": "2026-11-06"
         }
       ],
-      "version": "1.1.0",
-      "versionDate": "2026-11-06",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ageof-aterra_1.1.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ageof-aterra_1.1.0",
-      "size": 207932620,
+      "version": "1.3.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/aterra-v1.3.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/aterra-v1.3.0",
+      "size": 212546355,
       "addedAt": "2026-11-02",
-      "updatedAt": "2026-11-06"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1793642270337",
@@ -56662,19 +56704,24 @@
       "recommended": false,
       "versions": [
         {
+          "version": "0.3.5",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/skull-hero-v0.3.5",
+          "date": "2026-12-14",
+          "size": 672976076
+        },
+        {
           "version": "0.3.3",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/skull-hero-xp-farm-rpg_0.3.3",
-          "date": "2026-11-10",
-          "size": 694891315
+          "date": "2026-11-10"
         }
       ],
-      "version": "0.3.3",
-      "versionDate": "2026-11-10",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/skull-hero-xp-farm-rpg_0.3.3",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/skull-hero-xp-farm-rpg_0.3.3",
-      "size": 694891315,
+      "version": "0.3.5",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/skull-hero-v0.3.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/skull-hero-v0.3.5",
+      "size": 672976076,
       "addedAt": "2026-11-10",
-      "updatedAt": "2026-11-10"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1794309207837",
@@ -57862,24 +57909,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "0.9.32",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wqfiles-0.9.32",
-          "date": "2026-12-02",
-          "size": 2411724
+          "version": "0.9.71",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wqfiles-0.9.71",
+          "date": "2026-12-14",
+          "size": 3879731
         },
         {
-          "version": "0.9.18",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wqfiles-0.9.18",
-          "date": "2026-11-17"
+          "version": "0.9.32",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wqfiles-0.9.32",
+          "date": "2026-12-02"
         }
       ],
-      "version": "0.9.32",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wqfiles-0.9.32",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/wqfiles-0.9.32",
-      "size": 2411724,
+      "version": "0.9.71",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wqfiles-0.9.71",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/wqfiles-0.9.71",
+      "size": 3879731,
       "addedAt": "2026-11-11",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1794424892638",
@@ -59905,19 +59952,24 @@
       "recommended": false,
       "versions": [
         {
+          "version": "458.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/threads-458.0.0-threadspulse",
+          "date": "2026-12-14",
+          "size": 140718899
+        },
+        {
           "version": "457.0.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/threads-457.0.0-threadspulse",
-          "date": "2026-12-02",
-          "size": 137258598
+          "date": "2026-12-02"
         }
       ],
-      "version": "457.0.0",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/threads-457.0.0-threadspulse",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/threads-457.0.0-threadspulse",
-      "size": 137258598,
+      "version": "458.0.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/threads-458.0.0-threadspulse",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/threads-458.0.0-threadspulse",
+      "size": 140718899,
       "addedAt": "2026-12-02",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1796227402005",
@@ -59928,21 +59980,27 @@
       "localizedDescription": "مميزات التطبيق :\n- إزالة إعلانات بداية البث المباشر والفيديوهات المسجلة، وإخفاء اللافتات والعروض الإعلانية داخل التطبيق.\n- خوادم مدمجة قابلة للتحديث تلقائياً، مع اختيار الخادم والتبديل التلقائي وإضافة بروكسي مخصص.\n- منع إرسال بيانات التتبع وتقارير الأعطال وقياسات الإعلانات.\n- دعم رموز 7TV وBetterTTV وFrankerFaceZ الثابتة والمتحركة في الدردشة المباشرة وإعادة عرض الدردشة، مع إمكانية إرسالها والبحث عنها.\n- تخصيص حجم النص والرموز التعبيرية في الدردشة، وعرض معلومات الرموز وتحديثها.\n- الاحتفاظ بالرسائل المحذوفة من المشرفين، وجمع نقاط القناة الإضافية تلقائياً.\n- إرجاع البث المباشر والتحكم بالتقديم والتأخير في القنوات التي تحفظ تسجيلاتها (ميزة تجريبية).\n- اختيار جودة البث الافتراضية بشكل مستقل للواي فاي وبيانات الهاتف.\n- خيارات تجريبية للبث السابق تشمل استعادة الصوت المكتوم وعرض التسجيلات غير المدرجة أو المحذوفة ما دامت متاحة على خوادم Twitch.\n- استمرار تشغيل البث في الموجز واختيار الصفحة التي يفتح عليها التطبيق.\n- إخفاء القصص والاقتراحات والأزرار واللافتات غير المرغوبة وتخصيص الواجهة.\n- استيراد وتصدير إعدادات TwitchMods.",
       "category": "تواصل",
       "recommended": false,
+      "toolVersion": "0.1.33",
       "versions": [
+        {
+          "version": "32.4",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twitch-32.4-twitchadblock-0.1.33",
+          "date": "2026-12-14",
+          "size": 206045184
+        },
         {
           "version": "32.3",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twitch-32.3-twitchadblock-0.1.29",
-          "date": "2026-12-02",
-          "size": 204367462
+          "date": "2026-12-02"
         }
       ],
-      "version": "32.3",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twitch-32.3-twitchadblock-0.1.29",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/twitch-32.3-twitchadblock-0.1.29",
-      "size": 204367462,
+      "version": "32.4",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twitch-32.4-twitchadblock-0.1.33",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/twitch-32.4-twitchadblock-0.1.33",
+      "size": 206045184,
       "addedAt": "2026-12-02",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-14"
     },
     {
       "id": "app-1796227622339",
@@ -62353,6 +62411,513 @@
       "downloadURL": "https://dl.ikiraplus.workers.dev/dl/efootball-2026_v1.0.0",
       "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/efootball-2026_v1.0.0",
       "size": 866228633,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797263676534",
+      "name": "Messenger Plus",
+      "bundleIdentifier": "com.facebook.Messenger",
+      "bundleId": "com.facebook.Messenger",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797263676534.png",
+      "localizedDescription": "مميزات التطبيق:\n- قراءة المحادثات دون إرسال إشعار القراءة.\n- مشاهدة الستوري دون إرسال إشعار المشاهدة، مع إمكانية تحديدها كمشاهدة يدوياً.\n- إيقاف الانتقال التلقائي للستوري وتكرار الفيديو وإخفاء شريط الرد.\n- إرسال الصور وحفظها بجودة HD الأصلية.\n- حفظ الصور والفيديوهات بالضغط المطول، مع احترام خصوصية المرسل.\n- تأكيد المكالمات الصوتية والمرئية قبل الاتصال.\n- إخفاء زر Meta AI وعروض تطبيقات Meta وتبويبات الأشخاص والإشعارات.\n- واجهة Liquid Glass على iOS 26 أو مظهر أسود على الإصدارات الأقدم.\n- تغيير أيقونة التطبيق وفتح الروابط الخارجية في Safari.\n- تنظيف الكاش يدوياً أو تلقائياً كل 12 أو 24 ساعة.\n- البحث داخل إعدادات الأداة وتغيير لغتها وإعادة ضبطها.\n- معاينة واجهات مميزات المشتركين (لا تمنح اشتراكاً فعلياً).\n- فحص تحديثات الأداة من داخل التطبيق.\n\nملاحظة: اضغط مطولاً على كلمة Messenger أعلى المحادثات أو افتح Messenger Plus من القائمة للوصول للإعدادات. تتطلب الإشعارات الكاملة شهادة تدعم App Groups؛ مميزات الخصوصية ليست مضمونة أمام الخادم.",
+      "category": "تواصل",
+      "recommended": true,
+      "toolVersion": "1.02",
+      "versions": [
+        {
+          "version": "589.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/messenger-plus-589.0.0-v1.0.2-msg",
+          "date": "2026-12-14",
+          "size": 129499136
+        }
+      ],
+      "version": "589.0.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/messenger-plus-589.0.0-v1.0.2-msg",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/messenger-plus-589.0.0-v1.0.2-msg",
+      "size": 129499136,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797263944954",
+      "name": "Spotify Multi",
+      "bundleIdentifier": "com.spotify.client",
+      "bundleId": "com.spotify.client",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/10/7d/83107d9b-3ecb-2132-f8dd-eb762f30aeac/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "نسخة تجمع Chroma 1.2.0 + EeveeSpotify 7.5.1 + Pixie 1.4.\n\nمميزات التطبيق:\n- إزالة الإعلانات وعروض الاشتراك.\n- تشغيل الأغاني حسب الطلب والتحكم بقائمة الانتظار والتنقل داخل المقطع.\n- تنزيل الأغاني وإدارتها عبر Pixie وحفظ كلماتها للاستماع دون اتصال عند توفرها.\n- إدارة التنزيلات والأجهزة غير المتصلة وتصدير الصوت المسموح به.\n- واجهة Liquid Glass ومشغل مصغر وتبويبات قابلة للتخصيص.\n- عرض كلمات الأغاني المتزامنة من مصادر متعددة، وترجمتها وتخصيص عرضها بحسب دعم المصدر.\n- أغلفة متحركة وخلفيات ومؤثرات مرئية بحسب توفرها.\n- التحكم بسرعة التشغيل وطبقة الصوت وموازن صوت 15 نطاقاً وتصحيح سماعات AutoEQ.\n- دعم Crossfade وإعدادات Automix.\n- تصفية اقتراحات الفيديو والبودكاست من الصفحة الرئيسية.\n- دعم فتح روابط Spotify من Safari عند توفر الإضافة.\n\nملاحظة: Chroma غير مكركة، وقد تتطلب بعض خصائصها اشتراكاً. واجهة Liquid Glass الجديدة تتطلب iOS 26 فما فوق. جودة Lossless وVery High وميزات Jam وAI وبعض وظائف Connect تخضع لقيود خوادم Spotify، وليست مضمونة. لم يتم اختبار جميع المميزات في هذه الحزمة.",
+      "category": "ترفيه",
+      "recommended": true,
+      "versions": [
+        {
+          "version": "9.2.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spotify-9.2.2-chroma-eevee-pixie",
+          "date": "2026-12-14",
+          "size": 143654912
+        }
+      ],
+      "version": "9.2.2",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spotify-9.2.2-chroma-eevee-pixie",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/spotify-9.2.2-chroma-eevee-pixie",
+      "size": 143654912,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797264314030",
+      "name": "YouTube Music Mace",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "bundleId": "com.google.ios.youtubemusic",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/e3/6e/ede36e3e-05fb-5b93-c24e-245a6cf19736/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "مميزات التطبيق:\n- إزالة إعلانات الأغاني والصفحة الرئيسية ورسائل الترقية.\n- تنزيل الأغاني والألبومات وقوائم التشغيل وإدارتها من المكتبة، مع إيقاف التنزيل واستئنافه.\n- تشغيل الموسيقى بالخلفية ودعم صورة داخل صورة (PiP).\n- التبديل بين الصوت والفيديو والتحكم بسرعة التشغيل ومؤقت النوم.\n- أزرار تقديم وتأخير المقطع والضغط المطول للتنقل.\n- رفع مستوى الصوت فوق 100% والتحكم بالصوت والسطوع عبر السحب على الغلاف.\n- تخطي الأجزاء غير الموسيقية عبر SponsorBlock.\n- عرض عدد عدم الإعجاب عبر Return YouTube Dislike.\n- تخصيص الواجهة بين الوضع الفاتح وOLED وLiquid Glass.\n- تخصيص شريط التبويبات وإضافة Explore وإخفاء الأزرار غير المطلوبة.\n- تشغيل التنزيلات من البداية عند تفعيل الخيار.\n- دعم البث إلى التلفاز في النسخ المثبتة خارج المتجر.\n- البحث داخل إعدادات YTMACE والنسخ الاحتياطي والاستعادة ودعم 17 لغة.\n\nملاحظة: تتطلب iOS 17 فما فوق. الأداة بإصدار 0.1.4 مبكر وقد تحتوي أخطاء. افتح الإعدادات من صورة الحساب ثم YTMACE.",
+      "category": "تواصل",
+      "recommended": false,
+      "toolVersion": "0.1.4",
+      "versions": [
+        {
+          "version": "9.50.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/yt-music-9.50.2-ytmace-0.1.4",
+          "date": "2026-12-14",
+          "size": 120271667
+        }
+      ],
+      "version": "9.50.2",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/yt-music-9.50.2-ytmace-0.1.4",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/yt-music-9.50.2-ytmace-0.1.4",
+      "size": 120271667,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797264360269",
+      "name": "Spotify Retrine",
+      "bundleIdentifier": "com.spotify.client",
+      "bundleId": "com.spotify.client",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797264360269.png",
+      "localizedDescription": "مميزات التطبيق:\n- واجهة Liquid Glass مع إمكانية العودة إلى تصميم Spotify الأصلي.\n- إعادة تصميم المشغل والصفحة الرئيسية والبحث والمكتبة والألبومات وقوائم التشغيل والبودكاست.\n- كلمات أغاني متزامنة كلمة بكلمة بأسلوب Apple Music وتخصيص حجمها وتوهجها وتباعدها.\n- مصادر متعددة للكلمات وحفظها دون اتصال وترجمتها بشكل فردي أو جماعي للألبومات والقوائم.\n- عرض النطق بالحروف اللاتينية ودعم Karaoke لتخفيف صوت المغني.\n- أغلفة متحركة وخلفيات Fluid ومؤثرات تتفاعل مع الموسيقى أو استخدام صورة خاصة.\n- عرض الكلمات على شاشة القفل ودعم Live Activities وDynamic Island.\n- تخصيص قائمة الانتظار وإعادة ترتيب الأغاني والتحكم بالتكرار ومؤقت النوم.\n- موازن الصوت وAutoEQ وReverb وCrossfeed والتحكم بالسرعة وطبقة الصوت وCrossfade وAutomix.\n- إيماءات المشغل وإيماءات الرأس عبر AirPods والاهتزازات الموسيقية.\n- إخفاء الإعلانات وعروض الترقية وتفعيل بعض واجهات Premium المحلية.\n- حظر فنانين وأغانٍ وتصفية التتبع من الروابط وإحصاءات استماع محلية.\n- SponsorBlock للبودكاست وتخصيص ألوان التطبيق وأيقوناته السبعة.\n- دعم Pixie للتنزيلات وWireGuard أو Proxy إذا كانا مدمجين في النسخة.\n\nملاحظة: التصميم الجديد يتطلب iOS 26، والتصميم الأصلي مع الإضافات يدعم iOS 16.1 فما فوق. إصدار Spotify 9.2.6 محتمل التوافق لكنه غير مدعوم رسمياً في Retrine 1.0.2-beta.2؛ قد لا تعمل بعض الخصائص.",
+      "category": "ترفيه",
+      "recommended": false,
+      "toolVersion": "1.0.2",
+      "versions": [
+        {
+          "version": "9.2.6",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spotify-9.2.6-retrine-1.0.2-b2",
+          "date": "2026-12-14",
+          "size": 157810688
+        }
+      ],
+      "version": "9.2.6",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spotify-9.2.6-retrine-1.0.2-b2",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/spotify-9.2.6-retrine-1.0.2-b2",
+      "size": 157810688,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797264432257",
+      "name": "Discord Astral",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "bundleId": "com.hammerandchisel.discord",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797264432257.png",
+      "localizedDescription": "مميزات التطبيق:\n- تعديل Discord بواجهة أصلية عبر محرك Phoenix وإعدادات Astral داخل التطبيق.\n- دعم 94 إضافة رسمية وفق قائمة الإصدار، مع متجر إضافات وثيمات موقّع.\n- تخصيص الثيمات وأيقونات Liquid Glass وحزم الإيموجي.\n- حفظ سجل الرسائل المعدلة والمحذوفة وإدارة عرض المحادثات محلياً.\n- ترجمة الرسائل ومعاينتها قبل الإرسال والتراجع عن الإرسال خلال مهلة قصيرة.\n- إخفاء مؤشر الكتابة وتخصيص الردود وألوان الأسماء وحجم النص وفقاعات المحادثة.\n- عرض صور الأشخاص الذين يكتبون أو يتفاعلون ومؤشرات الأجهزة وحالة الاتصال.\n- تخصيص Rich Presence وربط نشاط الموسيقى ومعاينة روابط الأغاني.\n- تخصيص أوامر سريعة وإدارة الرسائل الطويلة وقائمة انتظار الإرسال.\n- إخفاء الأزرار وعروض Nitro غير المرغوبة وتخصيص واجهة الإعدادات.\n- حظر متقدم للمستخدمين والكلمات وتنظيف روابط التتبع وإخفاء المحادثات من معاينة مبدّل التطبيقات.\n- حفظ الصور والفيديوهات في ألبوم منفصل وإدارة مجموعات GIF وتبديل مزودها.\n- عرض الفيديو بصورة داخل صورة والتحكم بسرعة الرسائل الصوتية.\n- تنبيه عند الإشارات والرسائل الخاصة ودعم الإشعارات المحلية على iOS.\n- تأكيد الانضمام للمكالمات وقنوات الصوت وإدارة إعدادات إشعارات السيرفرات.\n- دعم إضافات Lua المعزولة وإنشاء إضافات وثيمات مخصصة عبر Addon Studio.\n\nملاحظة: Astral 0.15.1 إصدار تجريبي؛ المميزات تعتمد على الإضافات التي تفعّلها وقد تتأثر بتحديثات Discord.",
+      "category": "تواصل",
+      "recommended": false,
+      "toolVersion": "0.15.1",
+      "versions": [
+        {
+          "version": "359.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-359.0-tf-astral-0.15.1",
+          "date": "2026-12-14",
+          "size": 111883059
+        }
+      ],
+      "version": "359.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-359.0-tf-astral-0.15.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/discord-359.0-tf-astral-0.15.1",
+      "size": 111883059,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797264891427",
+      "name": "Bitchord",
+      "bundleIdentifier": "com.music.bitchord",
+      "bundleId": "com.music.bitchord",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797264891427.png",
+      "localizedDescription": "مشغل موسيقى مستقل ومفتوح المصدر مبني على YouTube Music.\n\nمميزات التطبيق:\n- البحث وتشغيل الموسيقى والألبومات وقوائم التشغيل والراديو.\n- دعم Hi-Res Lossless بصيغ FLAC وALAC وDolby Atmos من المصادر الإضافية المتوافقة.\n- اختيار صيغ AAC وOpus وجودة الصوت بحسب شبكة Wi-Fi أو بيانات الهاتف.\n- انتقال سلس بين الأغاني مع Crossfade من 0 إلى 12 ثانية وAutomix بأسلوب DJ.\n- تنزيل الأغاني مع الكلمات والبيانات وإدارة التخزين والمزامنة التلقائية للقوائم.\n- استيراد الملفات المحلية وتشغيل مكتبات SMB وWebDAV.\n- التشغيل بالخلفية ودعم CarPlay وDynamic Island وشاشة القفل ومركز التحكم.\n- كلمات متزامنة كلمة بكلمة مع ترجمة وتعديل التوقيت وبطاقات قابلة للمشاركة.\n- واجهة Liquid Glass وألوان ديناميكية وأغلفة متحركة وSpotify Canvas.\n- ويدجت للشاشة الرئيسية وشاشة القفل وإحصاءات Replay قابلة للمشاركة.\n- تسجيل الدخول بحساب Google والتبديل بين الحسابات والقنوات.\n- جلسات استماع جماعية Listen Together ومزامنة المكتبة والنسخ الاحتياطي عبر Google Drive.\n- دعم Discord Rich Presence وLast.fm وListenBrainz.\n- موازن صوت 7 نطاقات وتطبيع الصوت وتوسيع الستيريو والتحكم بالسرعة من 0.5x إلى 2x ومؤقت نوم.\n- ترتيب قائمة الانتظار والبحث داخل القوائم وتخصيص الأيقونات ودعم Siri والاختصارات.\n- دعم iPad وفحص التحديثات من داخل التطبيق.\n\nملاحظة: يتطلب iOS 17 فما فوق. جودة Lossless تتطلب مصادر إضافية متوافقة؛ بيانات الويدجت الحية تتطلب دعم App Groups. بعض خيارات جودة YouTube تتطلب اشتراك Premium.",
+      "category": "أدوات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.3.6",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bitchord-1.3.6",
+          "date": "2026-12-14",
+          "size": 54106521
+        }
+      ],
+      "version": "1.3.6",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bitchord-1.3.6",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/bitchord-1.3.6",
+      "size": 54106521,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797265329077",
+      "name": "Hitman Absolution",
+      "bundleIdentifier": "com.feralinteractive.hitmanabsolution-ios",
+      "bundleId": "com.feralinteractive.hitmanabsolution-ios",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/77/46/9a7746fb-395c-be75-2440-b844e2451f0e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "لعبة مدفوعة في المتجر الرسمي AppStore.\n\nملاحظة: تعمل على إصدارات iOS 18 فما فوق.",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.3.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/hitman-absolution_1.3.1",
+          "date": "2026-12-14",
+          "size": 1477967872
+        }
+      ],
+      "version": "1.3.1",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/hitman-absolution_1.3.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/hitman-absolution_1.3.1",
+      "size": 1477967872,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797265947985",
+      "name": "Blood Strike",
+      "bundleIdentifier": "com.netease.newspik",
+      "bundleId": "com.netease.newspik",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797265947985.png",
+      "localizedDescription": "مميزات اللعبة:\n- تصويب تلقائي (Aimbot).\n- تصويب صامت (Silent Aim).\n- كشف اللاعبين (ESP).\n- إلغاء انتشار الرصاص.\n- إلغاء ارتداد السلاح.\n\nملاحظة: قد يؤدي استخدام هذه المميزات إلى حظر حسابك، استخدمها على مسؤوليتك الخاصة.",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.003.173",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/blood-strike_1.003.173",
+          "date": "2026-12-14",
+          "size": 599680614
+        }
+      ],
+      "version": "1.003.173",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/blood-strike_1.003.173",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/blood-strike_1.003.173",
+      "size": 599680614,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797266004425",
+      "name": "SK Snapchat",
+      "bundleIdentifier": "com.toyopagroup.picaboo",
+      "bundleId": "com.toyopagroup.picaboo",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/95/83/42958330-fcfb-2d3d-1178-4da9914ed755/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "مميزات التطبيق:\n- تسجيل المكالمات الصوتية (بموافقة الطرف الآخر).\n- إزالة الإعلانات المزعجة.\n- حفظ الستوري والستريك.\n- الاحتفاظ بالرسائل المحذوفة.\n- مشاهدة الستوري والستريك بشكل سري.\n- تغيير الموقع الجغرافي.\n- إتاحة مميزات Snapchat+ بحسب وصف النسخة.\n\nملاحظة: لا تغيّر الـ Bundle ID ولا تثبّت نسخة مكررة بجانب سناب شات الأصلي؛ قد يؤدي ذلك إلى قفل الحساب لمدة 24 ساعة. استخدم النسخة على مسؤوليتك الخاصة.",
+      "category": "تواصل",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "13.68.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sksnapchat-13.68.1",
+          "date": "2026-12-14",
+          "size": 486014976
+        }
+      ],
+      "version": "13.68.1",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sksnapchat-13.68.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/sksnapchat-13.68.1",
+      "size": 486014976,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797266280604",
+      "name": "TikTok Fahad",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "bundleId": "com.zhiliaoapp.musically",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797266280604.png",
+      "localizedDescription": "مميزات التطبيق:\n- تحميل الفيديوهات بدون علامة مائية.\n- إزالة الإعلانات.\n- حفظ صور الملف الشخصي.\n- نسخ وصف الفيديوهات والروابط.\n- تشغيل الصوت في الفيديوهات المكتومة.\n- الانتقال التلقائي إلى الفيديو التالي.\n- عرض تاريخ نشر الفيديو.\n- زيادة الحد المسموح لأحرف التعليقات.\n- تخصيص واجهة التطبيق.\n- فتح الروابط مباشرة في Safari.",
+      "category": "تواصل",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "48.1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-v48.1.0",
+          "date": "2026-12-14",
+          "size": 1080976998
+        }
+      ],
+      "version": "48.1.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-v48.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tiktok-v48.1.0",
+      "size": 1080976998,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797266368854",
+      "name": "Car Shooting & Racing Game",
+      "bundleIdentifier": "ExtremeKillerChaseFree",
+      "bundleId": "ExtremeKillerChaseFree",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797266368854.png",
+      "localizedDescription": "مميزات اللعبة:\n- تفعيل الشراء الوهمي.\n- تسريع اللعبة.\n- إزالة الإعلانات.\n\nملاحظة: فعّل الهاك من المود منيو.",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "3.5.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/car-shooter-v3.5.1",
+          "date": "2026-12-14",
+          "size": 163787571
+        }
+      ],
+      "version": "3.5.1",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/car-shooter-v3.5.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/car-shooter-v3.5.1",
+      "size": 163787571,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797266478066",
+      "name": "Legendfall: 4v4 PvP Arena",
+      "bundleIdentifier": "com.legendfall.game",
+      "bundleId": "com.legendfall.game",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/72/51/c4725141-3388-3022-545c-e5219672c985/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "مميزات اللعبة:\n- عدم الموت.\n- مضاعفة الضرر.\n- زيادة سرعة الحركة.",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.11",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/legendfall-v1.0.11",
+          "date": "2026-12-14",
+          "size": 508769075
+        }
+      ],
+      "version": "1.0.11",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/legendfall-v1.0.11",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/legendfall-v1.0.11",
+      "size": 508769075,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797266735704",
+      "name": "Pirates On Target",
+      "bundleIdentifier": "org.nxnative.01006d401adbe000",
+      "bundleId": "org.nxnative.01006d401adbe000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797266735704.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pirates-on-target-v1.0.0",
+          "date": "2026-12-14",
+          "size": 544001228
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pirates-on-target-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pirates-on-target-v1.0.0",
+      "size": 544001228,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797266781289",
+      "name": "Pillars of Dust",
+      "bundleIdentifier": "org.nxnative.010058c016092000",
+      "bundleId": "org.nxnative.010058c016092000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797266781289.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pillars-of-dust-v1.0.0",
+          "date": "2026-12-14",
+          "size": 274517196
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pillars-of-dust-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pillars-of-dust-v1.0.0",
+      "size": 274517196,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797266843445",
+      "name": "Mecha Fire",
+      "bundleIdentifier": "leyi.martianwarfront",
+      "bundleId": "leyi.martianwarfront",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/e8/81/1ce88142-ce38-975a-6677-15866de59a4c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "localizedDescription": "مميزات اللعبة:\n- الفوز المضمون في الحملة.\n- إلغاء وقت انتظار المهارات.\n- ضرر عالٍ.",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "2.0.3",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mecha-fire-v2.0.3",
+          "date": "2026-12-14",
+          "size": 810234675
+        }
+      ],
+      "version": "2.0.3",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mecha-fire-v2.0.3",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mecha-fire-v2.0.3",
+      "size": 810234675,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797267300217",
+      "name": "Idle Lumber Empire - Wood Game",
+      "bundleIdentifier": "com.lumber.inc",
+      "bundleId": "com.lumber.inc",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797267300217.png",
+      "localizedDescription": "مميزات اللعبة:\n- تجميد العملات.\n- إزالة الإعلانات.",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.13.4",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/lumber-inc-v1.13.4",
+          "date": "2026-12-14",
+          "size": 461583155
+        }
+      ],
+      "version": "1.13.4",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/lumber-inc-v1.13.4",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/lumber-inc-v1.13.4",
+      "size": 461583155,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797267321824",
+      "name": "Rocket Rally - Pocket Racing",
+      "bundleIdentifier": "com.rocketjump.racecars",
+      "bundleId": "com.rocketjump.racecars",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797267321824.png",
+      "localizedDescription": "مميزات اللعبة:\n- عدم الموت أو تحطم السيارة عند الاصطدام.\n- تعزيز غير محدود (Infinite Boost).\n- التحكم بسرعة السيارة من 100% إلى 300%.\n- القيادة فوق سطح الماء دون الغرق.\n- إلغاء العودة التلقائية إلى المسار.\n- تجميد مؤقت السباق.\n- التحكم بسرعة المنافسين من 0% إلى 100%.\n- إضافة العملات بجميع أنواعها.\n- تجميد استهلاك الوقود.\n- إضافة الوقود لجميع السيارات.",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.7",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/rocket-rally-v1.0.7",
+          "date": "2026-12-14",
+          "size": 441660211
+        }
+      ],
+      "version": "1.0.7",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/rocket-rally-v1.0.7",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/rocket-rally-v1.0.7",
+      "size": 441660211,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797267341943",
+      "name": "Secret Puzzle Society",
+      "bundleIdentifier": "com.arizonags.puzzlesocietyalpha",
+      "bundleId": "com.arizonags.puzzlesocietyalpha",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797267341943.png",
+      "localizedDescription": "مميزات اللعبة:\n- عملات غير محدودة عند الكسب أو الإنفاق.\n- أدلة غير محدودة عند الكسب أو الإنفاق.\n- أرواح غير محدودة عند الكسب أو الإنفاق.\n- الفوز التلقائي عند استخدام حركة.",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.38.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/puzzle-society-v1.38.0",
+          "date": "2026-12-14",
+          "size": 504889344
+        }
+      ],
+      "version": "1.38.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/puzzle-society-v1.38.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/puzzle-society-v1.38.0",
+      "size": 504889344,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797267440282",
+      "name": "BREAK ZERO: Seoul Mage Defense",
+      "bundleIdentifier": "com.noah.breakzero",
+      "bundleId": "com.noah.breakzero",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797267440282.png",
+      "localizedDescription": "مميزات اللعبة:\n- إزالة الإعلانات.\n- مضاعفة الضرر.\n- حصانة كاملة.\n- القضاء على الأعداء بضربة واحدة.\n- ذهب غير محدود.\n- استرداد الذهب عند الإنفاق.\n- متجر مجاني أثناء اللعب.\n- مكافآت عند الإنفاق أثناء جولات اللعب.",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/break-zero-v0.1.0",
+          "date": "2026-12-14",
+          "size": 242325913
+        }
+      ],
+      "version": "0.1.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/break-zero-v0.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/break-zero-v0.1.0",
+      "size": 242325913,
+      "addedAt": "2026-12-14",
+      "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797267529142",
+      "name": "Counter Delta 2: Eastern Crisis",
+      "bundleIdentifier": "org.nxnative.01003e601c35e000",
+      "bundleId": "org.nxnative.01003e601c35e000",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797267529142.png",
+      "localizedDescription": "لعبة نينتندو سويتش حصرية.\n\n- تتطلب آيفون 16 فما فوق.\n- تتطلب إصدار ios26 فما فوق.\n- قد تحتوي تحميل داخلي.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/counter-delta-2-eastern-crisis-1.0.0-ikiraplus",
+          "date": "2026-12-14",
+          "size": 3273863987
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-14",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/counter-delta-2-eastern-crisis-1.0.0-ikiraplus",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/counter-delta-2-eastern-crisis-1.0.0-ikiraplus",
+      "size": 3273863987,
       "addedAt": "2026-12-14",
       "updatedAt": "2026-12-14"
     }
