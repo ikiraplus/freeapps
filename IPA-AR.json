@@ -62920,6 +62920,578 @@
       "size": 3273863987,
       "addedAt": "2026-12-14",
       "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "app-1797327899470",
+      "name": "Resident Evil 3 - Nemesis",
+      "bundleIdentifier": "com.ikiraplus-ps1.residentevil3nemesis",
+      "bundleId": "com.ikiraplus-ps1.residentevil3nemesis",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Resident%20Evil%203%20-%20Nemesis%20(USA).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-3-nemesis_1.0.0",
+          "date": "2026-12-15",
+          "size": 452670259
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/resident-evil-3-nemesis_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/resident-evil-3-nemesis_1.0.0",
+      "size": 452670259,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797327944211",
+      "name": "Batman Forever - The Arcade Game",
+      "bundleIdentifier": "com.ikiraplus-ps1.batmanforeverthearcadegame",
+      "bundleId": "com.ikiraplus-ps1.batmanforeverthearcadegame",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Batman%20Forever%20-%20The%20Arcade%20Game%20(Europe).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/batman-forever-the-arcade-game_1.0.0",
+          "date": "2026-12-15",
+          "size": 48863641
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/batman-forever-the-arcade-game_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/batman-forever-the-arcade-game_1.0.0",
+      "size": 48863641,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797327983741",
+      "name": "Saban's Power Rangers - Time Force",
+      "bundleIdentifier": "com.ikiraplus-ps1.powerrangerstimeforce",
+      "bundleId": "com.ikiraplus-ps1.powerrangerstimeforce",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLUS-01351.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/power-rangers-time-force_1.0.0",
+          "date": "2026-12-15",
+          "size": 119118233
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/power-rangers-time-force_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/power-rangers-time-force_1.0.0",
+      "size": 119118233,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328022568",
+      "name": "Twisted Metal",
+      "bundleIdentifier": "com.ikiraplus-ps1.twistedmetal",
+      "bundleId": "com.ikiraplus-ps1.twistedmetal",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SCES-00061.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twisted-metal_1.0.0",
+          "date": "2026-12-15",
+          "size": 257110835
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twisted-metal_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/twisted-metal_1.0.0",
+      "size": 257110835,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328054948",
+      "name": "Super Shot Soccer",
+      "bundleIdentifier": "com.ikiraplus-ps1.supershotsoccer",
+      "bundleId": "com.ikiraplus-ps1.supershotsoccer",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Super%20Shot%20Soccer%20(USA).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/super-shot-soccer_1.0.0",
+          "date": "2026-12-15",
+          "size": 300941312
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/super-shot-soccer_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/super-shot-soccer_1.0.0",
+      "size": 300941312,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328122635",
+      "name": "Dragon Ball Z - Ultimate Battle 22",
+      "bundleIdentifier": "com.ikiraplus-ps1.dragonballzultimatebattle22",
+      "bundleId": "com.ikiraplus-ps1.dragonballzultimatebattle22",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Dragon%20Ball%20Z%20-%20Ultimate%20Battle%2022%20(France).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dragon-ball-z-ultimate-battle_1.0.0",
+          "date": "2026-12-15",
+          "size": 220515532
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dragon-ball-z-ultimate-battle_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/dragon-ball-z-ultimate-battle_1.0.0",
+      "size": 220515532,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328159626",
+      "name": "Mortal Kombat - Special Forces",
+      "bundleIdentifier": "com.ikiraplus-ps1.mortalkombatspecialforces",
+      "bundleId": "com.ikiraplus-ps1.mortalkombatspecialforces",
+      "iconURL": "https://psxdatacenter.com/images/covers/U/M/SLUS-00824.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-special-forces_1.0.0",
+          "date": "2026-12-15",
+          "size": 182766796
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-special-forces_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-special-forces_1.0.0",
+      "size": 182766796,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328200189",
+      "name": "Batman - Gotham City Racer",
+      "bundleIdentifier": "com.ikiraplus-ps1.batmangothamcityracer",
+      "bundleId": "com.ikiraplus-ps1.batmangothamcityracer",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLUS-01141.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/batman-gotham-city-racer_1.0.0",
+          "date": "2026-12-15",
+          "size": 412404940
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/batman-gotham-city-racer_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/batman-gotham-city-racer_1.0.0",
+      "size": 412404940,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328246501",
+      "name": "Mortal Kombat Trilogy",
+      "bundleIdentifier": "com.ikiraplus-ps1.mortalkombattrilogy",
+      "bundleId": "com.ikiraplus-ps1.mortalkombattrilogy",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Mortal%20Kombat%20Trilogy%20(Japan).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-trilogy_1.0.0",
+          "date": "2026-12-15",
+          "size": 489055846
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-trilogy_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mortal-kombat-trilogy_1.0.0",
+      "size": 489055846,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328279416",
+      "name": "Delta Force Urban Warfare",
+      "bundleIdentifier": "com.ikiraplus-ps1.deltaforceurbanwarfare",
+      "bundleId": "com.ikiraplus-ps1.deltaforceurbanwarfare",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Delta%20Force%20Urban%20Warfare%20(USA)%20(En%2CFr%2CEs).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/delta-force-urban-warfare_1.0.0",
+          "date": "2026-12-15",
+          "size": 130128281
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/delta-force-urban-warfare_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/delta-force-urban-warfare_1.0.0",
+      "size": 130128281,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328336766",
+      "name": "Adidas Power Soccer",
+      "bundleIdentifier": "com.ikiraplus-ps1.adidaspowersoccer98",
+      "bundleId": "com.ikiraplus-ps1.adidaspowersoccer98",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Adidas%20Power%20Soccer%2098%20(USA).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/adidas-power-soccer_1.0.0",
+          "date": "2026-12-15",
+          "size": 519674265
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/adidas-power-soccer_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/adidas-power-soccer_1.0.0",
+      "size": 519674265,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328382186",
+      "name": "Time Crisis",
+      "bundleIdentifier": "com.ikiraplus-ps1.timecrisis",
+      "bundleId": "com.ikiraplus-ps1.timecrisis",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Time%20Crisis%20(Japan).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/time-crisis_1.0.0",
+          "date": "2026-12-15",
+          "size": 56832819
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/time-crisis_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/time-crisis_1.0.0",
+      "size": 56832819,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328492412",
+      "name": "Batman And Robin",
+      "bundleIdentifier": "com.ikiraplus-ps1.batmanrobin",
+      "bundleId": "com.ikiraplus-ps1.batmanrobin",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Batman%20_%20Robin%20(Italy).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/batman-and-robin_1.0.0",
+          "date": "2026-12-15",
+          "size": 394998579
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/batman-and-robin_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/batman-and-robin_1.0.0",
+      "size": 394998579,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328576429",
+      "name": "The Lion King - Simba's Mighty Adventure",
+      "bundleIdentifier": "com.ikiraplus-ps1.disneysthelionkingiisimbasmightyadventure",
+      "bundleId": "com.ikiraplus-ps1.disneysthelionkingiisimbasmightyadventure",
+      "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLUS/012/SLUS-01282.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/disneys-the-lion-king-ii-simbas-mighty-adventure_1.0.0",
+          "date": "2026-12-15",
+          "size": 499017318
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/disneys-the-lion-king-ii-simbas-mighty-adventure_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/disneys-the-lion-king-ii-simbas-mighty-adventure_1.0.0",
+      "size": 499017318,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328606894",
+      "name": "Tomb Raider III - Adventures of Lara Croft",
+      "bundleIdentifier": "com.ikiraplus-ps1.tombraider3adventuresoflaracroft",
+      "bundleId": "com.ikiraplus-ps1.tombraider3adventuresoflaracroft",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Tomb%20Raider%20III%20-%20Adventures%20of%20Lara%20Croft%20(USA)%20(Rev%201).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-3-adventures-of-lara-croft_1.0.0",
+          "date": "2026-12-15",
+          "size": 409573785
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-3-adventures-of-lara-croft_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tomb-raider-3-adventures-of-lara-croft_1.0.0",
+      "size": 409573785,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328655830",
+      "name": "Street Fighter Collection",
+      "bundleIdentifier": "com.ikiraplus-ps1.streetfightercollectiondisc1",
+      "bundleId": "com.ikiraplus-ps1.streetfightercollectiondisc1",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLES-10998.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/street-fighter-collection-disc_1.0.0",
+          "date": "2026-12-15",
+          "size": 600624332
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/street-fighter-collection-disc_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/street-fighter-collection-disc_1.0.0",
+      "size": 600624332,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328696888",
+      "name": "Vigilante 8",
+      "bundleIdentifier": "com.ikiraplus-ps1.vigilante82ndoffense",
+      "bundleId": "com.ikiraplus-ps1.vigilante82ndoffense",
+      "iconURL": "https://raw.githubusercontent.com/jamescook/psx-artwork/main/covers/SLPS/017/SLPS-01703.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "8.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/vigilante-8.2nd-offense_1.0.0",
+          "date": "2026-12-15",
+          "size": 626104729
+        }
+      ],
+      "version": "8.2",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/vigilante-8.2nd-offense_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/vigilante-8.2nd-offense_1.0.0",
+      "size": 626104729,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328745983",
+      "name": "Street Fighter EX2 Plus",
+      "bundleIdentifier": "com.ikiraplus-ps1.streetfighterex2plus",
+      "bundleId": "com.ikiraplus-ps1.streetfighterex2plus",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Street%20Fighter%20EX2%20Plus%20(Japan).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/street-fighter-ex2-plus_1.0.0",
+          "date": "2026-12-15",
+          "size": 226702131
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/street-fighter-ex2-plus_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/street-fighter-ex2-plus_1.0.0",
+      "size": 226702131,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328795048",
+      "name": "Medal Of Honor Underground",
+      "bundleIdentifier": "com.ikiraplus-ps1.medalofhonorunderground",
+      "bundleId": "com.ikiraplus-ps1.medalofhonorunderground",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Medal%20of%20Honor%20-%20Underground%20(USA).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/medal-of-honor-underground_1.0.0",
+          "date": "2026-12-15",
+          "size": 571054489
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/medal-of-honor-underground_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/medal-of-honor-underground_1.0.0",
+      "size": 571054489,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328843819",
+      "name": "SpiderMan 2 - Enter Electro",
+      "bundleIdentifier": "com.ikiraplus-ps1.spiderman2enterelectro",
+      "bundleId": "com.ikiraplus-ps1.spiderman2enterelectro",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Spider-Man%202%20-%20Enter%20-%20Electro%20(USA).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spider-man-2-enter-electro_1.0.0",
+          "date": "2026-12-15",
+          "size": 384303104
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spider-man-2-enter-electro_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/spider-man-2-enter-electro_1.0.0",
+      "size": 384303104,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328880614",
+      "name": "Diablo",
+      "bundleIdentifier": "com.ikiraplus-ps1.diablo",
+      "bundleId": "com.ikiraplus-ps1.diablo",
+      "iconURL": "https://raw.githubusercontent.com/xlenore/psx-covers/main/covers/default/SLPS-01416.jpg",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/diablo_1.0.0",
+          "date": "2026-12-15",
+          "size": 455396556
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/diablo_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/diablo_1.0.0",
+      "size": 455396556,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797328938288",
+      "name": "The Mummy",
+      "bundleIdentifier": "com.ikiraplus-ps1.themummy",
+      "bundleId": "com.ikiraplus-ps1.themummy",
+      "iconURL": "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Boxarts/Mummy%2C%20The%20(USA).png",
+      "localizedDescription": "لعبة بلايستيشن 1 مدمجة مع المحاكي.\n\nمميزات اللعبة :\n- تعمل بدون إنترنت ولا تحتاج JIT.\n- تدعم خاصية ربط يد التحكم Joystick.\n-  تدعم خاصية حفظ التقدم والرجوع إليه.\n- تدعم خاصية الـ Cheat او قائمة الغش الجاهزة والمدمجة داخل اللعبة.\n- تعمل على إصدارات ios17 فما فوق.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "ألعاب",
+      "_kiraSecondaryCategory": "ألعاب محاكيات",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/the-mummy_1.0.0",
+          "date": "2026-12-15",
+          "size": 317613670
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/the-mummy_1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/the-mummy_1.0.0",
+      "size": 317613670,
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
     }
   ]
 }
