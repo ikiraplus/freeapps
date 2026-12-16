@@ -64247,6 +64247,31 @@
       "size": 299263590,
       "addedAt": "2026-12-15",
       "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797430155510",
+      "name": "Bully Hack",
+      "bundleIdentifier": "com.rockstargames.bully",
+      "bundleId": "com.rockstargames.bully",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/5b/0e/755b0edd-6c98-b54e-8dc3-bd1faf8cc4e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "Game features:\n- Increase funds.\n- Restore health and immunity from damage.\n- Fully replenish ammunition and get unlimited ammo.\n- Eliminate enemies with one hit.\n- Unlimited running.\n- Disable the violations and pursuit system.\n- All weapons unlocked and prank tools.\n- Unlock all outfits Combat moves and grappling moves.\n- Get a bicycle.\n- Control the outcome of missions (success or failure).\n- Go directly To tasks, lessons, areas, and mini-games.\n- Control time, weather, and seasons.\n- Show and hide the frame counter (FPS).\n\nNote: Direct navigation may result in the loss of current progress.",
+      "category": "Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.03.6",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bully-hack-1.03.6",
+          "date": "2026-12-16",
+          "size": 1865311846
+        }
+      ],
+      "version": "1.03.6",
+      "versionDate": "2026-12-16",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bully-hack-1.03.6",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/bully-hack-1.03.6",
+      "size": 1865311846,
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
     }
   ],
   "translationFormatVersion": 5,
