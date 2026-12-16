@@ -64272,6 +64272,162 @@
       "size": 1865311846,
       "addedAt": "2026-12-16",
       "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "app-1797446016208",
+      "name": "Angry Birds Star Wars",
+      "bundleIdentifier": "com.ikiraplus-3ds.AngryBirdsStarWars",
+      "bundleId": "com.ikiraplus-3ds.AngryBirdsStarWars",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797446016208.png",
+      "localizedDescription": "The Nintendo 3DS game is integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports the feature of saving progress and returning to it.\n- Supports the feature of displaying and controlling two screens or displaying a combined screen.\n- Works on iOS 17 and later versions.\n- It is recommended to play on a iPhone 13 or newer device.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/angry-birds-star-wars-1.0.0",
+          "date": "2026-12-16",
+          "size": 146171494
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-16",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/angry-birds-star-wars-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/angry-birds-star-wars-1.0.0",
+      "size": 146171494,
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "app-1797446069040",
+      "name": "New Super Mario Bros 2",
+      "bundleIdentifier": "com.ikiraplus-3ds.NewSuperMarioBros2",
+      "bundleId": "com.ikiraplus-3ds.NewSuperMarioBros2",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797446069040.png",
+      "localizedDescription": "The Nintendo 3DS game is integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports the feature of saving progress and returning to it.\n- Supports the feature of displaying and controlling two screens or displaying a combined screen.\n- Works on iOS 17 and later versions.\n- It is recommended to play on a iPhone 13 or higher device.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/new-super-mario-bros-2-v1.0.0",
+          "date": "2026-12-16",
+          "size": 301465600
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-16",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/new-super-mario-bros-2-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/new-super-mario-bros-2-v1.0.0",
+      "size": 301465600,
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "app-1797446131471",
+      "name": "The Legend of Zelda Ocarina of Time 3D",
+      "bundleIdentifier": "com.ikiraplus-3ds.ZeldaOcarinaOfTime3D",
+      "bundleId": "com.ikiraplus-3ds.ZeldaOcarinaOfTime3D",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797446131471.png",
+      "localizedDescription": "The Nintendo 3DS game is integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports the feature of saving progress and returning to it.\n- Supports the feature of displaying and controlling two screens or displaying a combined screen.\n- Works on iOS 17 and later versions.\n- It is recommended to play on a iPhone 13 or higher device.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/the-legend-of-zelda-ocarina-of-time-3d-1.0.0",
+          "date": "2026-12-16",
+          "size": 332608307
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-16",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/the-legend-of-zelda-ocarina-of-time-3d-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/the-legend-of-zelda-ocarina-of-time-3d-1.0.0",
+      "size": 332608307,
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "app-1797446266547",
+      "name": "Pro Evolution Soccer 2013 3D",
+      "bundleIdentifier": "com.ikiraplus-3ds.ProEvolutionSoccer20133D",
+      "bundleId": "com.ikiraplus-3ds.ProEvolutionSoccer20133D",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797446266547.png",
+      "localizedDescription": "The Nintendo 3DS game is integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports the feature of saving progress and returning to it.\n- Supports the feature of displaying and controlling two screens or displaying a combined screen.\n- Works on iOS 17 and later versions.\n- It is recommended to play on a iPhone 13 or higher device.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-2013.3d-1.0.0",
+          "date": "2026-12-16",
+          "size": 925787750
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-16",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-2013.3d-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-2013.3d-1.0.0",
+      "size": 925787750,
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "app-1797446310709",
+      "name": "Sonic Generations",
+      "bundleIdentifier": "com.ikiraplus-3ds.SonicGenerations",
+      "bundleId": "com.ikiraplus-3ds.SonicGenerations",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797446310709.png",
+      "localizedDescription": "The Nintendo 3DS game is integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports the feature of saving progress and returning to it.\n- Supports the feature of displaying and controlling two screens or displaying a combined screen.\n- Works on iOS 17 and later versions.\n- It is recommended to play on a iPhone 13 or higher device.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sonic-generations-1.0.0",
+          "date": "2026-12-16",
+          "size": 660602880
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-16",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sonic-generations-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/sonic-generations-1.0.0",
+      "size": 660602880,
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "app-1797446352174",
+      "name": "Super Street Fighter IV 3D Edition",
+      "bundleIdentifier": "com.ikiraplus-3ds.SuperStreetFighterIV3DEdition",
+      "bundleId": "com.ikiraplus-3ds.SuperStreetFighterIV3DEdition",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797446352174.png",
+      "localizedDescription": "The Nintendo 3DS game is integrated with the emulator.\n\nGame features:\n- It works without an internet connection and does not require JIT.\n- Supports the feature of saving progress and returning to it.\n- Supports the feature of displaying and controlling two screens or displaying a combined screen.\n- Works on iOS 17 and later versions.\n- It is recommended to play on a iPhone 13 or higher device.\n\nتم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/super-street-fighter-iv-3d-edition-1.0.0",
+          "date": "2026-12-16",
+          "size": 1659686092
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-16",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/super-street-fighter-iv-3d-edition-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/super-street-fighter-iv-3d-edition-1.0.0",
+      "size": 1659686092,
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
     }
   ],
   "translationFormatVersion": 5,
