@@ -64246,6 +64246,31 @@
       "size": 299263590,
       "addedAt": "2026-12-15",
       "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "app-1797430155510",
+      "name": "Bully Hack",
+      "bundleIdentifier": "com.rockstargames.bully",
+      "bundleId": "com.rockstargames.bully",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/5b/0e/755b0edd-6c98-b54e-8dc3-bd1faf8cc4e0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "مميزات اللعبة:\n- زيادة الأموال.\n- استعادة الصحة والحصانة من الضرر.\n- تعبئة الذخيرة بالكامل وذخيرة غير محدودة.\n- القضاء على الخصوم بضربة واحدة.\n- ركض غير محدود.\n- تعطيل نظام المخالفات والملاحقة.\n- فتح جميع الأسلحة وأدوات المقالب.\n- فتح جميع الملابس والحركات القتالية وحركات الإمساك.\n- الحصول على دراجة هوائية.\n- التحكم بنتيجة المهام (النجاح أو الفشل).\n- الانتقال مباشرة إلى المهام والدروس والمناطق والألعاب المصغرة.\n- التحكم بالوقت والطقس وفصول السنة.\n- إظهار وإخفاء عداد الإطارات (FPS).\n\nملاحظة/ الانتقال المباشر قد يؤدي إلى فقدان التقدم الحالي.",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.03.6",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bully-hack-1.03.6",
+          "date": "2026-12-16",
+          "size": 1865311846
+        }
+      ],
+      "version": "1.03.6",
+      "versionDate": "2026-12-16",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/bully-hack-1.03.6",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/bully-hack-1.03.6",
+      "size": 1865311846,
+      "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-16"
     }
   ]
 }
