@@ -64286,15 +64286,15 @@
       "versions": [
         {
           "version": "1.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/angry-birds-star-wars-1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/angry-birds-star-wars-1.0.0-1",
           "date": "2026-12-16",
           "size": 146171494
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-12-16",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/angry-birds-star-wars-1.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/angry-birds-star-wars-1.0.0",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/angry-birds-star-wars-1.0.0-1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/angry-birds-star-wars-1.0.0-1",
       "size": 146171494,
       "addedAt": "2026-12-16",
       "updatedAt": "2026-12-16"
@@ -64312,15 +64312,15 @@
       "versions": [
         {
           "version": "1.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/new-super-mario-bros-2-v1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/new-super-mario-bros-2-v1.0.0-1",
           "date": "2026-12-16",
           "size": 301465600
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-12-16",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/new-super-mario-bros-2-v1.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/new-super-mario-bros-2-v1.0.0",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/new-super-mario-bros-2-v1.0.0-1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/new-super-mario-bros-2-v1.0.0-1",
       "size": 301465600,
       "addedAt": "2026-12-16",
       "updatedAt": "2026-12-16"
@@ -64338,15 +64338,15 @@
       "versions": [
         {
           "version": "1.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/the-legend-of-zelda-ocarina-of-time-3d-1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/the-legend-of-zelda-ocarina-of-time-3d-1.0.0-1",
           "date": "2026-12-16",
           "size": 332608307
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-12-16",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/the-legend-of-zelda-ocarina-of-time-3d-1.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/the-legend-of-zelda-ocarina-of-time-3d-1.0.0",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/the-legend-of-zelda-ocarina-of-time-3d-1.0.0-1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/the-legend-of-zelda-ocarina-of-time-3d-1.0.0-1",
       "size": 332608307,
       "addedAt": "2026-12-16",
       "updatedAt": "2026-12-16"
@@ -64363,19 +64363,19 @@
       "recommended": false,
       "versions": [
         {
-          "version": "1.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-2013.3d-1.0.0",
-          "date": "2026-12-16",
+          "version": "2013.3",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-2013.3d-1.0.0-1",
+          "date": "2026-12-17",
           "size": 925787750
         }
       ],
-      "version": "1.0.0",
-      "versionDate": "2026-12-16",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-2013.3d-1.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-2013.3d-1.0.0",
+      "version": "2013.3",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-2013.3d-1.0.0-1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pro-evolution-soccer-2013.3d-1.0.0-1",
       "size": 925787750,
       "addedAt": "2026-12-16",
-      "updatedAt": "2026-12-16"
+      "updatedAt": "2026-12-17"
     },
     {
       "id": "app-1797446310709",
@@ -64390,15 +64390,15 @@
       "versions": [
         {
           "version": "1.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sonic-generations-1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sonic-generations-1.0.0-1",
           "date": "2026-12-16",
           "size": 660602880
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-12-16",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sonic-generations-1.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/sonic-generations-1.0.0",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sonic-generations-1.0.0-1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/sonic-generations-1.0.0-1",
       "size": 660602880,
       "addedAt": "2026-12-16",
       "updatedAt": "2026-12-16"
@@ -64416,18 +64416,902 @@
       "versions": [
         {
           "version": "1.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/super-street-fighter-iv-3d-edition-1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/super-street-fighter-iv-3d-edition-1.0.0-1",
           "date": "2026-12-16",
           "size": 1659686092
         }
       ],
       "version": "1.0.0",
       "versionDate": "2026-12-16",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/super-street-fighter-iv-3d-edition-1.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/super-street-fighter-iv-3d-edition-1.0.0",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/super-street-fighter-iv-3d-edition-1.0.0-1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/super-street-fighter-iv-3d-edition-1.0.0-1",
       "size": 1659686092,
       "addedAt": "2026-12-16",
       "updatedAt": "2026-12-16"
+    },
+    {
+      "id": "app-1797501490133",
+      "name": "Pokemon X",
+      "bundleIdentifier": "com.ikiraplus-3ds.PokemonX",
+      "bundleId": "com.ikiraplus-3ds.PokemonX",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501490133.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-x-1.0.0",
+          "date": "2026-12-17",
+          "size": 1425643929
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-x-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pokemon-x-1.0.0",
+      "size": 1425643929,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501517424",
+      "name": "Pokemon Omega Ruby",
+      "bundleIdentifier": "com.ikiraplus-3ds.PokemonOmegaRuby",
+      "bundleId": "com.ikiraplus-3ds.PokemonOmegaRuby",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501517424.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-omega-ruby-1.0.0",
+          "date": "2026-12-17",
+          "size": 1672059289
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-omega-ruby-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pokemon-omega-ruby-1.0.0",
+      "size": 1672059289,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501543062",
+      "name": "Mario Kart 7",
+      "bundleIdentifier": "com.ikiraplus-3ds.MarioKart7",
+      "bundleId": "com.ikiraplus-3ds.MarioKart7",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501543062.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mario-kart-7-v1.0.0",
+          "date": "2026-12-17",
+          "size": 666265190
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mario-kart-7-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mario-kart-7-v1.0.0",
+      "size": 666265190,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501584548",
+      "name": "Dragon Ball Fusions",
+      "bundleIdentifier": "com.ikiraplus-3ds.DragonBallFusions",
+      "bundleId": "com.ikiraplus-3ds.DragonBallFusions",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501584548.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dragon-ball-fusions-1.0.0",
+          "date": "2026-12-17",
+          "size": 578499379
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dragon-ball-fusions-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/dragon-ball-fusions-1.0.0",
+      "size": 578499379,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501629198",
+      "name": "Mario Luigi Paper Jam",
+      "bundleIdentifier": "com.ikiraplus-3ds.MarioLuigiPaperJam",
+      "bundleId": "com.ikiraplus-3ds.MarioLuigiPaperJam",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501629198.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mario-luigi-paper-jam-1.0.0",
+          "date": "2026-12-17",
+          "size": 428762726
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mario-luigi-paper-jam-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mario-luigi-paper-jam-1.0.0",
+      "size": 428762726,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501656897",
+      "name": "Monster Hunter 3 Ultimate",
+      "bundleIdentifier": "com.ikiraplus-3ds.MonsterHunter3Ultimate",
+      "bundleId": "com.ikiraplus-3ds.MonsterHunter3Ultimate",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501656897.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/monster-hunter-3-ultimate-1.0.0",
+          "date": "2026-12-17",
+          "size": 1696700825
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/monster-hunter-3-ultimate-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/monster-hunter-3-ultimate-1.0.0",
+      "size": 1696700825,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501686015",
+      "name": "Pokemon Rumble World",
+      "bundleIdentifier": "com.ikiraplus-3ds.PokemonRumbleWorld",
+      "bundleId": "com.ikiraplus-3ds.PokemonRumbleWorld",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501686015.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-rumble-world-1.0.0",
+          "date": "2026-12-17",
+          "size": 156866969
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-rumble-world-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pokemon-rumble-world-1.0.0",
+      "size": 156866969,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501725561",
+      "name": "Driver Renegade",
+      "bundleIdentifier": "com.ikiraplus-3ds.DriverRenegade",
+      "bundleId": "com.ikiraplus-3ds.DriverRenegade",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501725561.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/driver-renegade-1.0.0",
+          "date": "2026-12-17",
+          "size": 428343296
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/driver-renegade-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/driver-renegade-1.0.0",
+      "size": 428343296,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501763973",
+      "name": "Kid Icarus Uprising",
+      "bundleIdentifier": "com.ikiraplus-3ds.KidIcarusUprising",
+      "bundleId": "com.ikiraplus-3ds.KidIcarusUprising",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501763973.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/kid-icarus-uprising-1.0.0",
+          "date": "2026-12-17",
+          "size": 1594988953
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/kid-icarus-uprising-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/kid-icarus-uprising-1.0.0",
+      "size": 1594988953,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501796519",
+      "name": "Spongebob SquigglePants",
+      "bundleIdentifier": "com.ikiraplus-3ds.SpongeBobSquigglePants",
+      "bundleId": "com.ikiraplus-3ds.SpongeBobSquigglePants",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501796519.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spongebob-squigglepants-1.0.0",
+          "date": "2026-12-17",
+          "size": 179725926
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spongebob-squigglepants-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/spongebob-squigglepants-1.0.0",
+      "size": 179725926,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501822789",
+      "name": "Disney Infinity",
+      "bundleIdentifier": "com.ikiraplus-3ds.DisneyInfinity",
+      "bundleId": "com.ikiraplus-3ds.DisneyInfinity",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501822789.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/disney-infinity-1.0.0",
+          "date": "2026-12-17",
+          "size": 519883980
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/disney-infinity-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/disney-infinity-1.0.0",
+      "size": 519883980,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501857817",
+      "name": "Pac Man Party 3D",
+      "bundleIdentifier": "com.ikiraplus-3ds.PacManParty3D",
+      "bundleId": "com.ikiraplus-3ds.PacManParty3D",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501857817.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pac-man-party-3d-1.0.0",
+          "date": "2026-12-17",
+          "size": 184025088
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pac-man-party-3d-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pac-man-party-3d-1.0.0",
+      "size": 184025088,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501881786",
+      "name": "Pokemon Y",
+      "bundleIdentifier": "com.ikiraplus-3ds.PokemonY",
+      "bundleId": "com.ikiraplus-3ds.PokemonY",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501881786.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-y-1.0.0",
+          "date": "2026-12-17",
+          "size": 1425643929
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-y-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pokemon-y-1.0.0",
+      "size": 1425643929,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501913634",
+      "name": "One Piece Unlimited World Red",
+      "bundleIdentifier": "com.ikiraplus-3ds.OnePieceUnlimitedWorldRed",
+      "bundleId": "com.ikiraplus-3ds.OnePieceUnlimitedWorldRed",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501913634.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/one-piece-unlimited-world-red-1.0.0",
+          "date": "2026-12-17",
+          "size": 1608620441
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/one-piece-unlimited-world-red-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/one-piece-unlimited-world-red-1.0.0",
+      "size": 1608620441,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797501940106",
+      "name": "Sonic All Stars Racing Transformed",
+      "bundleIdentifier": "com.ikiraplus-3ds.SonicAllStarsRacingTransformed",
+      "bundleId": "com.ikiraplus-3ds.SonicAllStarsRacingTransformed",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797501940106.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sonic-all-stars-racing-transformed-1.0.0",
+          "date": "2026-12-17",
+          "size": 620232704
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sonic-all-stars-racing-transformed-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/sonic-all-stars-racing-transformed-1.0.0",
+      "size": 620232704,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797502014357",
+      "name": "Paper Mario Sticker Star",
+      "bundleIdentifier": "com.ikiraplus-3ds.PaperMarioStickerStar",
+      "bundleId": "com.ikiraplus-3ds.PaperMarioStickerStar",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797502014357.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/paper-mario-sticker-star-1.0.0",
+          "date": "2026-12-17",
+          "size": 522715136
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/paper-mario-sticker-star-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/paper-mario-sticker-star-1.0.0",
+      "size": 522715136,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797502040092",
+      "name": "Mario Tennis Open",
+      "bundleIdentifier": "com.ikiraplus-3ds.MarioTennisOpen",
+      "bundleId": "com.ikiraplus-3ds.MarioTennisOpen",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797502040092.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mario-tennis-open-1.0.0",
+          "date": "2026-12-17",
+          "size": 126667980
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mario-tennis-open-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mario-tennis-open-1.0.0",
+      "size": 126667980,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797502073083",
+      "name": "Lego City Undercover The Chase Begins",
+      "bundleIdentifier": "com.ikiraplus-3ds.LegoCityUndercoverTheChaseBegins",
+      "bundleId": "com.ikiraplus-3ds.LegoCityUndercoverTheChaseBegins",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797502073083.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/lego-city-undercover-the-chase-begins-1.0.0",
+          "date": "2026-12-17",
+          "size": 718693990
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/lego-city-undercover-the-chase-begins-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/lego-city-undercover-the-chase-begins-1.0.0",
+      "size": 718693990,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797502096246",
+      "name": "Dragon Ball Z Extreme Butoden",
+      "bundleIdentifier": "com.ikiraplus-3ds.DragonBallZExtremeButoden",
+      "bundleId": "com.ikiraplus-3ds.DragonBallZExtremeButoden",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797502096246.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dragon-ball-z-extreme-butoden-1.0.0",
+          "date": "2026-12-17",
+          "size": 236453888
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dragon-ball-z-extreme-butoden-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/dragon-ball-z-extreme-butoden-1.0.0",
+      "size": 236453888,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797502280500",
+      "name": "Mario Party Island Tour",
+      "bundleIdentifier": "com.ikiraplus-3ds.MarioPartyIslandTour",
+      "bundleId": "com.ikiraplus-3ds.MarioPartyIslandTour",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797502280500.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mario-party-island-tour-1.0.0",
+          "date": "2026-12-17",
+          "size": 276719206
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mario-party-island-tour-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mario-party-island-tour-1.0.0",
+      "size": 276719206,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797502315159",
+      "name": "Super Mario Maker",
+      "bundleIdentifier": "com.ikiraplus-3ds.SuperMarioMakerForNintendo3DS",
+      "bundleId": "com.ikiraplus-3ds.SuperMarioMakerForNintendo3DS",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797502315159.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/super-mario-maker-for-nintendo-3ds-1.0.0",
+          "date": "2026-12-17",
+          "size": 323800268
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/super-mario-maker-for-nintendo-3ds-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/super-mario-maker-for-nintendo-3ds-1.0.0",
+      "size": 323800268,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797502347150",
+      "name": "Pokemon Adventure Red Chapter",
+      "bundleIdentifier": "com.ikiraplus-3ds.PokemonAdventureRedChapter",
+      "bundleId": "com.ikiraplus-3ds.PokemonAdventureRedChapter",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797502347150.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-adventure-red-chapter-1.0.0",
+          "date": "2026-12-17",
+          "size": 24746393
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-adventure-red-chapter-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pokemon-adventure-red-chapter-1.0.0",
+      "size": 24746393,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797502380742",
+      "name": "Pokemon Super Mystery Dungeon",
+      "bundleIdentifier": "com.ikiraplus-3ds.PokemonSuperMysteryDungeon",
+      "bundleId": "com.ikiraplus-3ds.PokemonSuperMysteryDungeon",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797502380742.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-super-mystery-dungeon-1.0.0",
+          "date": "2026-12-17",
+          "size": 1156264755
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-super-mystery-dungeon-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pokemon-super-mystery-dungeon-1.0.0",
+      "size": 1156264755,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797502940925",
+      "name": "Mario Party The Top 100",
+      "bundleIdentifier": "com.ikiraplus-3ds.MarioPartyTheTop100",
+      "bundleId": "com.ikiraplus-3ds.MarioPartyTheTop100",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797502940925.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mario-party-the-top-100-v1.0.0",
+          "date": "2026-12-17",
+          "size": 317299097
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mario-party-the-top-100-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mario-party-the-top-100-v1.0.0",
+      "size": 317299097,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797502966014",
+      "name": "Project X Zone",
+      "bundleIdentifier": "com.ikiraplus-3ds.ProjectXZone",
+      "bundleId": "com.ikiraplus-3ds.ProjectXZone",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797502966014.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/project-x-zone-1.0.0",
+          "date": "2026-12-17",
+          "size": 462526873
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/project-x-zone-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/project-x-zone-1.0.0",
+      "size": 462526873,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797503046716",
+      "name": "The Legend Of Zelda A Link Between Worlds",
+      "bundleIdentifier": "com.ikiraplus-3ds.ZeldaALinkBetweenWorlds",
+      "bundleId": "com.ikiraplus-3ds.ZeldaALinkBetweenWorlds",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797503046716.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/the-legend-of-zelda-a-link-between-worlds-1.0.0",
+          "date": "2026-12-17",
+          "size": 637219635
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/the-legend-of-zelda-a-link-between-worlds-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/the-legend-of-zelda-a-link-between-worlds-1.0.0",
+      "size": 637219635,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797503066550",
+      "name": "Ben 10 Omniverse",
+      "bundleIdentifier": "com.ikiraplus-3ds.Ben10Omniverse",
+      "bundleId": "com.ikiraplus-3ds.Ben10Omniverse",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797503066550.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ben-10-omniverse-1.0.0",
+          "date": "2026-12-17",
+          "size": 102341017
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ben-10-omniverse-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ben-10-omniverse-1.0.0",
+      "size": 102341017,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797503093638",
+      "name": "Sonic Lost World",
+      "bundleIdentifier": "com.ikiraplus-3ds.SonicLostWorld",
+      "bundleId": "com.ikiraplus-3ds.SonicLostWorld",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797503093638.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sonic-lost-world-1.0.0",
+          "date": "2026-12-17",
+          "size": 1244449996
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/sonic-lost-world-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/sonic-lost-world-1.0.0",
+      "size": 1244449996,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797503119343",
+      "name": "Kirby Triple Deluxe",
+      "bundleIdentifier": "com.ikiraplus-3ds.KirbyTripleDeluxe",
+      "bundleId": "com.ikiraplus-3ds.KirbyTripleDeluxe",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797503119343.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/kirby-triple-deluxe-1.0.0",
+          "date": "2026-12-17",
+          "size": 616038400
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/kirby-triple-deluxe-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/kirby-triple-deluxe-1.0.0",
+      "size": 616038400,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797503144372",
+      "name": "Project X Zone 2",
+      "bundleIdentifier": "com.ikiraplus-3ds.ProjectXZone2",
+      "bundleId": "com.ikiraplus-3ds.ProjectXZone2",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797503144372.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/project-x-zone-2-v1.0.0",
+          "date": "2026-12-17",
+          "size": 905025945
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/project-x-zone-2-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/project-x-zone-2-v1.0.0",
+      "size": 905025945,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797503224248",
+      "name": "Lego The Hobbit",
+      "bundleIdentifier": "com.ikiraplus-3ds.LEGOTheHobbit",
+      "bundleId": "com.ikiraplus-3ds.LEGOTheHobbit",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797503224248.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/lego-the-hobbit-1.0.0",
+          "date": "2026-12-17",
+          "size": 475424358
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/lego-the-hobbit-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/lego-the-hobbit-1.0.0",
+      "size": 475424358,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797503256711",
+      "name": "Digimon World Re Digitize",
+      "bundleIdentifier": "com.ikiraplus-3ds.DigimonWorldReDigitize",
+      "bundleId": "com.ikiraplus-3ds.DigimonWorldReDigitize",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797503256711.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/digimon-world-re-digitize-1.0.0",
+          "date": "2026-12-17",
+          "size": 754450432
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/digimon-world-re-digitize-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/digimon-world-re-digitize-1.0.0",
+      "size": 754450432,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797503294641",
+      "name": "Pokemon Mystery Dungeon Gates To Infinity",
+      "bundleIdentifier": "com.ikiraplus-3ds.PokemonMysteryDungeonGatesToInfinity",
+      "bundleId": "com.ikiraplus-3ds.PokemonMysteryDungeonGatesToInfinity",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797503294641.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-mystery-dungeon-gates-to-infinity-1.0.0",
+          "date": "2026-12-17",
+          "size": 572837068
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pokemon-mystery-dungeon-gates-to-infinity-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pokemon-mystery-dungeon-gates-to-infinity-1.0.0",
+      "size": 572837068,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797503329399",
+      "name": "Miitopia",
+      "bundleIdentifier": "com.ikiraplus-3ds.Miitopia",
+      "bundleId": "com.ikiraplus-3ds.Miitopia",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797503329399.png",
+      "localizedDescription": "تم الرفع والنشر بواسطة كيرا بلس - @iKiraPlus",
+      "category": "Games",
+      "_kiraSecondaryCategory": "Emulator Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/miitopia-1.0.0",
+          "date": "2026-12-17",
+          "size": 872415232
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/miitopia-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/miitopia-1.0.0",
+      "size": 872415232,
+      "addedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
     }
   ],
   "translationFormatVersion": 5,
