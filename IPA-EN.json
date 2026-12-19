@@ -65312,6 +65312,31 @@
       "size": 872415232,
       "addedAt": "2026-12-17",
       "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "app-1797667750729",
+      "name": "iCinema",
+      "bundleIdentifier": "online.h4kurd.icinema",
+      "bundleId": "online.h4kurd.icinema",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797667750729.png",
+      "localizedDescription": "An app for watching movies, TV series, and entertainment content channels.\n\nApp features:\n- A comprehensive library of movies and series that works on all networks.\n- AI-powered Arabic and Kurdish subtitles.\n- Advanced video player with customizable settings.\n- Group viewing rooms with live voice chats.\n- Support Watching (PiP) and wireless streaming via AirPlay.\n- Create personal favorite movie lists and the ability to share them.\n- An integrated community system with the ability to add friends and connect with them.\n- The ability to request the addition of movies and series.",
+      "category": "entertainment",
+      "recommended": true,
+      "versions": [
+        {
+          "version": "2.1.11",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/icinema-2.1.11",
+          "date": "2026-12-19",
+          "size": 29255270
+        }
+      ],
+      "version": "2.1.11",
+      "versionDate": "2026-12-19",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/icinema-2.1.11",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/icinema-2.1.11",
+      "size": 29255270,
+      "addedAt": "2026-12-19",
+      "updatedAt": "2026-12-19"
     }
   ],
   "translationFormatVersion": 5,
