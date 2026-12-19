@@ -2,19 +2,9 @@ name: Update plist links and bundle id from releases
 
 on:
   push:
-    branches: [main]
     tags: ['**']
   release:
     types: [created, published, edited, deleted, unpublished, prereleased, released]
-  schedule:
-    - cron: "0 */8 * * *"
-  workflow_dispatch:
-    inputs:
-      force_verify:
-        description: "إعادة فحص كل ملفات IPA حتى لو لم تتغير"
-        required: false
-        default: false
-        type: boolean
 
 permissions:
   contents: write
