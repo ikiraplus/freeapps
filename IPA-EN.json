@@ -16680,31 +16680,6 @@
       "_rowKey": 68
     },
     {
-      "id": "APP-4965411084",
-      "name": "Mobile Legends Bang Bang",
-      "bundleIdentifier": "com.ikiraplus.apps.mobile-legends-bang-bang.a37c3da19e",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/72/30/8d72307c-25c0-6391-ab4f-86ff1a9d3fe6/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
-      "localizedDescription": "Game features:\n- Map and radar to display player locations.\n- Support ESP .\n- Improved aim.\n- Switch accounts.",
-      "category": "Games",
-      "recommended": false,
-      "versions": [
-        {
-          "version": "2.1.67",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mobile-legends-bang-bang-1",
-          "date": "2026-08-28",
-          "size": 193671987
-        }
-      ],
-      "version": "2.1.67",
-      "versionDate": "2026-09-21",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mobile-legends-bang-bang-1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mobile-legends-bang-bang-1",
-      "size": 193671987,
-      "addedAt": "2026-08-28",
-      "updatedAt": "2026-09-21",
-      "_rowKey": 69
-    },
-    {
       "id": "APP-6746396483",
       "name": "Stickman Legends Offline Games",
       "bundleIdentifier": "com.zitga.ninja.stickman.legends",
@@ -65337,6 +65312,32 @@
       "size": 29255270,
       "addedAt": "2026-12-19",
       "updatedAt": "2026-12-19"
+    },
+    {
+      "id": "app-1797766873882",
+      "name": "Mobile Legends Bang Bang",
+      "bundleIdentifier": "com.mobile.legends",
+      "bundleId": "com.mobile.legends",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797766873882.png",
+      "localizedDescription": "Mobile Legends game hack, using your own account is your responsibility.\n\nHack features:\n- Detect enemy locations even out of sight and in hiding areas (ESP).\n- Show opponents' health and distance to identify weaker targets.\n- Detect the timing of the readiness of opponents' skills to determine the appropriate moment to attack.\n- Expand the camera's field of view to monitor a larger area of the battlefield.\n- Automatically aiming skills with prediction of opponent's movement to increase hit accuracy.\n- Automatically execute the hero's skill chain to achieve maximum damage (Auto Combo).\n- Automatically use the Punishment spell to secure the Lord, the Turtle, and the forest monsters.\n- Automatically switch between offensive and defensive equipment during combat.\n- Analyze opponents' lineups and suggest suitable heroes to confront them.\n- Suggest counter equipment to reduce the effect of opponents' abilities (Counter Build).\n- Detect enemies' movements on the mini-map to avoid ambushes and surprise attacks.\n- Show when forest monsters will reappear to take control of its resources.\n- Detect opponents' withdrawals and returns to the base.\n- Stream radar data in real time to a phone or other device.\n- Download and apply hero skins (Skins) in-game.\n- Save, restore and switch between game accounts.\n- Reset guest account to create a new account.\n- A dedicated mode to hide hacks during screen recording and live streaming (Streamer Mode).\n- Hide real account information and replace it with fake information on screen only.\n- Customize the size and transparency of detection and radar indicators.\n- View frame rate to monitor game performance during battles (FPS).",
+      "category": "Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "2.2.38",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mobile-legends-bang-bang-2.2.38-hack",
+          "date": "2026-12-20",
+          "size": 200592588
+        }
+      ],
+      "version": "2.2.38",
+      "versionDate": "2026-12-20",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mobile-legends-bang-bang-2.2.38-hack",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mobile-legends-bang-bang-2.2.38-hack",
+      "size": 200592588,
+      "addedAt": "2026-08-28",
+      "updatedAt": "2026-12-20",
+      "_rowKey": 69
     }
   ],
   "translationFormatVersion": 5,
