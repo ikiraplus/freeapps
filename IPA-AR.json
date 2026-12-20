@@ -16680,31 +16680,6 @@
       "_rowKey": 68
     },
     {
-      "id": "APP-4965411084",
-      "name": "Mobile Legends Bang Bang",
-      "bundleIdentifier": "com.ikiraplus.apps.mobile-legends-bang-bang.a37c3da19e",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/72/30/8d72307c-25c0-6391-ab4f-86ff1a9d3fe6/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
-      "localizedDescription": "مميزات اللعبة:\n- خريطة ورادار لعرض مواقع اللاعبين.\n- دعم ESP.\n- تحسين التصويب.\n- تبديل الحسابات.",
-      "category": "ألعاب",
-      "recommended": false,
-      "versions": [
-        {
-          "version": "2.1.67",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mobile-legends-bang-bang-1",
-          "date": "2026-08-28",
-          "size": 193671987
-        }
-      ],
-      "version": "2.1.67",
-      "versionDate": "2026-09-21",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mobile-legends-bang-bang-1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mobile-legends-bang-bang-1",
-      "size": 193671987,
-      "addedAt": "2026-08-28",
-      "updatedAt": "2026-09-21",
-      "_rowKey": 69
-    },
-    {
       "id": "APP-6746396483",
       "name": "Stickman Legends Offline Games",
       "bundleIdentifier": "com.zitga.ninja.stickman.legends",
@@ -65336,6 +65311,32 @@
       "size": 29255270,
       "addedAt": "2026-12-19",
       "updatedAt": "2026-12-19"
+    },
+    {
+      "id": "app-1797766873882",
+      "name": "Mobile Legends Bang Bang",
+      "bundleIdentifier": "com.mobile.legends",
+      "bundleId": "com.mobile.legends",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1797766873882.png",
+      "localizedDescription": "هاك لعبة موبايل ليجندز،  استخدام حسابك الخاص مسؤوليتك. \n\nميزات الهاك  :  \n- كشف مواقع الأعداء حتى خارج نطاق الرؤية وفي مناطق الاختباء (ESP).\n- إظهار صحة الخصوم والمسافة الفاصلة عنهم لتحديد الأهداف الأضعف.\n- كشف توقيت جاهزية مهارات الخصوم لتحديد اللحظة المناسبة للهجوم.\n- توسيع مجال رؤية الكاميرا لمراقبة مساحة أكبر من ساحة المعركة.\n- التصويب التلقائي للمهارات مع توقع حركة الخصم لزيادة دقة الإصابة.\n- تنفيذ سلسلة مهارات الأبطال تلقائياً لتحقيق أقصى ضرر ممكن (Auto Combo).\n- استخدام تعويذة العقاب تلقائياً لتأمين اللورد والسلحفاة ووحوش الغابة.\n- التبديل التلقائي بين المعدات الهجومية والدفاعية أثناء القتال.\n- تحليل تشكيلة الخصوم واقتراح الأبطال المناسبين لمواجهتهم.\n- اقتراح المعدات المضادة لتقليل تأثير قدرات الخصوم (Counter Build).\n- كشف تحركات الأعداء على الخريطة المصغرة لتجنب الكمائن والهجمات المفاجئة.\n- عرض توقيت إعادة ظهور وحوش الغابة للسيطرة على مواردها.\n- كشف عمليات انسحاب الخصوم وعودتهم إلى القاعدة.\n- بث بيانات الرادار لحظياً إلى هاتف أو جهاز آخر.\n- تحميل وتطبيق مظاهر الأبطال (Skins) داخل اللعبة.\n- حفظ حسابات اللعبة واستعادتها والتبديل بينها.\n- إعادة تعيين حساب الضيف لإنشاء حساب جديد.\n- وضع مخصص لإخفاء الهاك أثناء تسجيل الشاشة والبث المباشر (Streamer Mode).\n- إخفاء معلومات الحساب الحقيقية واستبدالها بمعلومات وهمية على الشاشة فقط.\n- تخصيص حجم وشفافية مؤشرات الكشف والرادار.\n- عرض معدل الإطارات لمراقبة أداء اللعبة أثناء المعارك (FPS).",
+      "category": "ألعاب",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "2.2.38",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mobile-legends-bang-bang-2.2.38-hack",
+          "date": "2026-12-20",
+          "size": 200592588
+        }
+      ],
+      "version": "2.2.38",
+      "versionDate": "2026-12-20",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/mobile-legends-bang-bang-2.2.38-hack",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/mobile-legends-bang-bang-2.2.38-hack",
+      "size": 200592588,
+      "addedAt": "2026-08-28",
+      "updatedAt": "2026-12-20",
+      "_rowKey": 69
     }
   ]
 }
