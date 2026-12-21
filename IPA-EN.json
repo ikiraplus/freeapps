@@ -13824,25 +13824,31 @@
       "id": "APP-9340913921",
       "name": "Dead by Daylight Mobile",
       "bundleIdentifier": "com.ikiraplus.apps.dead-by-daylight-mobile.df7bd048a2",
+      "bundleId": "",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/f3/4f/06f34f2c-b9f7-d519-4de1-f15009846d75/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "localizedDescription": "Game removed from the App Store.",
       "category": "Games",
       "recommended": false,
       "versions": [
         {
+          "version": "1.277.967",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dead-by-daylight-1.277967-ikiraplus",
+          "date": "2026-12-21",
+          "size": 3165650944
+        },
+        {
           "version": "1.202.37103",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/deadbydaylight",
-          "date": "2026-08-22",
-          "size": 2492150579
+          "date": "2026-08-22"
         }
       ],
-      "version": "1.202.37103",
-      "versionDate": "2026-09-19",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/deadbydaylight",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/deadbydaylight",
-      "size": 2492150579,
+      "version": "1.277.967",
+      "versionDate": "2026-12-21",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/dead-by-daylight-1.277967-ikiraplus",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/dead-by-daylight-1.277967-ikiraplus",
+      "size": 3165650944,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-09-19",
+      "updatedAt": "2026-12-21",
       "_rowKey": 520
     },
     {
