@@ -62044,19 +62044,19 @@
       "recommended": true,
       "versions": [
         {
-          "version": "5.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cinemana-plus_5.0",
-          "date": "2026-12-13",
+          "version": "7.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cinemaplus-v7.0",
+          "date": "2026-12-23",
           "size": 24431820
         }
       ],
-      "version": "5.0",
-      "versionDate": "2026-12-13",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cinemana-plus_5.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/cinemana-plus_5.0",
+      "version": "7.0",
+      "versionDate": "2026-12-23",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/cinemaplus-v7.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/cinemaplus-v7.0",
       "size": 24431820,
       "addedAt": "2026-12-13",
-      "updatedAt": "2026-12-13"
+      "updatedAt": "2026-12-23"
     },
     {
       "id": "app-1797233780482",
