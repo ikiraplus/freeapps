@@ -832,27 +832,27 @@
       "localizedDescription": "مميزات التطبيق:\n- إزالة الإعلانات وMeta AI مع تفعيل Instagram Plus وبعض المميزات الإضافية داخل Instagram.\n- تنزيل الصور والفيديوهات وReels والقصص والصوتيات بأعلى جودة، مع تنزيل جماعي ومدير تنزيلات ومكتبة خاصة داخل التطبيق.\n- الاحتفاظ بالرسائل المحذوفة والـ Unsend وحفظ الوسائط ذات العرض لمرة واحدة والمحتوى المختفي بجودته الكاملة.\n- سجل متقدم للنشاط والرسائل المحذوفة مع تتبع القراءة والاتصال والكتابة لكل شخص وخيارات مشاهدة القصص والتحكم بحالة Seen.\n- Profile Analyzer لتحليل المتابعين والمتابَعين، كشف من لا يتابعك، تتبع المتابعين الجدد والمفقودين وسجل تغييرات الاسم والصورة والنبذة.\n- أدوات متقدمة للـ Reels والخلاصة تشمل التحكم بالسرعة والسحب التلقائي وPicture in Picture وإظهار شريط التقدم وفلترة المقاطع حسب الإعجابات والمشاهدات والتعليقات.\n- تسجيل مكالمات الصوت والفيديو وحفظها وإدارتها ومشاركتها، مع إمكانية استخراج الصوت منها.\n- Fake Location لتغيير الموقع داخل Instagram واختيار مواقع محفوظة مسبقاً.\n- حماية متقدمة بقفل التطبيق والمحادثات والسجلات بالبصمة أو رمز مرور، مع إخفاء المحادثات وإخفاء المعاينات من مبدل التطبيقات.\n- تخصيص شامل للواجهة يشمل OLED والثيمات والخطوط والأيقونات وترتيب شريط التبويب، مع نسخ احتياطي للإعدادات وحفظ عدة Profiles.",
       "category": "تواصل",
       "recommended": true,
-      "toolVersion": "2.0.0",
+      "toolVersion": "2.1.0",
       "versions": [
+        {
+          "version": "459.1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig459.1.0-ryuk2.1.0",
+          "date": "2026-12-24",
+          "size": 411146649
+        },
         {
           "version": "458.1.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram-410.1.0-v2.0.0-ig",
-          "date": "2026-12-14",
-          "size": 286995251
-        },
-        {
-          "version": "453.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig453.0.0.1.5.1",
-          "date": "2026-10-31"
+          "date": "2026-12-14"
         }
       ],
-      "version": "458.1.0",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram-410.1.0-v2.0.0-ig",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ryukgram-410.1.0-v2.0.0-ig",
-      "size": 286995251,
+      "version": "459.1.0",
+      "versionDate": "2026-12-24",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig459.1.0-ryuk2.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig459.1.0-ryuk2.1.0",
+      "size": 411146649,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-24"
     },
     {
       "id": "APP-9557202113",
