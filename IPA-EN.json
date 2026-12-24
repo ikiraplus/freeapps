@@ -832,27 +832,27 @@
       "localizedDescription": "App features:\n- Ads removed and Meta AI with activation Instagram Plus and some additional features within Instagram.\n- Download photos, videos, reels, stories, and audio in the highest quality, with bulk downloading, a download manager, and a private library within the app.\n- Keep deleted messages , Unsend and save single-view media and hidden content in full quality.\n- Advanced activity log and deleted messages with read, contact and write tracking for each person and options to watch stories and control Seen status.\n- Profile Analyzer to analyze followers and unfollowers, detect who does not follow you, track new and lost followers, and record name, photo, and bio changes.\n- Advanced tools for Reels and Feed including speed control, auto-drag, Picture in Picture , showing progress bar, and filtering clips by likes, views, and comments.\n- Record, save, manage and share audio and video calls, with the ability to extract audio from them.\n- Fake Location to change the location within Instagram and choose previously saved locations.\n- Advanced protection by locking the application, conversations, and records with a fingerprint or passcode, while hiding conversations and hiding previews from the application switcher.\n- Comprehensive customization of the interface, including OLED, themes, fonts, icons, and tab bar arrangement, while backing up settings and saving several Profiles.",
       "category": "communication",
       "recommended": true,
-      "toolVersion": "2.0.0",
+      "toolVersion": "2.1.0",
       "versions": [
+        {
+          "version": "459.1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig459.1.0-ryuk2.1.0",
+          "date": "2026-12-24",
+          "size": 411146649
+        },
         {
           "version": "458.1.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram-410.1.0-v2.0.0-ig",
-          "date": "2026-12-14",
-          "size": 286995251
-        },
-        {
-          "version": "453.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig453.0.0.1.5.1",
-          "date": "2026-10-31"
+          "date": "2026-12-14"
         }
       ],
-      "version": "458.1.0",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram-410.1.0-v2.0.0-ig",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ryukgram-410.1.0-v2.0.0-ig",
-      "size": 286995251,
+      "version": "459.1.0",
+      "versionDate": "2026-12-24",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig459.1.0-ryuk2.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig459.1.0-ryuk2.1.0",
+      "size": 411146649,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-24"
     },
     {
       "id": "APP-9557202113",
