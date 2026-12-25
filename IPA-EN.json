@@ -94,27 +94,27 @@
       "localizedDescription": "Sign in as a linked device only\nIncludes additional tweaks such as location spoofing and custom fonts\n\nApp features:\n- View status updates anonymously.\n- Mark status updates as viewed locally.\n- Ghost Mode for messages.\n- Receive messages discreetly.\n- View edited messages.\n- Save deleted status updates.\n- Keep deleted messages.\n- Download status updates.\n- Download view-once media.\n- Ghost Mode for view-once media.\n- Upload audio from the media library.\n- Multi-account support.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "4.3",
+      "toolVersion": "4.5.1",
       "versions": [
+        {
+          "version": "26.49.74",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whatsapp-gold-26.49.74_v4.5.1",
+          "date": "2026-12-25",
+          "size": 202689740
+        },
         {
           "version": "26.46.74",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wgold_26.46.74",
-          "date": "2026-12-01",
-          "size": 186856243
-        },
-        {
-          "version": "26.43.75",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wgold_26.43.75",
-          "date": "2026-11-04"
+          "date": "2026-12-01"
         }
       ],
-      "version": "26.46.74",
-      "versionDate": "2026-12-01",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/wgold_26.46.74",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/wgold_26.46.74",
-      "size": 186856243,
+      "version": "26.49.74",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whatsapp-gold-26.49.74_v4.5.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/whatsapp-gold-26.49.74_v4.5.1",
+      "size": 202689740,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-25",
       "_rowKey": 5
     },
     {
@@ -128,23 +128,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "13.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/teledark_13.0",
-          "date": "2026-10-20",
-          "size": 87975526
+          "version": "13.5",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/teledark_13.5",
+          "date": "2026-12-25",
+          "size": 91121254
         },
         {
-          "version": "12.9.2",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/teledark_12.9.2-fix"
+          "version": "13.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/teledark_13.0",
+          "date": "2026-10-20"
         }
       ],
-      "version": "13.0",
-      "versionDate": "2026-10-20",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/teledark_13.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/teledark_13.0",
-      "size": 87975526,
+      "version": "13.5",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/teledark_13.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/teledark_13.5",
+      "size": 91121254,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-10-20",
+      "updatedAt": "2026-12-25",
       "_rowKey": 6
     },
     {
@@ -832,27 +833,27 @@
       "localizedDescription": "App features:\n- Ads removed and Meta AI with activation Instagram Plus and some additional features within Instagram.\n- Download photos, videos, reels, stories, and audio in the highest quality, with bulk downloading, a download manager, and a private library within the app.\n- Keep deleted messages , Unsend and save single-view media and hidden content in full quality.\n- Advanced activity log and deleted messages with read, contact and write tracking for each person and options to watch stories and control Seen status.\n- Profile Analyzer to analyze followers and unfollowers, detect who does not follow you, track new and lost followers, and record name, photo, and bio changes.\n- Advanced tools for Reels and Feed including speed control, auto-drag, Picture in Picture , showing progress bar, and filtering clips by likes, views, and comments.\n- Record, save, manage and share audio and video calls, with the ability to extract audio from them.\n- Fake Location to change the location within Instagram and choose previously saved locations.\n- Advanced protection by locking the application, conversations, and records with a fingerprint or passcode, while hiding conversations and hiding previews from the application switcher.\n- Comprehensive customization of the interface, including OLED, themes, fonts, icons, and tab bar arrangement, while backing up settings and saving several Profiles.",
       "category": "communication",
       "recommended": true,
-      "toolVersion": "2.1.0",
+      "toolVersion": "2.2.0",
       "versions": [
+        {
+          "version": "460.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig460.0.0_v2.2.0",
+          "date": "2026-12-25",
+          "size": 417333248
+        },
         {
           "version": "459.1.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig459.1.0-ryuk2.1.0",
-          "date": "2026-12-24",
-          "size": 411146649
-        },
-        {
-          "version": "458.1.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram-410.1.0-v2.0.0-ig",
-          "date": "2026-12-14"
+          "date": "2026-12-24"
         }
       ],
-      "version": "459.1.0",
-      "versionDate": "2026-12-24",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig459.1.0-ryuk2.1.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig459.1.0-ryuk2.1.0",
-      "size": 411146649,
+      "version": "460.0.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig460.0.0_v2.2.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ryukgram_ig460.0.0_v2.2.0",
+      "size": 417333248,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-12-24"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "APP-9557202113",
@@ -65344,6 +65345,31 @@
       "addedAt": "2026-08-28",
       "updatedAt": "2026-12-20",
       "_rowKey": 69
+    },
+    {
+      "id": "app-1798184805547",
+      "name": "Snapcat",
+      "bundleIdentifier": "com.ali.Snapcat",
+      "bundleId": "com.ali.Snapcat",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1798184805547.png",
+      "localizedDescription": "A modified version of Snapchat, using your primary account may expose it to the band.\n\nApp features:\n- Ghost Mode for stories: watch stories of friends and accounts silently without registering your name in the list of viewers\n- download Stories and highlights: save them in original quality and without watermark\n- Hide typing indicator and read messages silently: prevent the “He is writing now” notification from appearing and browse messages without sending a read receipt\n- hide presence Bitmoji in Chat: Prevent the Bitmoji hologram from appearing at the bottom of the chat screen\n- Prevent blackout and screenshot detection: Block screenshot notifications in chats and snaps\n- Customize the home page and session identity: specify which tab the app opens on, such as Camera, and view contact information for Snapchat servers\n- Send a Streak from Gallery: Upload a Streak photo or video while preserving the original quality, up to 2160p for photos And 1080p for video\n- Opening streams without limits and silently: Re-opening the stream unlimited times with the ability to watch it and save it without the knowledge of the other party\n- Changing the voice and uploading audio files: converting audio into the Arabic dialect or creating new sounds, uploading a recording from the studio or extracting audio from a video",
+      "category": "communication",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.1.19",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/snapcat_v1.1.19",
+          "date": "2026-12-25",
+          "size": 59034828
+        }
+      ],
+      "version": "1.1.19",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/snapcat_v1.1.19",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/snapcat_v1.1.19",
+      "size": 59034828,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
     }
   ],
   "translationFormatVersion": 5,
