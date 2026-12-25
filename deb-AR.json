@@ -230,24 +230,24 @@
       "recommended": true,
       "versions": [
         {
-          "version": "2.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/RyukGram-2.0.0",
-          "date": "2026-12-14",
-          "size": 11324620
+          "version": "2.2.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/RyukGram-2.2.0",
+          "date": "2026-12-25",
+          "size": 12163481
         },
         {
-          "version": "1.5.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/RyukGram-1.5.1",
-          "date": "2026-10-31"
+          "version": "2.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/RyukGram-2.0.0",
+          "date": "2026-12-14"
         }
       ],
-      "version": "2.0.0",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/RyukGram-2.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/RyukGram-2.0.0",
-      "size": 11324620,
+      "version": "2.2.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/RyukGram-2.2.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/RyukGram-2.2.0",
+      "size": 12163481,
       "addedAt": "2026-07-20",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "dylib-1784536072141",
@@ -258,24 +258,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "4.2.2",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Beegram-4.2.2",
-          "date": "2026-12-03",
-          "size": 4613734
+          "version": "4.4",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Beegram_4.4",
+          "date": "2026-12-25",
+          "size": 5662310
         },
         {
-          "version": "3.9.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Beegram_3.9.1",
-          "date": "2026-11-12"
+          "version": "4.2.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Beegram-4.2.2",
+          "date": "2026-12-03"
         }
       ],
-      "version": "4.2.2",
-      "versionDate": "2026-12-03",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Beegram-4.2.2",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/Beegram-4.2.2",
-      "size": 4613734,
+      "version": "4.4",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Beegram_4.4",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/Beegram_4.4",
+      "size": 5662310,
       "addedAt": "2026-07-20",
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "dylib-1784536158392",
@@ -648,24 +648,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "2.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tikdog-2.0",
-          "date": "2026-11-11",
-          "size": 912261
+          "version": "3.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tikdog-v3.0",
+          "date": "2026-12-25",
+          "size": 1572864
         },
         {
-          "version": "1.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tikdog",
-          "date": "2026-07-20"
+          "version": "2.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tikdog-2.0",
+          "date": "2026-11-11"
         }
       ],
-      "version": "2.0",
-      "versionDate": "2026-11-11",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tikdog-2.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tikdog-2.0",
-      "size": 912261,
+      "version": "3.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tikdog-v3.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tikdog-v3.0",
+      "size": 1572864,
       "addedAt": "2026-07-20",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "dylib-1784548216569",
@@ -933,24 +933,24 @@
       "recommended": true,
       "versions": [
         {
-          "version": "4.3",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/WGold-4.3",
-          "date": "2026-12-03",
-          "size": 1468006
+          "version": "4.5.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/WGold_4.5.1",
+          "date": "2026-12-25",
+          "size": 1782579
         },
         {
-          "version": "4.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/WGold_4.0",
-          "date": "2026-11-04"
+          "version": "4.3",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/WGold-4.3",
+          "date": "2026-12-03"
         }
       ],
-      "version": "4.3",
-      "versionDate": "2026-12-03",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/WGold-4.3",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/WGold-4.3",
-      "size": 1468006,
+      "version": "4.5.1",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/WGold_4.5.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/WGold_4.5.1",
+      "size": 1782579,
       "addedAt": "2026-07-20",
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "dylib-1784549134052",
@@ -961,24 +961,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "1.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Watusi-1.1",
-          "date": "2026-12-14",
-          "size": 16567500
+          "version": "2.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Watusi-2.0",
+          "date": "2026-12-25",
+          "size": 18454937
         },
         {
-          "version": "1.0.2",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Watusi-1.0.2",
-          "date": "2026-12-03"
+          "version": "1.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Watusi-1.1",
+          "date": "2026-12-14"
         }
       ],
-      "version": "1.1",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Watusi-1.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/Watusi-1.1",
-      "size": 16567500,
+      "version": "2.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Watusi-2.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/Watusi-2.0",
+      "size": 18454937,
       "addedAt": "2026-07-20",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "dylib-1784549200982",
@@ -2316,6 +2316,52 @@
       "size": 18350080,
       "addedAt": "2026-12-14",
       "updatedAt": "2026-12-14"
+    },
+    {
+      "id": "dylib-1798193552485",
+      "name": "NXTikTok Tweak",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/dylib-1798193552485.png",
+      "category": "دايلب",
+      "fileType": "dylib",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.5",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/NXTikTok-1.5",
+          "date": "2026-12-25",
+          "size": 21286092
+        }
+      ],
+      "version": "1.5",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/NXTikTok-1.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/NXTikTok-1.5",
+      "size": 21286092,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "dylib-1798196585816",
+      "name": "AstraTOK Tweak",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/dylib-1798196585816.png",
+      "category": "دايلب",
+      "fileType": "dylib",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/AstraTOK-1.0.0",
+          "date": "2026-12-25",
+          "size": 4089446
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/AstraTOK-1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/AstraTOK-1.0.0",
+      "size": 4089446,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
     }
   ]
 }
