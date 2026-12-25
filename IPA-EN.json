@@ -65392,6 +65392,7 @@
       "bundleIdentifier": "pinterest",
       "bundleId": "pinterest",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/f3/be/57f3be01-fe71-d500-5b5c-6eaf3fd2abf9/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "- Block ads, sponsored posts, and promotional content\n- Download videos and supported stories in MP4 format and save them directly to your photo album\n- Add a download button next to the button Visit the website within posts that contain a video\n- Display the upload progress with the option to retry upon failure\n- Support for uploading videos up to 512 MB in size\n- Support for the original Liquid Glass interface on iOS 26 and later\n- Provide transparent glass effects compatible with older versions of iOS\n- Apply the glass effect to the navigation and search bar Buttons and Profile\n- Option to choose between the default appearance, transparent glass, and colored glass\n- Addition of widget-specific settings with the ability to enable and disable the glass appearance",
       "category": "tools",
       "recommended": false,
       "toolVersion": "1.2",
@@ -65409,8 +65410,7 @@
       "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pinterest-14.46-pinflow-1.2",
       "size": 188743680,
       "addedAt": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "localizedDescription": ""
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "app-1798193459463",
@@ -65418,6 +65418,7 @@
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "bundleId": "com.zhiliaoapp.musically",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/68/66/6f686648-0461-6a4b-03dc-aefd10ff85e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "- Block ads, sponsored and marketing content, search ads, and store ads. Hide feeds, suggestions, and Tako AI\n. Download videos without watermark in quality up to 4K when available. Save images, audio, Live Photos, comment stickers, and regular media in chats.\n- A private media library that supports albums, favorites, search, import, export, backup, and recovery of deleted items\n- Analysis Followers and finding out who has unfollowed you and who doesn't follow you back, tracking account changes, and exporting analysis results\n- Viewing stories and live streams View accounts in incognito mode and save stories to watch later, with the option to mark them as viewed manually.\n- Hide and protect conversations. With fingerprint authentication, control over read receipts, hiding typing indicator, and the ability to customize and organize chats into folders\n- An advanced video player that supports playback speed. Up to 4x speed, repeat a specific part of the video, frame navigation, sleep timer, zoom, volume control, and brightness control via gestures.\n- Play videos in Picture-in-Picture mode, automatically move to the next clip, and automatically translate posts, comments, and replies.\n- Filter content by keywords, hashtags, duration, and interactions, while saving filter rules, changing the app region and content independently, and displaying country flags and the exact date of publication.\n- Customization Includes Liquid Glass interface, themes, colors, buttons, hiding interface elements, fingerprint app lock, confirmation for likes, follows, reposts, and calls to prevent accidental presses.",
       "category": "communication",
       "recommended": true,
       "toolVersion": "1.5.5",
@@ -65440,8 +65441,7 @@
       "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.3.0-nxtiktok-1.5.5",
       "size": 604399206,
       "addedAt": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "localizedDescription": ""
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "app-1798196551992",
@@ -65449,6 +65449,7 @@
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "bundleId": "com.zhiliaoapp.musically",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/68/66/6f686648-0461-6a4b-03dc-aefd10ff85e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "- Download videos in the desired quality without watermark when the source supports batch downloading\n- Extract audio in M4A format and save images or convert them into a video with the post's audio\n- Save images Accounts, covers, comment photos, and text of post descriptions\n- Viewing history with the ability to search and filter by date\n- Downloading stories individually or in bulk and viewing their statistics\n- Displaying the country flag Publication date, identifying your followers, and prioritizing content by country.\n- Automatic playback, a fixed progress bar, and support for smooth playback at up to 120 FPS.\n- Ad blocking, hiding streams, suggestions, and Tako. Caption and hashtags\n- Confirm likes and follows to avoid accidental taps and enable ghost mode for profiles and stories, though complete invisibility is not guaranteed\n- Customize the app icon, language, and the color of the upload button's glow effect.",
       "category": "communication",
       "recommended": false,
       "toolVersion": "1.0",
@@ -65466,8 +65467,33 @@
       "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/astra-tiktok.48.3.0",
       "size": 601672908,
       "addedAt": "2026-12-25",
-      "updatedAt": "2026-12-25",
-      "localizedDescription": ""
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "app-1798224823330",
+      "name": "Spotifix",
+      "bundleIdentifier": "com.spotify.client",
+      "bundleId": "com.spotify.client",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "- Add 14 animated visual effects to the navigation bar via the Clover menu\n- Support for effects that automatically change color based on the song's cover art\n- A diverse collection of cinematic effects, including city lights and digital rain Aurora\n- Preview effects before applying them and customize the speed of movement, glow, and interaction with the music beat\n- Unify visual effects between the navigation bar and the mini music player\n- Improve the AutoMix feature and display Transitions between songs in the progress bar and queue\n- Redesigned music player with preview of gradual transitions between songs\n- Added 18 alternative app icons, including the original Spotify icon\n- Support Automatic and Balanced Performance Modes, Battery Saver, and Reduced Resource Consumption When the Device Overheats\n- Improved Performance of Audio and Visual Effects and Reduced Unnecessary Processes While Maintaining Smooth Motion",
+      "category": "entertainment",
+      "recommended": false,
+      "toolVersion": "1.5.1",
+      "versions": [
+        {
+          "version": "9.2.10",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spotify-9.2.10-spotifix-1.5.1",
+          "date": "2026-12-25",
+          "size": 229113856
+        }
+      ],
+      "version": "9.2.10",
+      "versionDate": "2026-12-26",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/spotify-9.2.10-spotifix-1.5.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/spotify-9.2.10-spotifix-1.5.1",
+      "size": 229113856,
+      "addedAt": "2026-12-26",
+      "updatedAt": "2026-12-26"
     }
   ],
   "translationFormatVersion": 5,
