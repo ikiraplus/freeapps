@@ -746,26 +746,27 @@
       "localizedDescription": "App features:\n- Ads removed.\n- Download videos in HD quality.\n- Download voice messages in MP3 or MP4 format.\n- Background video playback.\n- Display the full number of followers, followers and tweets without abbreviation.\n- Read conversations without sending a read notification.\n- Hidden writing without showing the writing status.\n- Support for XChat and some XPremium features.\n- Hide retweets and replies and customize the display of tweets.\n- Auto-like and auto-repost options.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "1.14",
+      "toolVersion": "1.15",
       "versions": [
+        {
+          "version": "12.51",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twgalaxy-v12.51",
+          "date": "2026-12-25",
+          "size": 247044505
+        },
         {
           "version": "12.14",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twigalaxyv1.14",
-          "date": "2026-08-24",
-          "size": 238026752
-        },
-        {
-          "version": "12.9",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x_12.9_dltwitter_2.17_twigalaxy"
+          "date": "2026-08-24"
         }
       ],
-      "version": "12.14",
-      "versionDate": "2026-10-20",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twigalaxyv1.14",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/twigalaxyv1.14",
-      "size": 238026752,
+      "version": "12.51",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twgalaxy-v12.51",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/twgalaxy-v12.51",
+      "size": 247044505,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-10-20"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "APP-4614449641",
@@ -8359,27 +8360,27 @@
       "localizedDescription": "Do not duplicate the app or change its Bundle ID.\n\nApp features:\n- Ghost Mode for messages and stories.\n- Keep deleted messages.\n- Record voice and video calls.\n- Upload audio messages from files, studio or YouTube.\n- Download view-once media.\n- translation of messages.\n- View message edit history.\n- Added a clear cache button to solve the problem of subscription Sms Fee request.\n- Fixed an issue with the tool button disappearing.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "1.6",
+      "toolVersion": "1.7",
       "versions": [
+        {
+          "version": "13.5.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.5.1",
+          "date": "2026-12-25",
+          "size": 95000985
+        },
         {
           "version": "13.3",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.3",
-          "date": "2026-12-02",
-          "size": 91855257
-        },
-        {
-          "version": "13.1.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.1.1-tweak1.5",
-          "date": "2026-10-27"
+          "date": "2026-12-02"
         }
       ],
-      "version": "13.3",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.3",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.3",
-      "size": 91855257,
+      "version": "13.5.1",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.5.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.5.1",
+      "size": 95000985,
       "addedAt": "2026-10-27",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "APP-7887581315",
@@ -10321,27 +10322,27 @@
       "localizedDescription": "App features:\n- Ghost Mode and hide user activity.\n- Keep deleted messages and modded .\n- Export conversations in TXT, JSON, and HTML formats.\n- Lock conversations with a PIN or Pattern.\n- bypass saving restrictions and forwarding in channels.\n- activation Local Telegram Premium features.\n- Convert voice messages and circular video into text.\n- Translate messages and comments and send automatically translated messages.\n- Change the voice in voice and video messages.\n- Built-in Gemini and Groq AI assistant.\n- Shoot video and Video Messages up to 4K and 60FPS.\n- Send the video as a voice message.\n- Using the old Telegram interface.\n- The possibility of forging messages sent to you.\n- Change the entire Telegram font to any font you choose.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "8.0",
+      "toolVersion": "1.0",
       "versions": [
+        {
+          "version": "13.5",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whitegram-new-13.5",
+          "date": "2026-12-25",
+          "size": 140823756
+        },
         {
           "version": "13.1.1",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whitegram-13.1.1",
-          "date": "2026-10-31",
-          "size": 150470656
-        },
-        {
-          "version": "12.9.2",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whitegram-12.9.2-tweak-7.0",
-          "date": "2026-09-07"
+          "date": "2026-10-31"
         }
       ],
-      "version": "13.1.1",
-      "versionDate": "2026-10-31",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whitegram-13.1.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/whitegram-13.1.1",
-      "size": 150470656,
+      "version": "13.5",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whitegram-new-13.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/whitegram-new-13.5",
+      "size": 140823756,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-10-31"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "APP-2183114966",
@@ -58701,25 +58702,30 @@
       "bundleIdentifier": "com.burbn.instagram",
       "bundleId": "com.burbn.instagram",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/33/79/e3337974-a4b4-d9c5-8fb6-ca99b98f955c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
-      "localizedDescription": "App features:\n- Hide follower and following lists, hide your account from other users' follower lists, and remove suggested accounts.\n- Use Ghost Mode for messages and stories, mark stories as viewed locally, and disable automatic story advancement.\n- Download photos, videos, and audio across the app, repost stories, and save stories to an archive.\n- Reveal hidden story mentions, poll results, and gated content, with additional story interaction and custom text colors.\n- Enlarge and save profile pictures and highlight covers; display full follower and post counts, follow indicators, and profile analytics.\n- Copy content throughout the app, search comments, enlarge and download GIFs, and open links in Safari.\n- Translate messages, retain deleted messages, and save or repeatedly view temporary media.\n- Send longer messages, lock or hide conversations, lock the entire messages tab, and mark pinned conversations in green.\n- Upload video as audio, download voice messages, and upload, save, or disable Quick Moments from the gallery.\n- Remove ads, display Reel dates and progress bars, play Reels in Picture in Picture (PiP), spoof your location, confirm actions, and lock Ghostgram settings.",
+      "localizedDescription": "App features:\n- Ghost Mode for messages and stories, mark stories as viewed locally and stop their automatic progress.\n- Download images, video and audio from various sections, republish stories and save them in the archive.\n- Additional features for Stories include showing hidden tags, voting results, and conditional content, and customizing text and interaction colors.\n- Enlarge and save profiles images and Highlights covers, show follower numbers, complete posts, follow index, and profile analysis.\n- Copy across sections, search comments, zoom in and download GIFs, with links opening in Safari.\n- Translate messages, keep deleted ones, save view-once media and watch them without limits.\n- Send long messages, lock and hide conversations, and lock the messages tab, with pinned conversations highlighted in green.\n- Upload video as audio, download voice messages, upload quick moments from gallery and save or disable creation.\n- Ads removed, show Reels history and progress bar, run picture-in-picture (PiP), with location spoofing, confirm actions and lock Ghostgram widget.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "1.0",
+      "toolVersion": "3.4",
       "versions": [
+        {
+          "version": "459.1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ghostgram_459.1.0",
+          "date": "2026-12-25",
+          "size": 381996236
+        },
         {
           "version": "456.0.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ghostgram_456.0.0",
-          "date": "2026-11-17",
-          "size": 356306124
+          "date": "2026-11-17"
         }
       ],
-      "version": "456.0.0",
-      "versionDate": "2026-11-17",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ghostgram_456.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ghostgram_456.0.0",
-      "size": 356306124,
+      "version": "459.1.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ghostgram_459.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ghostgram_459.1.0",
+      "size": 381996236,
       "addedAt": "2026-11-17",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "app-1794937365458",
@@ -62513,22 +62519,27 @@
       "localizedDescription": "App features:\n- Modify Discord with a native interface via the Phoenix engine and in-app Astral settings.\n- Support for 94 official plugins according to the release list, with a signed plugin and theme store.\n- Customize themes, Liquid Glass icons and emoji packs.\n- Save history of deleted edited messages and manage view of conversations locally.\n- Translate messages, preview them before sending, and undo sending at short notice.\n- Hide typing indicator and customize responses, contact colors, text size, and conversation bubbles.\n- View images of people typing or interacting, device indicators, and connection status.\n- Customize Rich Presence, link music activity and preview song links.\n- Customize quick commands and manage long messages and sending queues.\n- Hide unwanted buttons and Nitro views and customize the settings interface.\n- Advanced blocking of users and words, cleaning tracking links and hiding conversations from app switcher preview.\n- Save photos and videos in a separate album, manage GIF collections and switch their provider.\n- Display video picture-in-picture and control the speed of voice messages.\n- Alert on mentions, private messages and local notification support on iOS.\n- Confirm joining calls and voice channels and manage server notification settings.\n- Support isolated Lua add-ons and create custom add-ons and themes via Addon Studio.\n\nNote: Astral 0.15.1 is a beta version; Features depend on the plugins you have enabled and may be affected by Discord updates.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "0.15.1",
+      "toolVersion": "0.64.0",
       "versions": [
+        {
+          "version": "359.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-359.1-astral-0.64.0",
+          "date": "2026-12-25",
+          "size": 113980211
+        },
         {
           "version": "359.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-359.0-tf-astral-0.15.1",
-          "date": "2026-12-14",
-          "size": 111883059
+          "date": "2026-12-14"
         }
       ],
-      "version": "359.0",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-359.0-tf-astral-0.15.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/discord-359.0-tf-astral-0.15.1",
-      "size": 111883059,
+      "version": "359.1",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-359.1-astral-0.64.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/discord-359.1-astral-0.64.0",
+      "size": 113980211,
       "addedAt": "2026-12-14",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "app-1797264891427",
@@ -65409,20 +65420,25 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/68/66/6f686648-0461-6a4b-03dc-aefd10ff85e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "category": "communication",
       "recommended": true,
-      "toolVersion": "1.5",
+      "toolVersion": "1.5.5",
       "versions": [
+        {
+          "version": "48.4.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.3.0-nxtiktok-1.5.5",
+          "date": "2026-12-25",
+          "size": 604399206
+        },
         {
           "version": "48.3.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-v48.3.0",
-          "date": "2026-12-25",
-          "size": 573885644
+          "date": "2026-12-25"
         }
       ],
-      "version": "48.3.0",
+      "version": "48.4.0",
       "versionDate": "2026-12-25",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-v48.3.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tiktok-v48.3.0",
-      "size": 573885644,
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.3.0-nxtiktok-1.5.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.3.0-nxtiktok-1.5.5",
+      "size": 604399206,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25",
       "localizedDescription": ""
