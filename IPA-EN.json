@@ -157,27 +157,27 @@
       "localizedDescription": "App features:\n- Support the feature of hiding people you follow.\n- Support the feature of hiding people who follow you.\n- Ghost Mode for messages, stories, and notes.\n- Keep deleted messages.\n- Download content directly from Instagram.\n- Upload audio clips from files or video clips.\n- Copy usernames, comments, bios, and display names.\n- Download view-once media .\n- Download voice messages.\n- Show hidden signals.\n- View and save view-once media without restrictions.\n- Remove ads Instagram.\n- Support commenting through GIF links.\n- Support for sorting comments and the ability to search within them and export them as a file.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "4.2.2",
+      "toolVersion": "4.4",
       "versions": [
+        {
+          "version": "458.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/beegram-458.0.0",
+          "date": "2026-12-25",
+          "size": 431803596
+        },
         {
           "version": "457.0.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/beegram_457.0.0",
-          "date": "2026-12-01",
-          "size": 431174451
-        },
-        {
-          "version": "454.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/beegram-454.0.0",
-          "date": "2026-11-12"
+          "date": "2026-12-01"
         }
       ],
-      "version": "457.0.0",
-      "versionDate": "2026-12-01",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/beegram_457.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/beegram_457.0.0",
-      "size": 431174451,
+      "version": "458.0.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/beegram-458.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/beegram-458.0.0",
+      "size": 431803596,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-12-01"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "APP-5013744483",
@@ -214,31 +214,30 @@
       "name": "Watusi",
       "bundleIdentifier": "net.whatsapp.WhatsApp",
       "bundleId": "net.whatsapp.WhatsApp",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/b2/8a/e3b28a99-2fc5-641f-7b35-0a8094337b1a/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/APP-4167742350.png",
       "localizedDescription": "Sign in as a linked device only\n\nApp features:\n- Hide online status.\n- Hide typing indicator.\n- Hide Last Seen.\n- Hide voice recording indicator.\n- Hide read receipts.\n- Set an app passcode.\n- Set a chat passcode.\n- Keep deleted messages.\n- Keep deleted status updates.\n- Split long videos.\n- Hide chats.\n- Backup support through the Files app.\n- Notification support while the app remains open in the background.\n- Additional features available in tweak settings.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "1.1",
+      "toolVersion": "2.0",
       "versions": [
         {
-          "version": "26.46.74",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whatsapp_watusi_26.46.74_v1.1",
-          "date": "2026-12-14",
-          "size": 183500800
+          "version": "26.49.75",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/watusi-_26.49.75-v2.0-sideload",
+          "date": "2026-12-25",
+          "size": 207198617
         },
         {
-          "version": "26.46.72",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whatsapp_26.46.72_watusi_1.0.2",
-          "date": "2026-12-02"
+          "version": "26.47.74",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/watusi_1.2_patched_26.47.74"
         }
       ],
-      "version": "26.46.74",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whatsapp_watusi_26.46.74_v1.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/whatsapp_watusi_26.46.74_v1.1",
-      "size": 183500800,
+      "version": "26.49.75",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/watusi-_26.49.75-v2.0-sideload",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/watusi-_26.49.75-v2.0-sideload",
+      "size": 207198617,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "APP-2606013128",
@@ -777,27 +776,27 @@
       "localizedDescription": "App features:\n- Remove all ads , follow suggestions and annoying banners from the timeline.\n- Download videos and animations directly with the ability to save in the Photos application, and upload and display media in the highest quality available.\n- Enables additional Twitter Blue features such as undo a tweet and customize the appearance and app icon.\n- Restore old Twitter identity and terminology instead of X with options for classic look and navigation bar.\n- Lock the app with Face ID or a passcode.\n- Request confirmation before liking, publishing, or following accounts.\n- Bypass sensitive content warnings and age verification.\n- Customize the interface by hiding Grok, trends, view counts, blue flags, and some tabs, with support for custom fonts.\n- Save posts as images, copy profile information, and show the posting source.\n- Open links in an external browser and disable saving search history.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "7.4.0",
+      "toolVersion": "7.5.0",
       "versions": [
+        {
+          "version": "12.55",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-12.55-nfb-7.5.0",
+          "date": "2026-12-25",
+          "size": 305345331
+        },
         {
           "version": "12.48",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-12.48-nfb-7.4.0",
-          "date": "2026-12-02",
-          "size": 289197260
-        },
-        {
-          "version": "12.41",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-12.41-nfb-7.3.1",
-          "date": "2026-11-08"
+          "date": "2026-12-02"
         }
       ],
-      "version": "12.48",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-12.48-nfb-7.4.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/x-12.48-nfb-7.4.0",
-      "size": 289197260,
+      "version": "12.55",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-12.55-nfb-7.5.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/x-12.55-nfb-7.5.0",
+      "size": 305345331,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-25",
       "_rowKey": 30
     },
     {
@@ -7204,24 +7203,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "12.48",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-12.48-nfb-twi-7.4.0",
-          "date": "2026-12-02",
-          "size": 286051532
+          "version": "12.55",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-12.55-nfb-twi-7.5.0",
+          "date": "2026-12-25",
+          "size": 303353036
         },
         {
-          "version": "12.41",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-12.41-nfb-twi-7.3.1",
-          "date": "2026-11-08"
+          "version": "12.48",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-12.48-nfb-twi-7.4.0",
+          "date": "2026-12-02"
         }
       ],
-      "version": "12.48",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-12.48-nfb-twi-7.4.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/x-12.48-nfb-twi-7.4.0",
-      "size": 286051532,
+      "version": "12.55",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x-12.55-nfb-twi-7.5.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/x-12.55-nfb-twi-7.5.0",
+      "size": 303353036,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "APP-8199409368",
@@ -7752,34 +7751,34 @@
     },
     {
       "id": "APP-8662904455",
-      "name": "TikTok dog",
+      "name": "TikTok Dog",
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "bundleId": "com.zhiliaoapp.musically",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/d2/fe/38d2fe12-2dcb-7639-e032-2c395e8017b2/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "localizedDescription": "App features:\n- Download videos without watermark.\n- Ads removed.\n- Ghost Mode for messages and stories.\n- Keep deleted messages.\n- Download stories.\n- Upload voice messages from the studio.\n- Change voice with artificial intelligence.\n- Copy the name, username, bio, and description.\n- Download profile pictures.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "2.0",
+      "toolVersion": "3.0",
       "versions": [
+        {
+          "version": "48.1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tikdog_48.1.0",
+          "date": "2026-12-25",
+          "size": 535822336
+        },
         {
           "version": "47.6.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tikdog_beta2.47.6.0",
-          "date": "2026-11-10",
-          "size": 497025024
-        },
-        {
-          "version": "45.8.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tikdog_b~1-1",
-          "date": "2026-08-24"
+          "date": "2026-11-10"
         }
       ],
-      "version": "47.6.0",
-      "versionDate": "2026-11-10",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tikdog_beta2.47.6.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tikdog_beta2.47.6.0",
-      "size": 497025024,
+      "version": "48.1.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tikdog_48.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tikdog_48.1.0",
+      "size": 535822336,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-11-10"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "APP-6730104272",
@@ -9832,27 +9831,27 @@
       "localizedDescription": "App features:\n- Remove promoted posts and ads from feed and comments.\n- Filter and hide suggested posts and recommended content.\n- Possibility of filtering NSFW content from the feed.\n- Hide prizes from posts and comments.\n- Hide the number of votes from posts and comments.\n- AutoMod comments collapse automatically.\n- Open RedditFilter settings by pressing and holding three fingers for half a second.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "4.7.1",
+      "toolVersion": "4.10.6",
       "versions": [
+        {
+          "version": "2026.50.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.50.0-redditfilter",
+          "date": "2026-12-25",
+          "size": 158964121
+        },
         {
           "version": "2026.49.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.49.0-redditfilter",
-          "date": "2026-12-14",
-          "size": 157705830
-        },
-        {
-          "version": "2026.48.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.48.0-redditfilter",
-          "date": "2026-12-02"
+          "date": "2026-12-14"
         }
       ],
-      "version": "2026.49.0",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.49.0-redditfilter",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.49.0-redditfilter",
-      "size": 157705830,
+      "version": "2026.50.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.50.0-redditfilter",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/reddit-2026.50.0-redditfilter",
+      "size": 158964121,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-25",
       "_rowKey": 371
     },
     {
@@ -62457,22 +62456,27 @@
       "localizedDescription": "App features:\n- Remove song ads, home page and promotion messages.\n- Download and manage songs, albums and playlists from your library, pausing and resuming downloads.\n- Play background music and support Picture-in-Picture (PiP).\n- Switch between audio and video, control playback speed and sleep timer.\n- Clip forward and delay buttons and long press to navigate.\n- Increase the volume above 100% and control volume and brightness by dragging on the cover.\n- Skip non-musical parts via SponsorBlock.\n- Display the number of dislikes via Return YouTube Dislike.\n- Customize the interface between Light Mode, OLED and Liquid Glass.\n- Customize the tab bar, add Explore and hide unwanted buttons.\n- Run downloads from the beginning when the option is activated.\n- Support for streaming to TV in versions installed outside the store.\n- Search inside YTMACE settings, backup and restore, support 17 languages.\n\nNOTE: Requires iOS 17 and above. The tool is in early version 0.1.4 and may contain bugs. Open Settings from your account picture then YTMACE.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "0.1.4",
+      "toolVersion": "0.2.1",
       "versions": [
+        {
+          "version": "9.51.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/yt-music-9.51.1-ytmace-0.2.1",
+          "date": "2026-12-25",
+          "size": 113560780
+        },
         {
           "version": "9.50.2",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/yt-music-9.50.2-ytmace-0.1.4",
-          "date": "2026-12-14",
-          "size": 120271667
+          "date": "2026-12-14"
         }
       ],
-      "version": "9.50.2",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/yt-music-9.50.2-ytmace-0.1.4",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/yt-music-9.50.2-ytmace-0.1.4",
-      "size": 120271667,
+      "version": "9.51.1",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/yt-music-9.51.1-ytmace-0.2.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/yt-music-9.51.1-ytmace-0.2.1",
+      "size": 113560780,
       "addedAt": "2026-12-14",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "app-1797264360269",
@@ -65370,6 +65374,58 @@
       "size": 59034828,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "app-1798193416999",
+      "name": "Pinterest Pine",
+      "bundleIdentifier": "pinterest",
+      "bundleId": "pinterest",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/f3/be/57f3be01-fe71-d500-5b5c-6eaf3fd2abf9/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg",
+      "category": "tools",
+      "recommended": false,
+      "toolVersion": "1.2",
+      "versions": [
+        {
+          "version": "14.46",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pinterest-14.46-pinflow-1.2",
+          "date": "2026-12-25",
+          "size": 188743680
+        }
+      ],
+      "version": "14.46",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/pinterest-14.46-pinflow-1.2",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/pinterest-14.46-pinflow-1.2",
+      "size": 188743680,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "localizedDescription": ""
+    },
+    {
+      "id": "app-1798193459463",
+      "name": "TikTok Nx",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "bundleId": "com.zhiliaoapp.musically",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/68/66/6f686648-0461-6a4b-03dc-aefd10ff85e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "category": "communication",
+      "recommended": true,
+      "toolVersion": "1.5",
+      "versions": [
+        {
+          "version": "48.3.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-v48.3.0",
+          "date": "2026-12-25",
+          "size": 573885644
+        }
+      ],
+      "version": "48.3.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-v48.3.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tiktok-v48.3.0",
+      "size": 573885644,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "localizedDescription": ""
     }
   ],
   "translationFormatVersion": 5,
