@@ -905,24 +905,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "1.6",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iQTele_1.6",
-          "date": "2026-12-03",
-          "size": 2411724
+          "version": "1.7",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iQTele_1.7",
+          "date": "2026-12-25",
+          "size": 3145728
         },
         {
-          "version": "1.5",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iQTele_1.5",
-          "date": "2026-10-27"
+          "version": "1.6",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iQTele_1.6",
+          "date": "2026-12-03"
         }
       ],
-      "version": "1.6",
-      "versionDate": "2026-12-03",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iQTele_1.6",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/iQTele_1.6",
-      "size": 2411724,
+      "version": "1.7",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iQTele_1.7",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/iQTele_1.7",
+      "size": 3145728,
       "addedAt": "2026-07-30",
-      "updatedAt": "2026-12-03"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "dylib-1784549355048",
@@ -1344,23 +1344,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "1.14",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Galaxy-Tweak-v1.14",
-          "date": "2026-08-06",
-          "size": 1887436
+          "version": "1.15",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/TWGalaxyV1.15",
+          "date": "2026-12-25",
+          "size": 1992294
         },
         {
-          "version": "1.13",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twigalaxy"
+          "version": "1.14",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Galaxy-Tweak-v1.14",
+          "date": "2026-08-06"
         }
       ],
-      "version": "1.14",
-      "versionDate": "2026-08-06",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Galaxy-Tweak-v1.14",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/Galaxy-Tweak-v1.14",
-      "size": 1887436,
+      "version": "1.15",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/TWGalaxyV1.15",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/TWGalaxyV1.15",
+      "size": 1992294,
       "addedAt": "2026-07-20",
-      "updatedAt": "2026-08-06"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "dylib-1784550130418",
@@ -2209,21 +2210,27 @@
       "category": "دايلب",
       "fileType": "dylib",
       "recommended": false,
+      "toolVersion": "3.4",
       "versions": [
+        {
+          "version": "3.4",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Ghostgram_3.4",
+          "date": "2026-12-25",
+          "size": 6081740
+        },
         {
           "version": "1.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Ghostgram-1.0",
-          "date": "2026-11-18",
-          "size": 2936012
+          "date": "2026-11-18"
         }
       ],
-      "version": "1.0",
-      "versionDate": "2026-11-18",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Ghostgram-1.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/Ghostgram-1.0",
-      "size": 2936012,
+      "version": "3.4",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/Ghostgram_3.4",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/Ghostgram_3.4",
+      "size": 6081740,
       "addedAt": "2026-11-18",
-      "updatedAt": "2026-11-18"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "dylib-1797264964068",
@@ -2303,19 +2310,24 @@
       "recommended": false,
       "versions": [
         {
+          "version": "0.64.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/astral-0.64.0",
+          "date": "2026-12-25",
+          "size": 20552089
+        },
+        {
           "version": "0.15.1",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/astral-0.15.1",
-          "date": "2026-12-14",
-          "size": 18350080
+          "date": "2026-12-14"
         }
       ],
-      "version": "0.15.1",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/astral-0.15.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/astral-0.15.1",
-      "size": 18350080,
+      "version": "0.64.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/astral-0.64.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/astral-0.64.0",
+      "size": 20552089,
       "addedAt": "2026-12-14",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "dylib-1798193552485",
@@ -2326,17 +2338,22 @@
       "recommended": false,
       "versions": [
         {
+          "version": "1.5.5",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/NXTikTok-1.5.5",
+          "date": "2026-12-25",
+          "size": 22020096
+        },
+        {
           "version": "1.5",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/NXTikTok-1.5",
-          "date": "2026-12-25",
-          "size": 21286092
+          "date": "2026-12-25"
         }
       ],
-      "version": "1.5",
+      "version": "1.5.5",
       "versionDate": "2026-12-25",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/NXTikTok-1.5",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/NXTikTok-1.5",
-      "size": 21286092,
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/NXTikTok-1.5.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/NXTikTok-1.5.5",
+      "size": 22020096,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
     },
