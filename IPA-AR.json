@@ -746,26 +746,27 @@
       "localizedDescription": "مميزات التطبيق:\n- إزالة الإعلانات.\n- تنزيل مقاطع الفيديو بجودة HD.\n- تنزيل الرسائل الصوتية بصيغة MP3 أو MP4.\n- تشغيل الفيديو في الخلفية.\n- عرض العدد الكامل للمتابعين والمتابَعين والتغريدات بدون اختصار.\n- قراءة المحادثات بدون إرسال إشعار القراءة.\n- الكتابة المخفية بدون إظهار حالة الكتابة.\n- دعم XChat وبعض خصائص XPremium.\n- إخفاء إعادة التغريد والردود وتخصيص عرض التغريدات.\n- إضافة خيارات تلقائية للإعجاب وإعادة التغريد.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "1.14",
+      "toolVersion": "1.15",
       "versions": [
+        {
+          "version": "12.51",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twgalaxy-v12.51",
+          "date": "2026-12-25",
+          "size": 247044505
+        },
         {
           "version": "12.14",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twigalaxyv1.14",
-          "date": "2026-08-24",
-          "size": 238026752
-        },
-        {
-          "version": "12.9",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/x_12.9_dltwitter_2.17_twigalaxy"
+          "date": "2026-08-24"
         }
       ],
-      "version": "12.14",
-      "versionDate": "2026-10-20",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twigalaxyv1.14",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/twigalaxyv1.14",
-      "size": 238026752,
+      "version": "12.51",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/twgalaxy-v12.51",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/twgalaxy-v12.51",
+      "size": 247044505,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-10-20"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "APP-4614449641",
@@ -8359,27 +8360,27 @@
       "localizedDescription": "لا تقوم بتكرار التطبيق او تغيير الباندل.\n\nمميزات التطبيق:\n- وضع الشبح للرسائل والقصص.\n- الاحتفاظ بالرسائل المحذوفة.\n- تسجيل المكالمات الصوتية والمرئية.\n- رفع الرسائل الصوتية من الملفات أو الاستوديو أو YouTube.\n- تنزيل الوسائط المؤقتة.\n- ترجمة الرسائل.\n- عرض سجل تعديلات الرسائل.\n- إضافة زر مسح الكاش لحل مشكلة طلب اشتراك Sms Fee.\n- تم حل مشكلة اختفاء زر الأداة.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "1.6",
+      "toolVersion": "1.7",
       "versions": [
+        {
+          "version": "13.5.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.5.1",
+          "date": "2026-12-25",
+          "size": 95000985
+        },
         {
           "version": "13.3",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.3",
-          "date": "2026-12-02",
-          "size": 91855257
-        },
-        {
-          "version": "13.1.1",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.1.1-tweak1.5",
-          "date": "2026-10-27"
+          "date": "2026-12-02"
         }
       ],
-      "version": "13.3",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.3",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.3",
-      "size": 91855257,
+      "version": "13.5.1",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.5.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/iqtele_13.5.1",
+      "size": 95000985,
       "addedAt": "2026-10-27",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "APP-7887581315",
@@ -10321,27 +10322,27 @@
       "localizedDescription": "مميزات التطبيق:\n- وضع الشبح وإخفاء نشاط المستخدم.\n- الاحتفاظ بالرسائل المحذوفة والمعدلة.\n- تصدير المحادثات بصيغ TXT وJSON وHTML.\n- قفل المحادثات برمز PIN أو Pattern.\n- تجاوز قيود الحفظ وإعادة التوجيه في القنوات.\n- تفعيل مميزات Telegram Premium المحلية.\n- تحويل الرسائل الصوتية والفيديو الدائري إلى نص.\n- ترجمة الرسائل والتعليقات وإرسال الرسائل مترجمة تلقائياً.\n- تغيير الصوت في الرسائل الصوتية والفيديو.\n- مساعد ذكاء اصطناعي مدمج Gemini وGroq.\n- تصوير الفيديو وVideo Messages حتى 4K و60FPS.\n- إرسال الفيديو على شكل رسالة صوتية.\n- استخدام واجهة Telegram القديمة.\n- إمكانية تزوير الرسائل المرسلة إليك.\n- تغيير خط Telegram بالكامل إلى أي خط تختاره.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "8.0",
+      "toolVersion": "1.0",
       "versions": [
+        {
+          "version": "13.5",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whitegram-new-13.5",
+          "date": "2026-12-25",
+          "size": 140823756
+        },
         {
           "version": "13.1.1",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whitegram-13.1.1",
-          "date": "2026-10-31",
-          "size": 150470656
-        },
-        {
-          "version": "12.9.2",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whitegram-12.9.2-tweak-7.0",
-          "date": "2026-09-07"
+          "date": "2026-10-31"
         }
       ],
-      "version": "13.1.1",
-      "versionDate": "2026-10-31",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whitegram-13.1.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/whitegram-13.1.1",
-      "size": 150470656,
+      "version": "13.5",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/whitegram-new-13.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/whitegram-new-13.5",
+      "size": 140823756,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-10-31"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "APP-2183114966",
@@ -58700,25 +58701,30 @@
       "bundleIdentifier": "com.burbn.instagram",
       "bundleId": "com.burbn.instagram",
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/33/79/e3337974-a4b4-d9c5-8fb6-ca99b98f955c/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
-      "localizedDescription": "مميزات التطبيق :\n- إخفاء قوائم المتابعين والمتابَعين وإخفاء حسابك من قوائم متابعة الآخرين، مع إخفاء الحسابات المقترحة.\n- وضع الشبح للرسائل والقصص، وتحديد القصص كمشاهدة محلياً وإيقاف تقدمها التلقائي.\n- تنزيل الصور والفيديو والصوت من مختلف الأقسام، وإعادة نشر القصص وحفظها في الأرشيف.\n- ميزات إضافية للقصص تشمل إظهار المنشن المخفي ونتائج التصويت والمحتوى المشروط، وتخصيص ألوان الكتابة والتفاعل.\n- تكبير وحفظ صور الملفات الشخصية وأغلفة الهايلايت، وإظهار أعداد المتابعين والمنشورات كاملة ومؤشر المتابعة وتحليل الملف الشخصي.\n- النسخ من مختلف الأقسام والبحث في التعليقات وتكبير صور GIF وتنزيلها، مع فتح الروابط في Safari.\n- ترجمة الرسائل والاحتفاظ بالمحذوف منها، وحفظ الوسائط المؤقتة ومشاهدتها دون حدود.\n- إرسال الرسائل الطويلة وقفل المحادثات وإخفاؤها وقفل تبويب الرسائل، مع تمييز المحادثات المثبتة باللون الأخضر.\n- رفع الفيديو على هيئة صوت وتنزيل الرسائل الصوتية، ورفع اللحظات السريعة من المعرض وحفظها أو تعطيل إنشائها.\n- إزالة الإعلانات وإظهار تاريخ الريلز وشريط تقدمها وتشغيلها بصورة داخل صورة (PiP)، مع تزييف الموقع وتأكيد الإجراءات وقفل أداة Ghostgram.",
+      "localizedDescription": "مميزات التطبيق :\n- وضع الشبح للرسائل والقصص، وتحديد القصص كمشاهدة محلياً وإيقاف تقدمها التلقائي.\n- تنزيل الصور والفيديو والصوت من مختلف الأقسام، وإعادة نشر القصص وحفظها في الأرشيف.\n- ميزات إضافية للقصص تشمل إظهار المنشن المخفي ونتائج التصويت والمحتوى المشروط، وتخصيص ألوان الكتابة والتفاعل.\n- تكبير وحفظ صور الملفات الشخصية وأغلفة الهايلايت، وإظهار أعداد المتابعين والمنشورات كاملة ومؤشر المتابعة وتحليل الملف الشخصي.\n- النسخ من مختلف الأقسام والبحث في التعليقات وتكبير صور GIF وتنزيلها، مع فتح الروابط في Safari.\n- ترجمة الرسائل والاحتفاظ بالمحذوف منها، وحفظ الوسائط المؤقتة ومشاهدتها دون حدود.\n- إرسال الرسائل الطويلة وقفل المحادثات وإخفاؤها وقفل تبويب الرسائل، مع تمييز المحادثات المثبتة باللون الأخضر.\n- رفع الفيديو على هيئة صوت وتنزيل الرسائل الصوتية، ورفع اللحظات السريعة من المعرض وحفظها أو تعطيل إنشائها.\n- إزالة الإعلانات وإظهار تاريخ الريلز وشريط تقدمها وتشغيلها بصورة داخل صورة (PiP)، مع تزييف الموقع وتأكيد الإجراءات وقفل أداة Ghostgram.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "1.0",
+      "toolVersion": "3.4",
       "versions": [
+        {
+          "version": "459.1.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ghostgram_459.1.0",
+          "date": "2026-12-25",
+          "size": 381996236
+        },
         {
           "version": "456.0.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ghostgram_456.0.0",
-          "date": "2026-11-17",
-          "size": 356306124
+          "date": "2026-11-17"
         }
       ],
-      "version": "456.0.0",
-      "versionDate": "2026-11-17",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ghostgram_456.0.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ghostgram_456.0.0",
-      "size": 356306124,
+      "version": "459.1.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ghostgram_459.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ghostgram_459.1.0",
+      "size": 381996236,
       "addedAt": "2026-11-17",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "app-1794937365458",
@@ -62512,22 +62518,27 @@
       "localizedDescription": "مميزات التطبيق:\n- تعديل Discord بواجهة أصلية عبر محرك Phoenix وإعدادات Astral داخل التطبيق.\n- دعم 94 إضافة رسمية وفق قائمة الإصدار، مع متجر إضافات وثيمات موقّع.\n- تخصيص الثيمات وأيقونات Liquid Glass وحزم الإيموجي.\n- حفظ سجل الرسائل المعدلة والمحذوفة وإدارة عرض المحادثات محلياً.\n- ترجمة الرسائل ومعاينتها قبل الإرسال والتراجع عن الإرسال خلال مهلة قصيرة.\n- إخفاء مؤشر الكتابة وتخصيص الردود وألوان الأسماء وحجم النص وفقاعات المحادثة.\n- عرض صور الأشخاص الذين يكتبون أو يتفاعلون ومؤشرات الأجهزة وحالة الاتصال.\n- تخصيص Rich Presence وربط نشاط الموسيقى ومعاينة روابط الأغاني.\n- تخصيص أوامر سريعة وإدارة الرسائل الطويلة وقائمة انتظار الإرسال.\n- إخفاء الأزرار وعروض Nitro غير المرغوبة وتخصيص واجهة الإعدادات.\n- حظر متقدم للمستخدمين والكلمات وتنظيف روابط التتبع وإخفاء المحادثات من معاينة مبدّل التطبيقات.\n- حفظ الصور والفيديوهات في ألبوم منفصل وإدارة مجموعات GIF وتبديل مزودها.\n- عرض الفيديو بصورة داخل صورة والتحكم بسرعة الرسائل الصوتية.\n- تنبيه عند الإشارات والرسائل الخاصة ودعم الإشعارات المحلية على iOS.\n- تأكيد الانضمام للمكالمات وقنوات الصوت وإدارة إعدادات إشعارات السيرفرات.\n- دعم إضافات Lua المعزولة وإنشاء إضافات وثيمات مخصصة عبر Addon Studio.\n\nملاحظة: Astral 0.15.1 إصدار تجريبي؛ المميزات تعتمد على الإضافات التي تفعّلها وقد تتأثر بتحديثات Discord.",
       "category": "تواصل",
       "recommended": false,
-      "toolVersion": "0.15.1",
+      "toolVersion": "0.64.0",
       "versions": [
+        {
+          "version": "359.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-359.1-astral-0.64.0",
+          "date": "2026-12-25",
+          "size": 113980211
+        },
         {
           "version": "359.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-359.0-tf-astral-0.15.1",
-          "date": "2026-12-14",
-          "size": 111883059
+          "date": "2026-12-14"
         }
       ],
-      "version": "359.0",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-359.0-tf-astral-0.15.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/discord-359.0-tf-astral-0.15.1",
-      "size": 111883059,
+      "version": "359.1",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/discord-359.1-astral-0.64.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/discord-359.1-astral-0.64.0",
+      "size": 113980211,
       "addedAt": "2026-12-14",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "app-1797264891427",
@@ -65407,20 +65418,25 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/68/66/6f686648-0461-6a4b-03dc-aefd10ff85e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "category": "تواصل",
       "recommended": true,
-      "toolVersion": "1.5",
+      "toolVersion": "1.5.5",
       "versions": [
+        {
+          "version": "48.4.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.3.0-nxtiktok-1.5.5",
+          "date": "2026-12-25",
+          "size": 604399206
+        },
         {
           "version": "48.3.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-v48.3.0",
-          "date": "2026-12-25",
-          "size": 573885644
+          "date": "2026-12-25"
         }
       ],
-      "version": "48.3.0",
+      "version": "48.4.0",
       "versionDate": "2026-12-25",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-v48.3.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tiktok-v48.3.0",
-      "size": 573885644,
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.3.0-nxtiktok-1.5.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.3.0-nxtiktok-1.5.5",
+      "size": 604399206,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
     },
