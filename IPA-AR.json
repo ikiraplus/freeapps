@@ -65423,6 +65423,31 @@
       "size": 573885644,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "app-1798196551992",
+      "name": "TikTok Astra",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "bundleId": "com.zhiliaoapp.musically",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/68/66/6f686648-0461-6a4b-03dc-aefd10ff85e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "category": "تواصل",
+      "recommended": false,
+      "toolVersion": "1.0",
+      "versions": [
+        {
+          "version": "48.3.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/astra-tiktok.48.3.0",
+          "date": "2026-12-25",
+          "size": 601672908
+        }
+      ],
+      "version": "48.3.0",
+      "versionDate": "2026-12-25",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/astra-tiktok.48.3.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/astra-tiktok.48.3.0",
+      "size": 601672908,
+      "addedAt": "2026-12-25",
+      "updatedAt": "2026-12-25"
     }
   ]
 }
