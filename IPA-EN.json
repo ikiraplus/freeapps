@@ -65469,6 +65469,31 @@
       "size": 229113856,
       "addedAt": "2026-12-26",
       "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "app-1798319229807",
+      "name": "Redo TV",
+      "bundleIdentifier": "com.redotv.app",
+      "bundleId": "com.redotv.app",
+      "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1798319229807.png",
+      "localizedDescription": "An app for watching paid encrypted channels and live sports content channels.",
+      "category": "entertainment",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.2.3",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/redo-tv_1.2.3",
+          "date": "2026-12-26",
+          "size": 11534336
+        }
+      ],
+      "version": "1.2.3",
+      "versionDate": "2026-12-27",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/redo-tv_1.2.3",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/redo-tv_1.2.3",
+      "size": 11534336,
+      "addedAt": "2026-12-27",
+      "updatedAt": "2026-12-27"
     }
   ],
   "translationFormatVersion": 5,
