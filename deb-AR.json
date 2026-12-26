@@ -2379,6 +2379,29 @@
       "size": 4089446,
       "addedAt": "2026-12-25",
       "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "dylib-1798233768119",
+      "name": "Pine Tweak",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/57/f3/be/57f3be01-fe71-d500-5b5c-6eaf3fd2abf9/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg",
+      "category": "دايلب",
+      "fileType": "dylib",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.2",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/NexusPinterest-1.2",
+          "date": "2026-12-26",
+          "size": 283115
+        }
+      ],
+      "version": "1.2",
+      "versionDate": "2026-12-26",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/NexusPinterest-1.2",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/NexusPinterest-1.2",
+      "size": 283115,
+      "addedAt": "2026-12-26",
+      "updatedAt": "2026-12-26"
     }
   ]
 }
