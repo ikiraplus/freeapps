@@ -1565,24 +1565,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "56.35.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/play-8ball-pool-hack_56.35.0",
-          "date": "2026-12-02",
-          "size": 103179878
+          "version": "56.36.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/play-8-ball-pool-hack-fixed_56.36.1",
+          "date": "2026-12-27",
+          "size": 102236160
         },
         {
-          "version": "56.33.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/play-8ball-pool_56.33.0",
-          "date": "2026-11-02"
+          "version": "56.35.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/play-8ball-pool-hack_56.35.0",
+          "date": "2026-12-02"
         }
       ],
-      "version": "56.35.0",
-      "versionDate": "2026-12-02",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/play-8ball-pool-hack_56.35.0",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/play-8ball-pool-hack_56.35.0",
-      "size": 103179878,
+      "version": "56.36.1",
+      "versionDate": "2026-12-27",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/play-8-ball-pool-hack-fixed_56.36.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/play-8-ball-pool-hack-fixed_56.36.1",
+      "size": 102236160,
       "addedAt": "2026-09-25",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "APP-5874636765",
@@ -8019,27 +8019,27 @@
       "localizedDescription": "App features:\n- Download videos, audios, and thumbnails directly from YouTube, choosing the quality and supporting high resolutions when available.\n- Built-in media library to organize, play, share and delete downloaded content, while searching and resuming playback from the last position.\n- Create local video and audio playlists with the installation , share them and undo their deletion.\n- Background video and audio playback and PiP mode support with control from the lock screen and Control Center.\n- Support SponsorBlock , reduce ads , and skip skippable ads .\n- Additional tools for Shorts, Videos and Channels include downloading media, copying video information, channel , and downloading profile pictures.\n- Manage multiple files at once and share or delete a group of downloads together.\n- Support backup and restore of library, downloads, lists and playlists.\n- Support for Arabic and English, with the ability to control the appearance of WolfTube tools within YouTube.",
       "category": "communication",
       "recommended": true,
-      "toolVersion": "1.39.0",
+      "toolVersion": "1.36.49",
       "versions": [
+        {
+          "version": "21.47.6",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube_21.47.6",
+          "date": "2026-12-27",
+          "size": 159488409
+        },
         {
           "version": "21.42.4",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube_21.42.4_wolftube_v39",
-          "date": "2026-10-25",
-          "size": 149736652
-        },
-        {
-          "version": "21.40.5",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/you-tube-wolf_21.40.5",
-          "date": "2026-10-11"
+          "date": "2026-10-25"
         }
       ],
-      "version": "21.42.4",
-      "versionDate": "2026-10-25",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube_21.42.4_wolftube_v39",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/youtube_21.42.4_wolftube_v39",
-      "size": 149736652,
+      "version": "21.47.6",
+      "versionDate": "2026-12-27",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube_21.47.6",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/youtube_21.47.6",
+      "size": 159488409,
       "addedAt": "2026-08-22",
-      "updatedAt": "2026-10-25",
+      "updatedAt": "2026-12-27",
       "_rowKey": 306
     },
     {
@@ -9173,27 +9173,27 @@
       "localizedDescription": "App features:\n- Download videos, audios, and Shorts with support for download lists, sorting, backup, and restore.\n- Background video and audio playback.\n- Picture-in-Picture support.\n- Control playback speed and set a default speed with Loop, Gestures and Tap to Seek control.\n- SponsorBlock is integrated with category control, progress bar markers, skip modes and customizable alerts.\n- OLED Mode, customization of launcher elements and Overlay buttons, and cleaning of the navigation interface.\n- The ability to hide, rearrange and add YouTube tabs.\n- Built-in library for playing downloaded videos, shorts, and audio while continuing playback from the last position.\n- Searchable settings integrated within YouTube settings.\n- 15 language support with Native Share Sheets and additional customization options.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "1.2.2",
+      "toolVersion": "1.3.1",
       "versions": [
+        {
+          "version": "21.51.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ytkace_1.3.1_youtube_21.51.1",
+          "date": "2026-12-27",
+          "size": 146905497
+        },
         {
           "version": "21.50.4",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.50.4-ytkace-1.2.2",
-          "date": "2026-12-14",
-          "size": 158125260
-        },
-        {
-          "version": "21.46.6",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.33.6-ytkace-1.1.9",
-          "date": "2026-12-02"
+          "date": "2026-12-14"
         }
       ],
-      "version": "21.50.4",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/youtube-21.50.4-ytkace-1.2.2",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/youtube-21.50.4-ytkace-1.2.2",
-      "size": 158125260,
+      "version": "21.51.1",
+      "versionDate": "2026-12-27",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/ytkace_1.3.1_youtube_21.51.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/ytkace_1.3.1_youtube_21.51.1",
+      "size": 146905497,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "APP-7774854673",
@@ -23537,27 +23537,27 @@
       "localizedDescription": "App features :\n- Ads removed and publications funded from the feed.\n- Hide suggestions for people, groups, Pages, Reels Carousel, and Promote Threads.\n- Ghost Mode to View stories anonymously with the ability to stop automatic transition and hide story suggestions.\n- Download Reels, Photo Stories, and Video directly to the Photos app.\n- Added confirmation before liking to avoid mistaken likes in feed and Reels.\n- Open external links in the default browser instead of Facebook's internal browser.\n- Safari Extension to open facebook.com links directly within the Facebook app.\n- OLED Dark Mode with true black background.\n- Change the application icon from within settings while maintaining the original Facebook icons.\n- Built-in update scanner displays change history and allows quick access to new version modules. To open Facebook Plus settings:\n- Long press on any item in the tab bar or on the Facebook Settings button.",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "1.1.3",
+      "toolVersion": "1.1.5",
       "versions": [
+        {
+          "version": "591.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-591.0.0-fb-1.1.5",
+          "date": "2026-12-27",
+          "size": 251658240
+        },
         {
           "version": "590.1.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-590.1.0-v1.1.3-fb",
-          "date": "2026-12-14",
-          "size": 250714521
-        },
-        {
-          "version": "589.0.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-1.1.1-fb-589.0.0",
-          "date": "2026-12-02"
+          "date": "2026-12-14"
         }
       ],
-      "version": "590.1.0",
-      "versionDate": "2026-12-14",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-590.1.0-v1.1.3-fb",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-590.1.0-v1.1.3-fb",
-      "size": 250714521,
+      "version": "591.0.0",
+      "versionDate": "2026-12-27",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-591.0.0-fb-1.1.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/facebook-plus-591.0.0-fb-1.1.5",
+      "size": 251658240,
       "addedAt": "2026-09-14",
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "app-1789402583098",
@@ -28281,22 +28281,27 @@
       "localizedDescription": "• Download videos and audios with the ability to choose the audio track • Download thumbnails, posts, and account photos • Copy information of videos, comments and posts • Ads removed , customize and hide YouTube widgets • Play videos in Picture in Picture mode • Unlock 2K and 4K resolutions • Support SponsorBlock to skip sponsored segments and sponsorships • Show the number of Dislikes for videos again • Choose the default video quality and set the quality automatically • Add custom operating speeds and control them directly from the operator • Control the volume independently of the device volume using gestures • View and copy subtitle text directly from the video player • Block specific videos, channels, and words from appearing • Added buttons to repeat the video, mute the sound, and share the video faster • Fix video playback problems with advanced options to resolve player errors",
       "category": "communication",
       "recommended": false,
-      "toolVersion": "5.2.2",
+      "toolVersion": "3.1",
       "versions": [
+        {
+          "version": "21.51.1",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/maxtube_21.51.1",
+          "date": "2026-12-27",
+          "size": 157810688
+        },
         {
           "version": "21.37.4",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/maxtube_21.37.4-v5.2.2",
-          "date": "2026-09-22",
-          "size": 139146035
+          "date": "2026-09-22"
         }
       ],
-      "version": "21.37.4",
-      "versionDate": "2026-09-22",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/maxtube_21.37.4-v5.2.2",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/maxtube_21.37.4-v5.2.2",
-      "size": 139146035,
+      "version": "21.51.1",
+      "versionDate": "2026-12-27",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/maxtube_21.51.1",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/maxtube_21.51.1",
+      "size": 157810688,
       "addedAt": "2026-09-22",
-      "updatedAt": "2026-09-22"
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "app-1790065971540",
@@ -41835,24 +41840,24 @@
       "recommended": false,
       "versions": [
         {
-          "version": "3.4",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/husk-3.4",
-          "date": "2026-11-05",
-          "size": 142291763
+          "version": "3.5",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/husk-3.5",
+          "date": "2026-12-27",
+          "size": 316460236
         },
         {
-          "version": "3.3",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/husk-3.3",
-          "date": "2026-11-04"
+          "version": "3.4",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/husk-3.4",
+          "date": "2026-11-05"
         }
       ],
-      "version": "3.4",
-      "versionDate": "2026-11-05",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/husk-3.4",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/husk-3.4",
-      "size": 142291763,
+      "version": "3.5",
+      "versionDate": "2026-12-27",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/husk-3.5",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/husk-3.5",
+      "size": 316460236,
       "addedAt": "2026-10-20",
-      "updatedAt": "2026-11-05"
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "app-1792506241520",
@@ -65492,6 +65497,31 @@
       "downloadURL": "https://dl.ikiraplus.workers.dev/dl/redo-tv_1.2.3",
       "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/redo-tv_1.2.3",
       "size": 11534336,
+      "addedAt": "2026-12-27",
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "app-1798356196805",
+      "name": "Poppy Play Time Chapter 5",
+      "bundleIdentifier": "com.MobEntertainment.PoppyPlaytimeChapter5",
+      "bundleId": "com.MobEntertainment.PoppyPlaytimeChapter5",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/de/91/14de9127-8958-6f84-abf8-8ed083360584/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "Paid game on the App Store.",
+      "category": "Games",
+      "recommended": false,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/poppy-playtime_-chapter-5-v1.0.0",
+          "date": "2026-12-27",
+          "size": 3574490726
+        }
+      ],
+      "version": "1.0.0",
+      "versionDate": "2026-12-27",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/poppy-playtime_-chapter-5-v1.0.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/poppy-playtime_-chapter-5-v1.0.0",
+      "size": 3574490726,
       "addedAt": "2026-12-27",
       "updatedAt": "2026-12-27"
     }
