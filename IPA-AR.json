@@ -7988,27 +7988,27 @@
       "localizedDescription": "مميزات التطبيق:\n- إزالة جميع الإعلانات من TikTok.\n- تنزيل الفيديوهات بجودة HD وبدون علامة مائية.\n- تنزيل القصص وحفظ الصور من التعليقات والوسائط من المحادثات.\n- مشاهدة القصص وزيارة الملفات الشخصية وقراءة الرسائل بشكل مخفي.\n- الاحتفاظ بالرسائل حتى بعد حذفها أو سحبها من الطرف الآخر.\n- الحفاظ على الـ Streak تلقائياً وإرسال رسالة عند اقتراب انقطاعه.\n- تزوير عدد المتابعين والمتابَعين والإعجابات وإظهار الحساب كموثّق.\n- تغيير منطقة TikTok وإظهار علم منطقة ناشر المحتوى.\n- ترجمة التعليقات مباشرة داخل التطبيق.\n- عرض الأعداد والإحصائيات بشكل دقيق، مثل المشاهدات والإعجابات والمتابعين ووقت النشر.\n- تخصيص واجهة الفيديو وإخفاء عناصرها، مع شريط تقدم دائم والتحكم بسرعة التشغيل.\n- تعطيل تحذيرات TikTok وفلتر المحتوى الحساس، مع وضع OLED وتحسين سرعة التمرير.\n- دعم ميزة الغلاف ( البانر ) في الملف الشخصي.",
       "category": "تواصل",
       "recommended": true,
-      "toolVersion": "1.0.1",
+      "toolVersion": "1.1.0",
       "versions": [
+        {
+          "version": "48.3.0",
+          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.3.0-infinitok-1.1.0",
+          "date": "2026-12-28",
+          "size": 571264204
+        },
         {
           "version": "47.8.0",
           "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-47.8.0-infinitok-1.0.1",
-          "date": "2026-11-17",
-          "size": 526490009
-        },
-        {
-          "version": "47.4.0",
-          "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-47.4.0-infinitok-0.0.2",
-          "date": "2026-10-24"
+          "date": "2026-11-17"
         }
       ],
-      "version": "47.8.0",
-      "versionDate": "2026-11-17",
-      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-47.8.0-infinitok-1.0.1",
-      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tiktok-47.8.0-infinitok-1.0.1",
-      "size": 526490009,
+      "version": "48.3.0",
+      "versionDate": "2026-12-28",
+      "downloadURL": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.3.0-infinitok-1.1.0",
+      "ipaUrl": "https://dl.ikiraplus.workers.dev/dl/tiktok-48.3.0-infinitok-1.1.0",
+      "size": 571264204,
       "addedAt": "2026-08-29",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "APP-1174780491",
