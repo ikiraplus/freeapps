@@ -154,7 +154,7 @@
       "bundleIdentifier": "com.burbn.instagram",
       "bundleId": "com.burbn.instagram",
       "iconURL": "https://ikiraplus-assets.pages.dev/images/app-1773402346513.png",
-      "localizedDescription": "App features:\n- Support the feature of hiding people you follow.\n- Support the feature of hiding people who follow you.\n- Ghost Mode for messages, stories, and notes.\n- Keep deleted messages.\n- Download content directly from Instagram.\n- Upload audio clips from files or video clips.\n- Copy usernames, comments, bios, and display names.\n- Download view-once media .\n- Download voice messages.\n- Show hidden signals.\n- View and save view-once media without restrictions.\n- Remove ads Instagram.\n- Support commenting through GIF links.\n- Support for sorting comments and the ability to search within them and export them as a file.",
+      "localizedDescription": "App features:\n- Support the Autogram feature to increase account interaction.\n- Support change location and unblock ip feature.\n- Ghost Mode for messages, stories, and notes.\n- Keep deleted messages.\n- Download content directly from Instagram.\n- Upload audio clips from files or video clips.\n- Copy usernames, comments, bios, and display names.\n- Download view-once media.\n- Download voice messages.\n- Show hidden signals.\n- View and save view-once media without restrictions.\n- Remove Instagram Ads.\n- Support commenting through GIF links.\n- Support for sorting comments and the ability to search within them and export them as a file.",
       "category": "communication",
       "recommended": false,
       "toolVersion": "4.4",
